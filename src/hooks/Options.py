@@ -1,5 +1,19 @@
 # Object classes from AP that represent different types of options that you can create
-from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions
+from Options import (
+    Option,
+    FreeText,
+    NumericOption,
+    Toggle,
+    DefaultOnToggle,
+    Choice,
+    TextChoice,
+    Range,
+    NamedRange,
+    OptionGroup,
+    PerGameCommonOptions,
+    ItemSet,
+)
+
 # These helper methods allow you to determine if an option has been set, or what its value is, for any player in the multiworld
 from ..Helpers import is_option_enabled, get_option_value
 from typing import Type, Any
@@ -25,15 +39,31 @@ from typing import Type, Any
 # To add an option, use the before_options_defined hook below and something like this:
 #   options["total_characters_to_win_with"] = TotalCharactersToWinWith
 #
-class TotalCharactersToWinWith(Range):
-    """Instead of having to beat the game with all characters, you can limit locations to a subset of character victory locations."""
-    display_name = "Number of characters to beat the game with before victory"
-    range_start = 10
-    range_end = 50
-    default = 50
+# class TotalCharactersToWinWith(Range):
+#     """Instead of having to beat the game with all characters, you can limit locations to a subset of character victory locations."""
+#     display_name = "Number of characters to beat the game with before victory"
+#     range_start = 10
+#     range_end = 50
+#     default = 50
+
+
+class IncludeSongs(ItemSet):
+    """Forces these songs to be included in the multiworld"""
+
+
+class ExcludeSongs(ItemSet):
+    """Forces these songs to be excluded from the multiworld"""
+
+
+class GoalSongs(ItemSet):
+    """Ensures the goal song will be chosen from the provided songs. Otherwise, it'll pick a goal song from the entire pool"""
+
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them
 def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, Type[Option[Any]]]:
+    options["include_songs"] = IncludeSongs
+    options["exclude_songs"] = ExcludeSongs
+    options["goal_songs"] = GoalSongs
     return options
 
 # This is called after any manual options are defined, in case you want to see what options are defined or want to modify the defined options

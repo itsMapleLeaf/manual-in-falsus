@@ -37,12 +37,14 @@ def load_data_csv(*args) -> list[dict]:
 def is_option_enabled(multiworld: MultiWorld, player: int, name: str) -> bool:
     return get_option_value(multiworld, player, name) > 0
 
-def get_option_value(multiworld: MultiWorld, player: int, name: str) -> Union[int, dict]:
+
+def get_option_value(multiworld: MultiWorld, player: int, name: str) -> object:
     option = getattr(multiworld.worlds[player].options, name, None)
     if option is None:
         return 0
 
     return option.value
+
 
 def clamp(value, min, max):
     """Returns value clamped to the inclusive range of min and max"""

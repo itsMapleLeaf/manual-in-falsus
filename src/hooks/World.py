@@ -60,18 +60,34 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
 
-    song_count = get_option_value(multiworld, player, "song_count")
-    assert isinstance(song_count, int)
+    include_songs = get_option_value(multiworld, player, "include_songs")
+    assert isinstance(include_songs, set)
+
+    exclude_songs = get_option_value(multiworld, player, "exclude_songs")
+    assert isinstance(exclude_songs, set)
+
+    total_song_count = get_option_value(multiworld, player, "song_count")
+    assert isinstance(total_song_count, int)
+
+    # print(f"Player {player}:\n\t{include_songs=}\n\t{exclude_songs=}\n\t{total_song_count=}")
 
     songs_by_group: dict[str, list[str]] = load_data_file("songs.json")
-    songs = [song for song_list in songs_by_group.values() for song in song_list]
+    songs = set(song for song_list in songs_by_group.values() for song in song_list)
 
-    player_songs = multiworld.random.sample(
-        songs,
-        k=song_count,
-    )
+    player_songs = set[str](include_songs)
+
+    if len(player_songs) < total_song_count:
+        remaining_song_count = total_song_count - len(player_songs)
+        # print(f"Player {player}: including {remaining_song_count} additional songs")
+        player_songs.update(
+            multiworld.random.sample(
+                list(songs - player_songs - exclude_songs),
+                k=remaining_song_count,
+            )
+        )
 
     song_pools_by_player[player] = set(player_songs)
+    # print(f"Player {player} song pool: {song_pools_by_player[player]}")
 
     disabled_items_by_player[player] = set(
         song for song in songs if song not in player_songs
@@ -126,6 +142,51 @@ def before_create_items_place_items(item_pool: list, world: World, multiworld: M
 
 # The item pool before starting items are processed, in case you want to see the raw item pool at that stage
 def before_create_items_starting(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
+
+    def get_location_by_name(name: str):
+        locations = multiworld.get_unfilled_locations(player=player)
+        for l in locations:
+            if l.name == name:
+                return l
+
+        list_text = "\n".join(f"- {l.name}" for l in locations)
+        raise Exception(
+            f'Failed to find location by name "{name}"; Locations:\n{list_text}'
+        )
+
+    def get_item_by_name(name: str):
+        for i in item_pool:
+            if i.name == name:
+                return i
+
+        list_text = "\n".join(f"- {item.name}" for item in item_pool)
+        raise Exception(
+            f'Failed to find unplaced item by name "{name}"; Item pool:\n{list_text}'
+        )
+
+    def place_item_at_location(item_name: str, location_name: str):
+        location = get_location_by_name(location_name)
+        item = get_item_by_name(item_name)
+        location.place_locked_item(item)
+        remove_specific_item(item_pool, item)
+
+    goal_song_choices = get_option_value(multiworld, player, "goal_songs")
+    assert isinstance(goal_song_choices, set)
+
+    if goal_song_choices == set():
+        goal_song_choices = song_pools_by_player[player]
+        # print(f"Player {player}: No goal song choices given, using entire song pool")
+    else:
+        goal_song_choices.intersection_update(song_pools_by_player[player])
+        # print(f"Player {player}: {goal_song_choices=}")
+
+    goal_song = multiworld.random.choice(list(goal_song_choices))
+    # print(f"Player {player}: {goal_song=}")
+
+    place_item_at_location(goal_song, "Unlock Goal Song")
+    place_item_at_location("Completed Goal Song", f"{goal_song} - 1")
+    place_item_at_location("Completed Goal Song", f"{goal_song} - 2")
+
     return item_pool
 
 
@@ -155,30 +216,6 @@ def before_create_items_filler(
 
     # for loc in multiworld.get_filled_locations(player):
     #     loc.item
-
-    def get_location_by_name(name: str):
-        for l in multiworld.get_unfilled_locations(player=player):
-            if l.name == name:
-                return l
-        raise Exception(f'Failed to find location by name "{name}"')
-
-    def get_item_by_name(name: str):
-        for i in item_pool:
-            if i.name == name:
-                return i
-        raise Exception(f'Failed to find unplaced item by name "{name}"')
-
-    def place_item_at_location(item_name: str, location_name: str):
-        location = get_location_by_name(location_name)
-        item = get_item_by_name(item_name)
-        location.place_locked_item(item)
-        remove_specific_item(item_pool, item)
-
-    goal_song = multiworld.random.choice(list(song_pools_by_player[player]))
-
-    place_item_at_location(goal_song, "Unlock Goal Song")
-    place_item_at_location("Completed Goal Song", f"{goal_song} - 1")
-    place_item_at_location("Completed Goal Song", f"{goal_song} - 2")
 
     return item_pool
 
