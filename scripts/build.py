@@ -1,4 +1,3 @@
-from dataclasses import dataclass
 import dataclasses
 from functools import cache
 import os
@@ -6,36 +5,18 @@ from pathlib import Path
 import json
 import shutil
 from tempfile import TemporaryDirectory
-from typing import (
-    Literal,
-    Mapping,
-    NotRequired,
-    ReadOnly,
-    TypedDict,
+
+from .__types import (
+    WorldData,
+    GameData,
+    StartingItemData,
+    range_option,
+    ItemData,
+    LocationData,
+    ArchipelagoJson,
+    OptionsData,
+    CoreOptionsData,
 )
-
-
-def range_option(
-    description: str | list[str],
-    range_start: int,
-    range_end: int,
-    default: int,
-):
-    return RangeOptionData(
-        type="Range",
-        description=description,
-        range_start=range_start,
-        range_end=range_end,
-        default=default,
-    )
-
-
-@dataclass
-class ArchipelagoJson:
-    game: str
-    authors: list[str]
-    version: int = 7
-    compatible_version: int = 7
 
 
 @cache
@@ -170,7 +151,7 @@ def __main():
         authors=[world_data.game["creator"]],
     )
 
-    files_to_write = {
+    files_to_write: dict = {
         "archipelago.json": dataclasses.asdict(ap_json),
         "data/game.json": world_data.game,
         "data/items.json": world_data.items,
@@ -206,106 +187,6 @@ def __main():
     custom_worlds_dir = root / ".local/Archipelago/custom_worlds"
     os.makedirs(custom_worlds_dir, exist_ok=True)
     shutil.copy(apworld, custom_worlds_dir)
-
-
-@dataclass
-class WorldData:
-    game: "GameData"
-    items: list["ItemData"]
-    locations: list["LocationData"]
-    options: "OptionsData"
-
-
-class GameData(TypedDict):
-    game: str
-    creator: str
-    filler_item_name: NotRequired[str]
-    glitches_item_name: NotRequired[str]
-    starting_items: NotRequired[list["StartingItemData"]]
-    death_link: NotRequired[bool]
-    starting_index: NotRequired[int]
-    unused_goals_are_locations: NotRequired[bool]
-
-
-class StartingItemData(TypedDict):
-    items: NotRequired[list[str]]
-    item_categories: NotRequired[list[str]]
-    random: NotRequired[int]
-    if_previous_item: NotRequired[list[str]]
-    yaml_option: NotRequired[list[str]]
-
-
-class ItemData(TypedDict):
-    name: str
-    category: NotRequired[list[str]]
-    progression: NotRequired[bool]
-    useful: NotRequired[bool]
-    filler: NotRequired[bool]
-    count: NotRequired[int]
-    value: NotRequired[dict[str, int]]
-    # sort-key: NotRequired[str]
-    early: NotRequired[bool | int]
-    local_early: NotRequired[bool | int]
-
-
-class LocationData(TypedDict):
-    name: str
-    requires: NotRequired[str]
-    category: NotRequired[list[str]]
-    prehint: NotRequired[bool]
-    victory: NotRequired[bool]
-    place_item: NotRequired[list[str]]
-    place_item_category: NotRequired[list[str]]
-    dont_place_item: NotRequired[list[str]]
-    dont_place_item_category: NotRequired[list[str]]
-
-
-class OptionsData(TypedDict):
-    core: "CoreOptionsData"
-    user: Mapping[str, "UserOptionData"]
-
-
-class CoreOptionsData(TypedDict):
-    goal: NotRequired[object]  # TODO
-    death_link: NotRequired[object]  # TODO
-    filler_traps: NotRequired[object]  # TODO
-
-
-type UserOptionData = ToggleOptionData | ChoiceOptionData | RangeOptionData
-
-
-class BaseUserOptionArgs(TypedDict):
-    group: NotRequired[str]
-    visibility: NotRequired[list[Literal["simple_ui", "complex_ui", "template"]]]
-
-
-class BaseUserOptionData(BaseUserOptionArgs):
-    type: ReadOnly[str]
-    description: str | list[str]
-
-
-class ToggleOptionData(BaseUserOptionData):
-    type: Literal["Toggle"]
-    default: bool
-
-
-class ChoiceOptionData(BaseUserOptionData):
-    type: Literal["Choice"]
-    default: int
-    values: NotRequired[dict[str, int]]
-    allow_custom_values: NotRequired[bool]
-
-
-class RangeOptionData(TypedDict):
-    type: Literal["Range"]
-    description: str | list[str]
-    group: NotRequired[str]
-    visibility: NotRequired[list[Literal["simple_ui", "complex_ui", "template"]]]
-
-    range_start: int
-    range_end: int
-    default: int
-    values: NotRequired[dict[str, int]]
 
 
 if __name__ == "__main__":
