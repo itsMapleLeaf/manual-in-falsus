@@ -4,9 +4,11 @@ def main [--gen] {
     do {
         cd .local\Archipelago\
 
-        job spawn {
-            prefixed_output "[gen] " { uv run Generate.py }
-            job send 0
+        if $gen {
+            job spawn {
+                prefixed_output "[gen] " { uv run Generate.py }
+                job send 0
+            }
         }
 
         uv run Launcher.py 'Generate Template Options' -- '--skip_open_folder'
