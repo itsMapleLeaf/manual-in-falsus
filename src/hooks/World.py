@@ -1,5 +1,6 @@
 # Object classes from AP core, to represent an entire MultiWorld and this individual World that's part of it
-from typing import Any
+from itertools import chain
+from typing import Any, cast
 from worlds.AutoWorld import World
 from BaseClasses import MultiWorld, CollectionState, Item
 
@@ -25,6 +26,13 @@ from ..Helpers import (
 # calling logging.info("message") anywhere below in this file will output the message to both console and log file
 import logging
 
+# Local world state
+from .State import (
+    song_pools_by_player,
+    disabled_items_by_player,
+    disabled_locations_by_player,
+)
+
 ########################################################################################
 ## Order of method calls when the world generates:
 ##    1. create_regions - Creates regions and locations
@@ -40,15 +48,42 @@ import logging
 
 # Use this function to change the valid filler items to be created to replace item links or starting items.
 # Default value is the `filler_item_name` from game.json
-def hook_get_filler_item_name(world: World, multiworld: MultiWorld, player: int) -> list[str] | str | bool:
-    return False
+def hook_get_filler_item_name(
+    world: World, multiworld: MultiWorld, player: int
+) -> list[str] | str | bool:
+    return "Remnant"
+
 
 def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> None:
     """
     This is the earliest hook called during generation, before anything else is done.
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
-    pass
+
+    song_count = get_option_value(multiworld, player, "song_count")
+    assert isinstance(song_count, int)
+
+    songs_by_group: dict[str, list[str]] = load_data_file("songs.json")
+    songs = [song for song_list in songs_by_group.values() for song in song_list]
+
+    player_songs = multiworld.random.sample(
+        songs,
+        k=song_count,
+    )
+
+    song_pools_by_player[player] = set(player_songs)
+
+    disabled_items_by_player[player] = set(
+        song for song in songs if song not in player_songs
+    )
+
+    disabled_locations_by_player[player] = set(
+        location
+        for song in songs
+        if song not in player_songs
+        for location in (f"{song} - 1", f"{song} - 2")
+    )
+
 
 def before_create_regions(world: World, multiworld: MultiWorld, player: int):
     """
@@ -139,9 +174,7 @@ def before_create_items_filler(
         location.place_locked_item(item)
         remove_specific_item(item_pool, item)
 
-    songs_by_group: dict[str, list[str]] = load_data_file("songs.json")
-    songs = [song for song_list in songs_by_group.values() for song in song_list]
-    goal_song = multiworld.random.choice(songs)
+    goal_song = multiworld.random.choice(list(song_pools_by_player[player]))
 
     place_item_at_location(goal_song, "Unlock Goal Song")
     place_item_at_location("Completed Goal Song", f"{goal_song} - 1")

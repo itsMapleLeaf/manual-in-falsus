@@ -4,7 +4,7 @@
 		"category": [
 			"(Goal)"
 		],
-		"requires": "|Remnant:50%|"
+		"requires": "{OptionCountPercent(Remnant, required_remnant_percentage)}"
 	},
 	{
 		"name": "Completed Goal Song",

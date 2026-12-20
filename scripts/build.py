@@ -1,22 +1,25 @@
-import array
 from dataclasses import dataclass
 import dataclasses
 from functools import cache
-from numbers import Number
 import os
 from pathlib import Path
 import json
 import shutil
 from tempfile import TemporaryDirectory
-from typing import Mapping, NotRequired, Sequence, TypedDict
-from zipfile import ZipFile
-
+from typing import (
+    Literal,
+    Mapping,
+    NotRequired,
+    ReadOnly,
+    TypedDict,
+)
 
 @dataclass
 class WorldData:
     game: "GameData"
     items: list["ItemData"]
     locations: list["LocationData"]
+    options: "OptionsData"
 
 
 class GameData(TypedDict):
@@ -63,6 +66,69 @@ class LocationData(TypedDict):
     dont_place_item_category: NotRequired[list[str]]
 
 
+class OptionsData(TypedDict):
+    core: "CoreOptionsData"
+    user: Mapping[str, "UserOptionData"]
+
+
+class CoreOptionsData(TypedDict):
+    goal: NotRequired[object]  # TODO
+    death_link: NotRequired[object]  # TODO
+    filler_traps: NotRequired[object]  # TODO
+
+
+type UserOptionData = ToggleOptionData | ChoiceOptionData | RangeOptionData
+
+
+class BaseUserOptionArgs(TypedDict):
+    group: NotRequired[str]
+    visibility: NotRequired[list[Literal["simple_ui", "complex_ui", "template"]]]
+
+
+class BaseUserOptionData(BaseUserOptionArgs):
+    type: ReadOnly[str]
+    description: str | list[str]
+
+
+class ToggleOptionData(BaseUserOptionData):
+    type: Literal["Toggle"]
+    default: bool
+
+
+class ChoiceOptionData(BaseUserOptionData):
+    type: Literal["Choice"]
+    default: int
+    values: NotRequired[dict[str, int]]
+    allow_custom_values: NotRequired[bool]
+
+
+class RangeOptionData(TypedDict):
+    type: Literal["Range"]
+    description: str | list[str]
+    group: NotRequired[str]
+    visibility: NotRequired[list[Literal["simple_ui", "complex_ui", "template"]]]
+
+    range_start: int
+    range_end: int
+    default: int
+    values: NotRequired[dict[str, int]]
+
+
+def range_option(
+    description: str | list[str],
+    range_start: int,
+    range_end: int,
+    default: int,
+):
+    return RangeOptionData(
+        type="Range",
+        description=description,
+        range_start=range_start,
+        range_end=range_end,
+        default=default,
+    )
+
+
 @dataclass
 class ArchipelagoJson:
     game: str
@@ -93,6 +159,41 @@ def __load_songs():
 
 
 def __generate_world_data() -> WorldData:
+    songs_by_category = __load_songs()
+
+    total_song_count = len(
+        [song for song_list in songs_by_category.values() for song in song_list]
+    )
+
+    songs_category = "Songs"
+
+    game = GameData(
+        game="InFalsus",
+        creator="MapleLeaf",
+        filler_item_name="False Remnant",
+        starting_items=[
+            StartingItemData(
+                item_categories=[songs_category],
+                random=1,
+            )
+        ],
+    )
+
+    required_remnant_percentage_option = "required_remnant_percentage"
+    user_options = {
+        "song_count": range_option(
+            "The total number of songs you'll have in your multiworld (including your goal song)",
+            range_start=5,
+            range_end=total_song_count,
+            default=50,
+        ),
+        required_remnant_percentage_option: range_option(
+            "The percentage of remnants required to complete your multiworld",
+            range_start=0,
+            range_end=100,
+            default=80,
+        ),
+    }
 
     items = list[ItemData]()
     locations = list[LocationData]()
@@ -100,7 +201,6 @@ def __generate_world_data() -> WorldData:
     remnant = ItemData(
         name="Remnant",
         category=["Remnants"],
-        count=30,
         progression=True,
     )
     items.append(remnant)
@@ -116,10 +216,13 @@ def __generate_world_data() -> WorldData:
         LocationData(
             name="Unlock Goal Song",
             category=["(Goal)"],
-            # place_item_category=["Songs"],
-            requires=f"|{remnant['name']}:50%|",
+            requires=(
+                "{OptionCountPercent(%s, %s)}"
+                % (remnant["name"], required_remnant_percentage_option)
+            ),
         )
     )
+
     locations.append(
         LocationData(
             name="Completed Goal Song",
@@ -128,8 +231,6 @@ def __generate_world_data() -> WorldData:
             requires=f"|{completed_goal_song['name']}|",
         )
     )
-
-    songs_category = "Songs"
 
     for category, songs in __load_songs().items():
         for song in songs:
@@ -149,27 +250,15 @@ def __generate_world_data() -> WorldData:
                     )
                 )
 
-    game = GameData(
-        game="InFalsus",
-        creator="MapleLeaf",
-        starting_items=[
-            StartingItemData(
-                item_categories=[songs_category],
-                random=1,
-            )
-        ],
-    )
-
     return WorldData(
         game=game,
         items=items,
         locations=locations,
+        options=OptionsData(
+            core=CoreOptionsData(),
+            user=user_options,
+        ),
     )
-
-
-type JsonPrimitive = str | bool | int | float | None
-type JsonStructure = JsonPrimitive | Sequence[JsonValue] | Mapping[str, JsonValue]
-type JsonValue = JsonPrimitive | JsonStructure
 
 
 def __main():
@@ -181,11 +270,12 @@ def __main():
     )
 
     files_to_write = {
+        "archipelago.json": dataclasses.asdict(ap_json),
+        "data/game.json": world_data.game,
         "data/items.json": world_data.items,
         "data/locations.json": world_data.locations,
-        "data/game.json": world_data.game,
+        "data/options.json": world_data.options,
         "data/songs.json": __load_songs(),
-        "archipelago.json": dataclasses.asdict(ap_json),
     }
 
     root = Path(__file__).parent.parent
