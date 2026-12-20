@@ -13,7 +13,14 @@ from ..Locations import ManualLocation
 from ..Data import game_table, item_table, location_table, region_table
 
 # These helper methods allow you to determine if an option has been set, or what its value is, for any player in the multiworld
-from ..Helpers import is_option_enabled, get_option_value, format_state_prog_items_key, ProgItemsCat, remove_specific_item
+from ..Helpers import (
+    is_option_enabled,
+    get_option_value,
+    format_state_prog_items_key,
+    ProgItemsCat,
+    remove_specific_item,
+    load_data_file,
+)
 
 # calling logging.info("message") anywhere below in this file will output the message to both console and log file
 import logging
@@ -29,7 +36,6 @@ import logging
 ## The create_item method is used by plando and start_inventory settings to create an item from an item name.
 ## The fill_slot_data method will be used to send data to the Manual client for later use, like deathlink.
 ########################################################################################
-
 
 
 # Use this function to change the valid filler items to be created to replace item links or starting items.
@@ -87,21 +93,22 @@ def before_create_items_place_items(item_pool: list, world: World, multiworld: M
 def before_create_items_starting(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
     return item_pool
 
+
 # The item pool after starting items are processed but before filler is added, in case you want to see the raw item pool at that stage
-def before_create_items_filler(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
+def before_create_items_filler(
+    item_pool: list[Item], world: World, multiworld: MultiWorld, player: int
+) -> list:
     # Use this hook to remove items from the item pool
-    itemNamesToRemove: list[str] = [] # List of item names
+    # itemNamesToRemove: list[str] = [] # List of item names
 
     # Add your code here to calculate which items to remove.
     #
     # Because multiple copies of an item can exist, you need to add an item name
     # to the list multiple times if you want to remove multiple copies of it.
 
-    for itemName in itemNamesToRemove:
-        item = next(i for i in item_pool if i.name == itemName)
-        remove_specific_item(item_pool, item)
-
-    return item_pool
+    # for itemName in itemNamesToRemove:
+    #     item = next(i for i in item_pool if i.name == itemName)
+    #     remove_specific_item(item_pool, item)
 
     # Some other useful hook options:
 
@@ -110,6 +117,38 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
     # item_to_place = next(i for i in item_pool if i.name == "Item Name")
     # location.place_locked_item(item_to_place)
     # remove_specific_item(item_pool, item_to_place)
+
+    # for loc in multiworld.get_filled_locations(player):
+    #     loc.item
+
+    def get_location_by_name(name: str):
+        for l in multiworld.get_unfilled_locations(player=player):
+            if l.name == name:
+                return l
+        raise Exception(f'Failed to find location by name "{name}"')
+
+    def get_item_by_name(name: str):
+        for i in item_pool:
+            if i.name == name:
+                return i
+        raise Exception(f'Failed to find unplaced item by name "{name}"')
+
+    def place_item_at_location(item_name: str, location_name: str):
+        location = get_location_by_name(location_name)
+        item = get_item_by_name(item_name)
+        location.place_locked_item(item)
+        remove_specific_item(item_pool, item)
+
+    songs_by_group: dict[str, list[str]] = load_data_file("songs.json")
+    songs = [song for song_list in songs_by_group.values() for song in song_list]
+    goal_song = multiworld.random.choice(songs)
+
+    place_item_at_location(goal_song, "Unlock Goal Song")
+    place_item_at_location("Completed Goal Song", f"{goal_song} - 1")
+    place_item_at_location("Completed Goal Song", f"{goal_song} - 2")
+
+    return item_pool
+
 
 # The complete item pool prior to being set for generation is provided here, in case you want to make changes to it
 def after_create_items(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
