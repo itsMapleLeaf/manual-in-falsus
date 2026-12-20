@@ -47,7 +47,7 @@ def __generate_world_data() -> "WorldData":
         [song for song_list in songs_by_category.values() for song in song_list]
     )
 
-    songs_category = "Songs"
+    songs_category = "(Songs)"
 
     game = GameData(
         game="InFalsus",
@@ -73,7 +73,7 @@ def __generate_world_data() -> "WorldData":
             "The percentage of remnants required to complete your multiworld",
             range_start=0,
             range_end=100,
-            default=80,
+            default=50,
         ),
     }
 
@@ -82,7 +82,7 @@ def __generate_world_data() -> "WorldData":
 
     remnant = ItemData(
         name="Remnant",
-        category=["Remnants"],
+        category=["(Remnants)"],
         progression=True,
     )
     items.append(remnant)
@@ -102,6 +102,7 @@ def __generate_world_data() -> "WorldData":
                 "{OptionCountPercent(%s, %s)}"
                 % (remnant["name"], required_remnant_percentage_option)
             ),
+            prehint=True,
         )
     )
 
@@ -187,6 +188,8 @@ def __main():
     custom_worlds_dir = root / ".local/Archipelago/custom_worlds"
     os.makedirs(custom_worlds_dir, exist_ok=True)
     shutil.copy(apworld, custom_worlds_dir)
+
+    shutil.copy(apworld, "C:/ProgramData/Archipelago/custom_worlds")
 
 
 if __name__ == "__main__":

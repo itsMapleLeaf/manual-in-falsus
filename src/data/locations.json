@@ -4,7 +4,8 @@
 		"category": [
 			"(Goal)"
 		],
-		"requires": "{OptionCountPercent(Remnant, required_remnant_percentage)}"
+		"requires": "{OptionCountPercent(Remnant, required_remnant_percentage)}",
+		"prehint": true
 	},
 	{
 		"name": "Completed Goal Song",
@@ -17,7 +18,7 @@
 	{
 		"name": "Be There - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Be There|"
@@ -25,7 +26,7 @@
 	{
 		"name": "Be There - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Be There|"
@@ -33,7 +34,7 @@
 	{
 		"name": "Cryogenic - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Cryogenic|"
@@ -41,7 +42,7 @@
 	{
 		"name": "Cryogenic - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Cryogenic|"
@@ -49,7 +50,7 @@
 	{
 		"name": "Cyaegha - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Cyaegha|"
@@ -57,7 +58,7 @@
 	{
 		"name": "Cyaegha - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Cyaegha|"
@@ -65,7 +66,7 @@
 	{
 		"name": "Forbidden Souls - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Forbidden Souls|"
@@ -73,7 +74,7 @@
 	{
 		"name": "Forbidden Souls - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Forbidden Souls|"
@@ -81,7 +82,7 @@
 	{
 		"name": "Ghost Ray - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Ghost Ray|"
@@ -89,7 +90,7 @@
 	{
 		"name": "Ghost Ray - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Ghost Ray|"
@@ -97,7 +98,7 @@
 	{
 		"name": "Hyaloüyne - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Hyaloüyne|"
@@ -105,7 +106,7 @@
 	{
 		"name": "Hyaloüyne - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Hyaloüyne|"
@@ -113,7 +114,7 @@
 	{
 		"name": "MIRINAE - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|MIRINAE|"
@@ -121,7 +122,7 @@
 	{
 		"name": "MIRINAE - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|MIRINAE|"
@@ -129,7 +130,7 @@
 	{
 		"name": "Ordirehv - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Ordirehv|"
@@ -137,7 +138,7 @@
 	{
 		"name": "Ordirehv - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Ordirehv|"
@@ -145,7 +146,7 @@
 	{
 		"name": "à la mode - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|à la mode|"
@@ -153,7 +154,7 @@
 	{
 		"name": "à la mode - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|à la mode|"
@@ -161,7 +162,7 @@
 	{
 		"name": "Elysium - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Elysium|"
@@ -169,7 +170,7 @@
 	{
 		"name": "Elysium - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Elysium|"
@@ -177,7 +178,7 @@
 	{
 		"name": "Reverie For The Another Sphere - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Reverie For The Another Sphere|"
@@ -185,7 +186,7 @@
 	{
 		"name": "Reverie For The Another Sphere - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|Reverie For The Another Sphere|"
@@ -193,7 +194,7 @@
 	{
 		"name": "See the Lights! - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|See the Lights!|"
@@ -201,7 +202,7 @@
 	{
 		"name": "See the Lights! - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"requires": "|See the Lights!|"
@@ -209,7 +210,7 @@
 	{
 		"name": "Altered Edge - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|Altered Edge|"
@@ -217,7 +218,7 @@
 	{
 		"name": "Altered Edge - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|Altered Edge|"
@@ -225,7 +226,7 @@
 	{
 		"name": "Deep Into The Vibe - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|Deep Into The Vibe|"
@@ -233,7 +234,7 @@
 	{
 		"name": "Deep Into The Vibe - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|Deep Into The Vibe|"
@@ -241,7 +242,7 @@
 	{
 		"name": "F0 CHA0S - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|F0 CHA0S|"
@@ -249,7 +250,7 @@
 	{
 		"name": "F0 CHA0S - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|F0 CHA0S|"
@@ -257,7 +258,7 @@
 	{
 		"name": "Latent Duality - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|Latent Duality|"
@@ -265,7 +266,7 @@
 	{
 		"name": "Latent Duality - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|Latent Duality|"
@@ -273,7 +274,7 @@
 	{
 		"name": "Memories in Noise - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|Memories in Noise|"
@@ -281,7 +282,7 @@
 	{
 		"name": "Memories in Noise - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|Memories in Noise|"
@@ -289,7 +290,7 @@
 	{
 		"name": "New Vision - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|New Vision|"
@@ -297,7 +298,7 @@
 	{
 		"name": "New Vision - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|New Vision|"
@@ -305,7 +306,7 @@
 	{
 		"name": "Transparency - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|Transparency|"
@@ -313,7 +314,7 @@
 	{
 		"name": "Transparency - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|Transparency|"
@@ -321,7 +322,7 @@
 	{
 		"name": "WonderRoom2.0 - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|WonderRoom2.0|"
@@ -329,7 +330,7 @@
 	{
 		"name": "WonderRoom2.0 - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|WonderRoom2.0|"
@@ -337,7 +338,7 @@
 	{
 		"name": "ZFC - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|ZFC|"
@@ -345,7 +346,7 @@
 	{
 		"name": "ZFC - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"requires": "|ZFC|"
@@ -353,7 +354,7 @@
 	{
 		"name": "Chronomia - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|Chronomia|"
@@ -361,7 +362,7 @@
 	{
 		"name": "Chronomia - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|Chronomia|"
@@ -369,7 +370,7 @@
 	{
 		"name": "Enigma - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|Enigma|"
@@ -377,7 +378,7 @@
 	{
 		"name": "Enigma - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|Enigma|"
@@ -385,7 +386,7 @@
 	{
 		"name": "FFFF (Feel Fall For False) - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|FFFF (Feel Fall For False)|"
@@ -393,7 +394,7 @@
 	{
 		"name": "FFFF (Feel Fall For False) - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|FFFF (Feel Fall For False)|"
@@ -401,7 +402,7 @@
 	{
 		"name": "Greyscale City - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|Greyscale City|"
@@ -409,7 +410,7 @@
 	{
 		"name": "Greyscale City - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|Greyscale City|"
@@ -417,7 +418,7 @@
 	{
 		"name": "Hanabi - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|Hanabi|"
@@ -425,7 +426,7 @@
 	{
 		"name": "Hanabi - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|Hanabi|"
@@ -433,7 +434,7 @@
 	{
 		"name": "init() - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|init()|"
@@ -441,7 +442,7 @@
 	{
 		"name": "init() - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|init()|"
@@ -449,7 +450,7 @@
 	{
 		"name": "M / O / O / N / D / I / V / E / R - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|M / O / O / N / D / I / V / E / R|"
@@ -457,7 +458,7 @@
 	{
 		"name": "M / O / O / N / D / I / V / E / R - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|M / O / O / N / D / I / V / E / R|"
@@ -465,7 +466,7 @@
 	{
 		"name": "Minerva - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|Minerva|"
@@ -473,7 +474,7 @@
 	{
 		"name": "Minerva - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|Minerva|"
@@ -481,7 +482,7 @@
 	{
 		"name": "Sin Utopia - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|Sin Utopia|"
@@ -489,7 +490,7 @@
 	{
 		"name": "Sin Utopia - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|Sin Utopia|"
@@ -497,7 +498,7 @@
 	{
 		"name": "With Truth - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|With Truth|"
@@ -505,7 +506,7 @@
 	{
 		"name": "With Truth - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"requires": "|With Truth|"
@@ -513,7 +514,7 @@
 	{
 		"name": "cylin - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|cylin|"
@@ -521,7 +522,7 @@
 	{
 		"name": "cylin - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|cylin|"
@@ -529,7 +530,7 @@
 	{
 		"name": "Everything - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Everything|"
@@ -537,7 +538,7 @@
 	{
 		"name": "Everything - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Everything|"
@@ -545,7 +546,7 @@
 	{
 		"name": "Kirapico Riot Kirapicorin - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Kirapico Riot Kirapicorin|"
@@ -553,7 +554,7 @@
 	{
 		"name": "Kirapico Riot Kirapicorin - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Kirapico Riot Kirapicorin|"
@@ -561,7 +562,7 @@
 	{
 		"name": "Lights Out - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Lights Out|"
@@ -569,7 +570,7 @@
 	{
 		"name": "Lights Out - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Lights Out|"
@@ -577,7 +578,7 @@
 	{
 		"name": "Mémoire - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Mémoire|"
@@ -585,7 +586,7 @@
 	{
 		"name": "Mémoire - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Mémoire|"
@@ -593,7 +594,7 @@
 	{
 		"name": "NEONViSION - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|NEONViSION|"
@@ -601,7 +602,7 @@
 	{
 		"name": "NEONViSION - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|NEONViSION|"
@@ -609,7 +610,7 @@
 	{
 		"name": "papillon blanc - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|papillon blanc|"
@@ -617,7 +618,7 @@
 	{
 		"name": "papillon blanc - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|papillon blanc|"
@@ -625,7 +626,7 @@
 	{
 		"name": "Primeval Texture - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Primeval Texture|"
@@ -633,7 +634,7 @@
 	{
 		"name": "Primeval Texture - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Primeval Texture|"
@@ -641,7 +642,7 @@
 	{
 		"name": "Things I Treasure - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Things I Treasure|"
@@ -649,7 +650,7 @@
 	{
 		"name": "Things I Treasure - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Things I Treasure|"
@@ -657,7 +658,7 @@
 	{
 		"name": "Chaoticism Legacy - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Chaoticism Legacy|"
@@ -665,7 +666,7 @@
 	{
 		"name": "Chaoticism Legacy - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Chaoticism Legacy|"
@@ -673,7 +674,7 @@
 	{
 		"name": "code Leviathan - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|code Leviathan|"
@@ -681,7 +682,7 @@
 	{
 		"name": "code Leviathan - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|code Leviathan|"
@@ -689,7 +690,7 @@
 	{
 		"name": "Cold Sea - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Cold Sea|"
@@ -697,7 +698,7 @@
 	{
 		"name": "Cold Sea - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Cold Sea|"
@@ -705,7 +706,7 @@
 	{
 		"name": "Falling Shadow - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Falling Shadow|"
@@ -713,7 +714,7 @@
 	{
 		"name": "Falling Shadow - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Falling Shadow|"
@@ -721,7 +722,7 @@
 	{
 		"name": "Live Fast Die Young - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Live Fast Die Young|"
@@ -729,7 +730,7 @@
 	{
 		"name": "Live Fast Die Young - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Live Fast Die Young|"
@@ -737,7 +738,7 @@
 	{
 		"name": "My Deadly Sins - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|My Deadly Sins|"
@@ -745,7 +746,7 @@
 	{
 		"name": "My Deadly Sins - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|My Deadly Sins|"
@@ -753,7 +754,7 @@
 	{
 		"name": "Re Flection - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Re Flection|"
@@ -761,7 +762,7 @@
 	{
 		"name": "Re Flection - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Re Flection|"
@@ -769,7 +770,7 @@
 	{
 		"name": "Reconnect - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Reconnect|"
@@ -777,7 +778,7 @@
 	{
 		"name": "Reconnect - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Reconnect|"
@@ -785,7 +786,7 @@
 	{
 		"name": "Self-confrontatioN - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Self-confrontatioN|"
@@ -793,7 +794,7 @@
 	{
 		"name": "Self-confrontatioN - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Self-confrontatioN|"
@@ -801,7 +802,7 @@
 	{
 		"name": "should have been - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|should have been|"
@@ -809,7 +810,7 @@
 	{
 		"name": "should have been - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|should have been|"
@@ -817,7 +818,7 @@
 	{
 		"name": "Trajectory of Hope - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Trajectory of Hope|"
@@ -825,7 +826,7 @@
 	{
 		"name": "Trajectory of Hope - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Trajectory of Hope|"
@@ -833,7 +834,7 @@
 	{
 		"name": "Vesper - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Vesper|"
@@ -841,7 +842,7 @@
 	{
 		"name": "Vesper - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|Vesper|"
@@ -849,7 +850,7 @@
 	{
 		"name": "yggthrasir - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|yggthrasir|"
@@ -857,7 +858,7 @@
 	{
 		"name": "yggthrasir - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"requires": "|yggthrasir|"
@@ -865,7 +866,7 @@
 	{
 		"name": "Albedo - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Albedo|"
@@ -873,7 +874,7 @@
 	{
 		"name": "Albedo - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Albedo|"
@@ -881,7 +882,7 @@
 	{
 		"name": "Chronophobia - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Chronophobia|"
@@ -889,7 +890,7 @@
 	{
 		"name": "Chronophobia - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Chronophobia|"
@@ -897,7 +898,7 @@
 	{
 		"name": "Destr0yer - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Destr0yer|"
@@ -905,7 +906,7 @@
 	{
 		"name": "Destr0yer - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Destr0yer|"
@@ -913,7 +914,7 @@
 	{
 		"name": "EXCEED MIND LIMIT - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|EXCEED MIND LIMIT|"
@@ -921,7 +922,7 @@
 	{
 		"name": "EXCEED MIND LIMIT - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|EXCEED MIND LIMIT|"
@@ -929,7 +930,7 @@
 	{
 		"name": "Falsequre - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Falsequre|"
@@ -937,7 +938,7 @@
 	{
 		"name": "Falsequre - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Falsequre|"
@@ -945,7 +946,7 @@
 	{
 		"name": "Hollow - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Hollow|"
@@ -953,7 +954,7 @@
 	{
 		"name": "Hollow - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Hollow|"
@@ -961,7 +962,7 @@
 	{
 		"name": "KIRETSU - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|KIRETSU|"
@@ -969,7 +970,7 @@
 	{
 		"name": "KIRETSU - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|KIRETSU|"
@@ -977,7 +978,7 @@
 	{
 		"name": "Moonsliders - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Moonsliders|"
@@ -985,7 +986,7 @@
 	{
 		"name": "Moonsliders - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Moonsliders|"
@@ -993,7 +994,7 @@
 	{
 		"name": "Noct Idea - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Noct Idea|"
@@ -1001,7 +1002,7 @@
 	{
 		"name": "Noct Idea - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Noct Idea|"
@@ -1009,7 +1010,7 @@
 	{
 		"name": "Now I know - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Now I know|"
@@ -1017,7 +1018,7 @@
 	{
 		"name": "Now I know - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Now I know|"
@@ -1025,7 +1026,7 @@
 	{
 		"name": "Outer Justice - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Outer Justice|"
@@ -1033,7 +1034,7 @@
 	{
 		"name": "Outer Justice - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Outer Justice|"
@@ -1041,7 +1042,7 @@
 	{
 		"name": "PhylaXron - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|PhylaXron|"
@@ -1049,7 +1050,7 @@
 	{
 		"name": "PhylaXron - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|PhylaXron|"
@@ -1057,7 +1058,7 @@
 	{
 		"name": "Rainshower - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Rainshower|"
@@ -1065,7 +1066,7 @@
 	{
 		"name": "Rainshower - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Rainshower|"
@@ -1073,7 +1074,7 @@
 	{
 		"name": "Scarlet Espada - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Scarlet Espada|"
@@ -1081,7 +1082,7 @@
 	{
 		"name": "Scarlet Espada - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Scarlet Espada|"
@@ -1089,7 +1090,7 @@
 	{
 		"name": "Shadows of Unknown - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Shadows of Unknown|"
@@ -1097,7 +1098,7 @@
 	{
 		"name": "Shadows of Unknown - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Shadows of Unknown|"
@@ -1105,7 +1106,7 @@
 	{
 		"name": "TACTOM - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|TACTOM|"
@@ -1113,7 +1114,7 @@
 	{
 		"name": "TACTOM - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|TACTOM|"
@@ -1121,7 +1122,7 @@
 	{
 		"name": "Toccata Funebre - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Toccata Funebre|"
@@ -1129,7 +1130,7 @@
 	{
 		"name": "Toccata Funebre - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Toccata Funebre|"
@@ -1137,7 +1138,7 @@
 	{
 		"name": "World Ender - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|World Ender|"
@@ -1145,7 +1146,7 @@
 	{
 		"name": "World Ender - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|World Ender|"
@@ -1153,7 +1154,7 @@
 	{
 		"name": "Zetta - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Zetta|"
@@ -1161,7 +1162,7 @@
 	{
 		"name": "Zetta - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|Zetta|"
@@ -1169,7 +1170,7 @@
 	{
 		"name": "▓ - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|▓|"
@@ -1177,7 +1178,7 @@
 	{
 		"name": "▓ - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"requires": "|▓|"
@@ -1185,7 +1186,7 @@
 	{
 		"name": "Apparently there's a cheat code to happiness - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"requires": "|Apparently there's a cheat code to happiness|"
@@ -1193,7 +1194,7 @@
 	{
 		"name": "Apparently there's a cheat code to happiness - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"requires": "|Apparently there's a cheat code to happiness|"
@@ -1201,7 +1202,7 @@
 	{
 		"name": "Lost One's Weeping - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"requires": "|Lost One's Weeping|"
@@ -1209,7 +1210,7 @@
 	{
 		"name": "Lost One's Weeping - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"requires": "|Lost One's Weeping|"
@@ -1217,7 +1218,7 @@
 	{
 		"name": "Monitoring - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"requires": "|Monitoring|"
@@ -1225,7 +1226,7 @@
 	{
 		"name": "Monitoring - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"requires": "|Monitoring|"
@@ -1233,7 +1234,7 @@
 	{
 		"name": "Non-breath oblige - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"requires": "|Non-breath oblige|"
@@ -1241,7 +1242,7 @@
 	{
 		"name": "Non-breath oblige - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"requires": "|Non-breath oblige|"
@@ -1249,7 +1250,7 @@
 	{
 		"name": "Roki - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"requires": "|Roki|"
@@ -1257,7 +1258,7 @@
 	{
 		"name": "Roki - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"requires": "|Roki|"
@@ -1265,7 +1266,7 @@
 	{
 		"name": "Disruptor Array - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Disruptor Array|"
@@ -1273,7 +1274,7 @@
 	{
 		"name": "Disruptor Array - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Disruptor Array|"
@@ -1281,7 +1282,7 @@
 	{
 		"name": "Megameteor - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Megameteor|"
@@ -1289,7 +1290,7 @@
 	{
 		"name": "Megameteor - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Megameteor|"
@@ -1297,7 +1298,7 @@
 	{
 		"name": "TECHNOPOLIS 2085 - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|TECHNOPOLIS 2085|"
@@ -1305,7 +1306,7 @@
 	{
 		"name": "TECHNOPOLIS 2085 - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|TECHNOPOLIS 2085|"
@@ -1313,7 +1314,7 @@
 	{
 		"name": "Yume no hajimari - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Yume no hajimari|"
@@ -1321,7 +1322,7 @@
 	{
 		"name": "Yume no hajimari - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Yume no hajimari|"
@@ -1329,7 +1330,7 @@
 	{
 		"name": "Space Creation Theory - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Space Creation Theory|"
@@ -1337,7 +1338,7 @@
 	{
 		"name": "Space Creation Theory - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Space Creation Theory|"
@@ -1345,7 +1346,7 @@
 	{
 		"name": "Graces of Heaven - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Graces of Heaven|"
@@ -1353,7 +1354,7 @@
 	{
 		"name": "Graces of Heaven - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Graces of Heaven|"
@@ -1361,7 +1362,7 @@
 	{
 		"name": "Wind Again - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Wind Again|"
@@ -1369,7 +1370,7 @@
 	{
 		"name": "Wind Again - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Wind Again|"
@@ -1377,7 +1378,7 @@
 	{
 		"name": "Hercules - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hercules|"
@@ -1385,7 +1386,7 @@
 	{
 		"name": "Hercules - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hercules|"
@@ -1393,7 +1394,7 @@
 	{
 		"name": "Hope Rewrites - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hope Rewrites|"
@@ -1401,7 +1402,7 @@
 	{
 		"name": "Hope Rewrites - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hope Rewrites|"
@@ -1409,7 +1410,7 @@
 	{
 		"name": "Twisted Drop Party - 1",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Twisted Drop Party|"
@@ -1417,7 +1418,7 @@
 	{
 		"name": "Twisted Drop Party - 2",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Twisted Drop Party|"

@@ -2,7 +2,7 @@
 	{
 		"name": "Remnant",
 		"category": [
-			"Remnants"
+			"(Remnants)"
 		],
 		"progression": true
 	},
@@ -14,7 +14,7 @@
 	{
 		"name": "Be There",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"progression": true
@@ -22,7 +22,7 @@
 	{
 		"name": "Cryogenic",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"progression": true
@@ -30,7 +30,7 @@
 	{
 		"name": "Cyaegha",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"progression": true
@@ -38,7 +38,7 @@
 	{
 		"name": "Forbidden Souls",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"progression": true
@@ -46,7 +46,7 @@
 	{
 		"name": "Ghost Ray",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"progression": true
@@ -54,7 +54,7 @@
 	{
 		"name": "Hyaloüyne",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"progression": true
@@ -62,7 +62,7 @@
 	{
 		"name": "MIRINAE",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"progression": true
@@ -70,7 +70,7 @@
 	{
 		"name": "Ordirehv",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"progression": true
@@ -78,7 +78,7 @@
 	{
 		"name": "à la mode",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"progression": true
@@ -86,7 +86,7 @@
 	{
 		"name": "Elysium",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"progression": true
@@ -94,7 +94,7 @@
 	{
 		"name": "Reverie For The Another Sphere",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"progression": true
@@ -102,7 +102,7 @@
 	{
 		"name": "See the Lights!",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 0.0: In Falsus"
 		],
 		"progression": true
@@ -110,7 +110,7 @@
 	{
 		"name": "Altered Edge",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"progression": true
@@ -118,7 +118,7 @@
 	{
 		"name": "Deep Into The Vibe",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"progression": true
@@ -126,7 +126,7 @@
 	{
 		"name": "F0 CHA0S",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"progression": true
@@ -134,7 +134,7 @@
 	{
 		"name": "Latent Duality",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"progression": true
@@ -142,7 +142,7 @@
 	{
 		"name": "Memories in Noise",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"progression": true
@@ -150,7 +150,7 @@
 	{
 		"name": "New Vision",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"progression": true
@@ -158,7 +158,7 @@
 	{
 		"name": "Transparency",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"progression": true
@@ -166,7 +166,7 @@
 	{
 		"name": "WonderRoom2.0",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"progression": true
@@ -174,7 +174,7 @@
 	{
 		"name": "ZFC",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 1.0: The First Lie"
 		],
 		"progression": true
@@ -182,7 +182,7 @@
 	{
 		"name": "Chronomia",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"progression": true
@@ -190,7 +190,7 @@
 	{
 		"name": "Enigma",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"progression": true
@@ -198,7 +198,7 @@
 	{
 		"name": "FFFF (Feel Fall For False)",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"progression": true
@@ -206,7 +206,7 @@
 	{
 		"name": "Greyscale City",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"progression": true
@@ -214,7 +214,7 @@
 	{
 		"name": "Hanabi",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"progression": true
@@ -222,7 +222,7 @@
 	{
 		"name": "init()",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"progression": true
@@ -230,7 +230,7 @@
 	{
 		"name": "M / O / O / N / D / I / V / E / R",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"progression": true
@@ -238,7 +238,7 @@
 	{
 		"name": "Minerva",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"progression": true
@@ -246,7 +246,7 @@
 	{
 		"name": "Sin Utopia",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"progression": true
@@ -254,7 +254,7 @@
 	{
 		"name": "With Truth",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.0: A Past Best Untold"
 		],
 		"progression": true
@@ -262,7 +262,7 @@
 	{
 		"name": "cylin",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"progression": true
@@ -270,7 +270,7 @@
 	{
 		"name": "Everything",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"progression": true
@@ -278,7 +278,7 @@
 	{
 		"name": "Kirapico Riot Kirapicorin",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"progression": true
@@ -286,7 +286,7 @@
 	{
 		"name": "Lights Out",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"progression": true
@@ -294,7 +294,7 @@
 	{
 		"name": "Mémoire",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"progression": true
@@ -302,7 +302,7 @@
 	{
 		"name": "NEONViSION",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"progression": true
@@ -310,7 +310,7 @@
 	{
 		"name": "papillon blanc",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"progression": true
@@ -318,7 +318,7 @@
 	{
 		"name": "Primeval Texture",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"progression": true
@@ -326,7 +326,7 @@
 	{
 		"name": "Things I Treasure",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 2.5: Every Moment"
 		],
 		"progression": true
@@ -334,7 +334,7 @@
 	{
 		"name": "Chaoticism Legacy",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -342,7 +342,7 @@
 	{
 		"name": "code Leviathan",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -350,7 +350,7 @@
 	{
 		"name": "Cold Sea",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -358,7 +358,7 @@
 	{
 		"name": "Falling Shadow",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -366,7 +366,7 @@
 	{
 		"name": "Live Fast Die Young",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -374,7 +374,7 @@
 	{
 		"name": "My Deadly Sins",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -382,7 +382,7 @@
 	{
 		"name": "Re Flection",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -390,7 +390,7 @@
 	{
 		"name": "Reconnect",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -398,7 +398,7 @@
 	{
 		"name": "Self-confrontatioN",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -406,7 +406,7 @@
 	{
 		"name": "should have been",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -414,7 +414,7 @@
 	{
 		"name": "Trajectory of Hope",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -422,7 +422,7 @@
 	{
 		"name": "Vesper",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -430,7 +430,7 @@
 	{
 		"name": "yggthrasir",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 3.0: Heaven's Chains"
 		],
 		"progression": true
@@ -438,7 +438,7 @@
 	{
 		"name": "Albedo",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -446,7 +446,7 @@
 	{
 		"name": "Chronophobia",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -454,7 +454,7 @@
 	{
 		"name": "Destr0yer",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -462,7 +462,7 @@
 	{
 		"name": "EXCEED MIND LIMIT",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -470,7 +470,7 @@
 	{
 		"name": "Falsequre",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -478,7 +478,7 @@
 	{
 		"name": "Hollow",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -486,7 +486,7 @@
 	{
 		"name": "KIRETSU",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -494,7 +494,7 @@
 	{
 		"name": "Moonsliders",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -502,7 +502,7 @@
 	{
 		"name": "Noct Idea",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -510,7 +510,7 @@
 	{
 		"name": "Now I know",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -518,7 +518,7 @@
 	{
 		"name": "Outer Justice",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -526,7 +526,7 @@
 	{
 		"name": "PhylaXron",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -534,7 +534,7 @@
 	{
 		"name": "Rainshower",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -542,7 +542,7 @@
 	{
 		"name": "Scarlet Espada",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -550,7 +550,7 @@
 	{
 		"name": "Shadows of Unknown",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -558,7 +558,7 @@
 	{
 		"name": "TACTOM",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -566,7 +566,7 @@
 	{
 		"name": "Toccata Funebre",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -574,7 +574,7 @@
 	{
 		"name": "World Ender",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -582,7 +582,7 @@
 	{
 		"name": "Zetta",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -590,7 +590,7 @@
 	{
 		"name": "▓",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Arc 4.0: The Hand of Calamity"
 		],
 		"progression": true
@@ -598,7 +598,7 @@
 	{
 		"name": "Apparently there's a cheat code to happiness",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"progression": true
@@ -606,7 +606,7 @@
 	{
 		"name": "Lost One's Weeping",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"progression": true
@@ -614,7 +614,7 @@
 	{
 		"name": "Monitoring",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"progression": true
@@ -622,7 +622,7 @@
 	{
 		"name": "Non-breath oblige",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"progression": true
@@ -630,7 +630,7 @@
 	{
 		"name": "Roki",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"Virtual Singers"
 		],
 		"progression": true
@@ -638,7 +638,7 @@
 	{
 		"name": "Disruptor Array",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"progression": true
@@ -646,7 +646,7 @@
 	{
 		"name": "Megameteor",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"progression": true
@@ -654,7 +654,7 @@
 	{
 		"name": "TECHNOPOLIS 2085",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"progression": true
@@ -662,7 +662,7 @@
 	{
 		"name": "Yume no hajimari",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"progression": true
@@ -670,7 +670,7 @@
 	{
 		"name": "Space Creation Theory",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"CHUNITHM Collaboration"
 		],
 		"progression": true
@@ -678,7 +678,7 @@
 	{
 		"name": "Graces of Heaven",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"progression": true
@@ -686,7 +686,7 @@
 	{
 		"name": "Wind Again",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"progression": true
@@ -694,7 +694,7 @@
 	{
 		"name": "Hercules",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"progression": true
@@ -702,7 +702,7 @@
 	{
 		"name": "Hope Rewrites",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"progression": true
@@ -710,7 +710,7 @@
 	{
 		"name": "Twisted Drop Party",
 		"category": [
-			"Songs",
+			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"progression": true

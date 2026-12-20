@@ -51,7 +51,7 @@ from .State import (
 def hook_get_filler_item_name(
     world: World, multiworld: MultiWorld, player: int
 ) -> list[str] | str | bool:
-    return "Remnant"
+    return False
 
 
 def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> None:
@@ -60,14 +60,9 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
 
-    include_songs = get_option_value(multiworld, player, "include_songs")
-    assert isinstance(include_songs, set)
-
-    exclude_songs = get_option_value(multiworld, player, "exclude_songs")
-    assert isinstance(exclude_songs, set)
-
-    total_song_count = get_option_value(multiworld, player, "song_count")
-    assert isinstance(total_song_count, int)
+    include_songs = set(get_option_value(multiworld, player, "include_songs"))
+    exclude_songs = set(get_option_value(multiworld, player, "exclude_songs"))
+    total_song_count: int = get_option_value(multiworld, player, "song_count")
 
     # print(f"Player {player}:\n\t{include_songs=}\n\t{exclude_songs=}\n\t{total_song_count=}")
 
@@ -134,6 +129,8 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 #       will create 5 items that are the "useful trap" class
 # {"Item Name": {ItemClassification.useful: 5}} <- You can also use the classification directly
 def before_create_items_all(item_config: dict[str, int|dict], world: World, multiworld: MultiWorld, player: int) -> dict[str, int|dict]:
+    song_count = len(song_pools_by_player[player])
+    item_config["Remnant"] = song_count
     return item_config
 
 # The item pool before place_item(_category) are processed, in case you want to see the raw item pool at that stage
@@ -170,11 +167,10 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         location.place_locked_item(item)
         remove_specific_item(item_pool, item)
 
-    goal_song_choices = get_option_value(multiworld, player, "goal_songs")
-    assert isinstance(goal_song_choices, set)
+    goal_song_choices = set(get_option_value(multiworld, player, "goal_songs"))
 
     if goal_song_choices == set():
-        goal_song_choices = song_pools_by_player[player]
+        goal_song_choices = set(song_pools_by_player[player])
         # print(f"Player {player}: No goal song choices given, using entire song pool")
     else:
         goal_song_choices.intersection_update(song_pools_by_player[player])

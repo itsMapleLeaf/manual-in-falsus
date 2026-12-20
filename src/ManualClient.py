@@ -524,7 +524,6 @@ class ManualContext(SuperContext):
             def get_application_config(self, defaultpath: str = "") -> str:
                 return Utils.user_path("manual_client.ini")
 
-
             def build_config(self, config: ConfigParser):
                 super().build_config(config)
                 config.setdefaults("manual", {
@@ -865,7 +864,6 @@ class ManualContext(SuperContext):
                         if category not in self.listed_items:
                             self.listed_items[category] = []
 
-
                 # Items are not received on connect, so don't bother attempting to work with received items here
 
                 if not self.ctx.location_table and not hasattr(AutoWorldRegister.world_types[self.ctx.game], 'location_name_to_location'):
@@ -929,7 +927,6 @@ class ManualContext(SuperContext):
                         return natural_sort_key(get_location_key(key))
                     for category in self.listed_locations:
                         self.listed_locations[category].sort(key=alphanum_key, reverse=loc_sorting < 0)
-
 
                 items_length = len(self.ctx.items_received)
                 tracker_panel_scrollable = TrackerLayoutScrollable(do_scroll=(False, True), bar_width=10)
@@ -1298,7 +1295,7 @@ class ManualContext(SuperContext):
                                                 continue
 
                                         if location_button.id and location_button.id not in self.ctx.missing_locations:
-                                            logger.info("location button being removed: " + location_button.text)
+                                            # logger.info("location button being removed: " + location_button.text)
                                             buttons_to_remove.append(location_button)
                                             continue
 
