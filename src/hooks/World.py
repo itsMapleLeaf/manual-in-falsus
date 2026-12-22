@@ -26,6 +26,7 @@ from ..Helpers import (
 # calling logging.info("message") anywhere below in this file will output the message to both console and log file
 import logging
 import math
+import re
 
 # Local world state
 from .State import (
@@ -89,10 +90,13 @@ def before_create_regions(world: World, multiworld: MultiWorld, player: int):
         f"Player {player}:\n\t{include_songs=}\n\t{exclude_songs=}\n\t{total_song_count=}"
     )
 
-    songs_by_group: dict[str, list[str]] = load_data_file("songs.json")
-    songs = set(song for song_list in songs_by_group.values() for song in song_list)
+    song_data = load_data_file("songs.json")
+    song_names = set(
+        str(entry["title"] if "title" in entry else key)
+        for (key, entry) in song_data["songs"].items()
+    )
 
-    player_songs = set[str](include_songs)
+    player_songs = set(include_songs)
 
     if len(player_songs) < total_song_count:
         remaining_song_count = total_song_count - len(player_songs)
@@ -101,7 +105,7 @@ def before_create_regions(world: World, multiworld: MultiWorld, player: int):
         )
         player_songs.update(
             multiworld.random.sample(
-                list(songs - player_songs - exclude_songs),
+                list(song_names - player_songs - exclude_songs),
                 k=remaining_song_count,
             )
         )
@@ -110,12 +114,12 @@ def before_create_regions(world: World, multiworld: MultiWorld, player: int):
     logging.debug(f"Player {player} song pool: {song_pools_by_player[player]}")
 
     disabled_items_by_player[player] = set(
-        song for song in songs if song not in player_songs
+        re.sub(r"\s*:\s*", " ", song) for song in song_names if song not in player_songs
     )
 
     disabled_locations_by_player[player] = set(
         location
-        for song in songs
+        for song in song_names
         if song not in player_songs
         for location in (f"{song} - 1", f"{song} - 2")
     )
@@ -200,7 +204,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
     goal_songs_by_player[player] = goal_song
     logging.debug(f"Player {player}: {goal_song=}")
 
-    place_item_at_location(goal_song, "Unlock Goal Song")
+    place_item_at_location(re.sub(r"\s*:\s*", " ", goal_song), "Unlock Goal Song")
     place_item_at_location("Completed Goal Song", f"{goal_song} - 1")
     place_item_at_location("Completed Goal Song", f"{goal_song} - 2")
 

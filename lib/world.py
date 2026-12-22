@@ -1,8 +1,12 @@
+import re
 from lib.env import is_release_mode
-import os
+import json
+from lib.paths import root_dir
+from collections.abc import Mapping, Sequence
+from dataclasses import dataclass
 from functools import cache
 
-from lib.types import (
+from .types import (
     WorldData,
     GameData,
     StartingItemData,
@@ -13,34 +17,33 @@ from lib.types import (
     CoreOptionsData,
 )
 
+@dataclass
+class SongData:
+    title: str
+    group: str
+    levels: Mapping[str, int]
+
 
 @cache
-def load_songs():
-    songs_by_category: dict[str, list[str]] = {}
+def load_songs() -> Sequence[SongData]:
+    with open(root_dir / "src/data/songs.json", encoding="utf8") as f:
+        data = json.load(f)
 
-    with open("data/songs.txt") as f:
-        current_cat = ""
-        for line in f.readlines():
-            line = line.strip()
-            if line == "":
-                continue
-
-            if line.startswith("##"):
-                current_cat = line[2:].strip()
-            else:
-                if current_cat not in songs_by_category:
-                    songs_by_category[current_cat] = []
-                songs_by_category[current_cat].append(line.strip())
-
-    return songs_by_category
+    return [
+        SongData(
+            title=entry["title"] if "title" in entry else key,
+            group=entry["arc"],
+            levels={
+                key: entry["level"] for (key, entry) in entry["difficulties"].items()
+            },
+        )
+        for (key, entry) in data["songs"].items()
+    ]
 
 
-def generate_world_data() -> "WorldData":
-    songs_by_category = load_songs()
-
-    total_song_count = len(
-        [song for song_list in songs_by_category.values() for song in song_list]
-    )
+def generate_world_data() -> WorldData:
+    songs = load_songs()
+    total_song_count = len(songs)
 
     songs_category = "(Songs)"
 
@@ -113,23 +116,22 @@ def generate_world_data() -> "WorldData":
         )
     )
 
-    for category, songs in load_songs().items():
-        for song in songs:
-            item = ItemData(
-                name=song,
-                category=[songs_category, category],
-                progression=True,
-            )
-            items.append(item)
+    for song in songs:
+        item = ItemData(
+            name=re.sub(r"\s*:\s*", " ", song.title),
+            category=[songs_category, song.group],
+            progression=True,
+        )
+        items.append(item)
 
-            for i in range(2):
-                locations.append(
-                    LocationData(
-                        name=f"{song} - {i + 1}",
-                        category=[songs_category, category],
-                        requires=f"|{item['name']}|",
-                    )
+        for i in range(2):
+            locations.append(
+                LocationData(
+                    name=f"{song.title} - {i + 1}",
+                    category=[songs_category, song.group],
+                    requires=f"|{item['name']}|",
                 )
+            )
 
     return WorldData(
         game=game,

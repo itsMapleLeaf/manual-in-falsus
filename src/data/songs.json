@@ -1,108 +1,4680 @@
 {
-	"Arc 0.0: In Falsus": [
-		"Be There",
-		"Cryogenic",
-		"Cyaegha",
-		"Forbidden Souls",
-		"Ghost Ray",
-		"Hyaloüyne",
-		"MIRINAE",
-		"Ordirehv",
-		"à la mode",
-		"Elysium",
-		"Reverie For The Another Sphere",
-		"See the Lights!"
-	],
-	"Arc 1.0: The First Lie": [
-		"Altered Edge",
-		"Deep Into The Vibe",
-		"F0 CHA0S",
-		"Latent Duality",
-		"Memories in Noise",
-		"New Vision",
-		"Transparency",
-		"WonderRoom2.0",
-		"ZFC"
-	],
-	"Arc 2.0: A Past Best Untold": [
-		"Chronomia",
-		"Enigma",
-		"FFFF (Feel Fall For False)",
-		"Greyscale City",
-		"Hanabi",
-		"init()",
-		"M / O / O / N / D / I / V / E / R",
-		"Minerva",
-		"Sin Utopia",
-		"With Truth"
-	],
-	"Arc 2.5: Every Moment": [
-		"cylin",
-		"Everything",
-		"Kirapico Riot Kirapicorin",
-		"Lights Out",
-		"Mémoire",
-		"NEONViSION",
-		"papillon blanc",
-		"Primeval Texture",
-		"Things I Treasure"
-	],
-	"Arc 3.0: Heaven's Chains": [
-		"Chaoticism Legacy",
-		"code Leviathan",
-		"Cold Sea",
-		"Falling Shadow",
-		"Live Fast Die Young",
-		"My Deadly Sins",
-		"Re Flection",
-		"Reconnect",
-		"Self-confrontatioN",
-		"should have been",
-		"Trajectory of Hope",
-		"Vesper",
-		"yggthrasir"
-	],
-	"Arc 4.0: The Hand of Calamity": [
-		"Albedo",
-		"Chronophobia",
-		"Destr0yer",
-		"EXCEED MIND LIMIT",
-		"Falsequre",
-		"Hollow",
-		"KIRETSU",
-		"Moonsliders",
-		"Noct Idea",
-		"Now I know",
-		"Outer Justice",
-		"PhylaXron",
-		"Rainshower",
-		"Scarlet Espada",
-		"Shadows of Unknown",
-		"TACTOM",
-		"Toccata Funebre",
-		"World Ender",
-		"Zetta",
-		"▓"
-	],
-	"Virtual Singers": [
-		"Apparently there's a cheat code to happiness",
-		"Lost One's Weeping",
-		"Monitoring",
-		"Non-breath oblige",
-		"Roki"
-	],
-	"CHUNITHM Collaboration": [
-		"Disruptor Array",
-		"Megameteor",
-		"TECHNOPOLIS 2085",
-		"Yume no hajimari",
-		"Space Creation Theory"
-	],
-	"HARDCORE TANO*C Collaboration": [
-		"Graces of Heaven",
-		"Wind Again",
-		"Hercules",
-		"Hope Rewrites",
-		"Twisted Drop Party"
+	"songs": {
+		"Reconnect": {
+			"id": "reconnect",
+			"artist": "BlackY feat. Risa Yuzuki",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": 184,
+			"length": "2:36",
+			"jacketdesigner": "猫山桜梨",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 82,
+						"hold": 139,
+						"field": 196,
+						"flick": 26
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 111,
+						"hold": 256,
+						"field": 233,
+						"flick": 60
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 140,
+						"hold": 808,
+						"field": 553,
+						"flick": 169
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 234,
+						"hold": 687,
+						"field": 529,
+						"flick": 191
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Code:Leviathan": {
+			"id": "codeleviathan",
+			"title": "code:Leviathan",
+			"artist": "kanone",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": 163,
+			"length": "2:47",
+			"jacketdesigner": "NOMISAKI",
+			"difficulties": {
+				"min": {
+					"level": 5,
+					"notes": {
+						"tap": 156,
+						"hold": 253,
+						"field": 236,
+						"flick": 73
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 8,
+					"notes": {
+						"tap": 223,
+						"hold": 607,
+						"field": 269,
+						"flick": 145
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 11,
+					"notes": {
+						"tap": 491,
+						"hold": 569,
+						"field": 319,
+						"flick": 208
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 14,
+					"notes": {
+						"tap": 755,
+						"hold": 660,
+						"field": 575,
+						"flick": 443
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Falsequre": {
+			"id": "falsequre",
+			"artist": "Blacklolita",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 175,
+			"length": "2:30",
+			"jacketdesigner": "LENTAIN",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 86,
+						"hold": 199,
+						"field": 118,
+						"flick": 33
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 182,
+						"hold": 252,
+						"field": 187,
+						"flick": 65
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 302,
+						"hold": 446,
+						"field": 552,
+						"flick": 321
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 482,
+						"hold": 624,
+						"field": 436,
+						"flick": 296
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Shadows of Unknown": {
+			"id": "shadowsofunknown",
+			"artist": "Sad Keyboard Guy feat. vally.exe",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 190,
+			"length": "2:38",
+			"jacketdesigner": "Toriki",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 108,
+						"hold": 123,
+						"field": 430,
+						"flick": 38
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 168,
+						"hold": 225,
+						"field": 415,
+						"flick": 70
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 251,
+						"hold": 555,
+						"field": 564,
+						"flick": 229
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 305,
+						"hold": 671,
+						"field": 709,
+						"flick": 228
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"Hyaloüyne": {
+			"id": "hyalouyne",
+			"artist": "ak+q",
+			"version": "0.2.0",
+			"arc": "In Falsus",
+			"bpm": 152,
+			"length": "2:33",
+			"jacketdesigner": "アオノアオ",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 115,
+						"hold": 155,
+						"field": 140,
+						"flick": 39
+					},
+					"chartdesigner": "Toaster + Nitro"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 228,
+						"hold": 329,
+						"field": 163,
+						"flick": 68
+					},
+					"chartdesigner": "Toaster + Nitro"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 367,
+						"hold": 170,
+						"field": 374,
+						"flick": 150
+					},
+					"chartdesigner": "Toaster + Nitro"
+				},
+				"fbd": {
+					"version": "1.0.2c",
+					"level": 12,
+					"notes": {
+						"tap": 441,
+						"hold": 588,
+						"field": 368,
+						"flick": 254
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Cold Sea": {
+			"id": "coldsea",
+			"artist": "Sakuzyo",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": 174,
+			"length": "2:35",
+			"jacketdesigner": "fixro2n",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 161,
+						"hold": 150,
+						"field": 160,
+						"flick": 56
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 210,
+						"hold": 343,
+						"field": 222,
+						"flick": 108
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 11,
+					"notes": {
+						"tap": 400,
+						"hold": 319,
+						"field": 437,
+						"flick": 126
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 633,
+						"hold": 793,
+						"field": 663,
+						"flick": 250
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Cryogenic": {
+			"id": "cryogenic",
+			"artist": "Camellia ft. Petra Gurin",
+			"version": "0.2.0",
+			"arc": "In Falsus",
+			"bpm": 145,
+			"length": "2:20",
+			"jacketdesigner": "アオノアオ + Vormis.",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 55,
+						"hold": 86,
+						"field": 184,
+						"flick": 48
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 143,
+						"hold": 135,
+						"field": 133,
+						"flick": 63
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 119,
+						"hold": 432,
+						"field": 253,
+						"flick": 176
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"version": "1.0.2c",
+					"level": 12,
+					"notes": {
+						"tap": 193,
+						"hold": 880,
+						"field": 361,
+						"flick": 436
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"À la mode": {
+			"id": "alamode",
+			"title": "à la mode",
+			"artist": "aran",
+			"version": "0.2.0",
+			"arc": "In Falsus",
+			"bpm": 140,
+			"length": "2:15",
+			"jacketdesigner": "RYANE",
+			"difficulties": {
+				"min": {
+					"level": 1,
+					"notes": {
+						"tap": 38,
+						"hold": 96,
+						"field": 176,
+						"flick": 20
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 88,
+						"hold": 84,
+						"field": 206,
+						"flick": 82
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 184,
+						"hold": 314,
+						"field": 248,
+						"flick": 187
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 409,
+						"hold": 267,
+						"field": 262,
+						"flick": 160
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"New Vision": {
+			"id": "newvision",
+			"artist": "ii/night feat. shizuki",
+			"version": "1.0.2c",
+			"arc": "Arc 1: The First Lie",
+			"bpm": 181,
+			"length": "2:24",
+			"jacketdesigner": "茶野そめは",
+			"difficulties": {
+				"min": {
+					"level": 1,
+					"notes": {
+						"tap": 38,
+						"hold": 98,
+						"field": 210,
+						"flick": 27
+					},
+					"chartdesigner": "en + Toaster"
+				},
+				"evo": {
+					"level": 4,
+					"notes": {
+						"tap": 95,
+						"hold": 188,
+						"field": 268,
+						"flick": 21
+					},
+					"chartdesigner": "en + Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 219,
+						"hold": 607,
+						"field": 586,
+						"flick": 101
+					},
+					"chartdesigner": "en + Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 231,
+						"hold": 703,
+						"field": 402,
+						"flick": 152
+					},
+					"chartdesigner": "Dex"
+				}
+			}
+		},
+		"Sin Utopia": {
+			"id": "sinutopia",
+			"artist": "Kobaryo",
+			"version": "1.0.2c",
+			"arc": "Arc 2: A Past Best Untold",
+			"bpm": "141-282",
+			"length": "2:31",
+			"jacketdesigner": "しょくむら",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 118,
+						"hold": 93,
+						"field": 193,
+						"flick": 31
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 240,
+						"hold": 205,
+						"field": 157,
+						"flick": 89
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 364,
+						"hold": 305,
+						"field": 366,
+						"flick": 211
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 532,
+						"hold": 515,
+						"field": 456,
+						"flick": 359
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"MIRINAE": {
+			"id": "mirinae",
+			"artist": "TAK × Zekk",
+			"version": "1.0.2c",
+			"arc": "In Falsus",
+			"bpm": 180,
+			"length": "2:38",
+			"jacketdesigner": "すずなし",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 73,
+						"hold": 139,
+						"field": 176,
+						"flick": 41
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 179,
+						"hold": 129,
+						"field": 194,
+						"flick": 136
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 223,
+						"hold": 252,
+						"field": 371,
+						"flick": 198
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 497,
+						"hold": 456,
+						"field": 391,
+						"flick": 315
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"Ordirehv": {
+			"id": "ordirehv",
+			"artist": "Feryquitous",
+			"version": "0.2.0",
+			"arc": "In Falsus",
+			"bpm": 191,
+			"length": "2:30",
+			"jacketdesigner": "Vormis.",
+			"difficulties": {
+				"min": {
+					"level": 1,
+					"notes": {
+						"tap": 46,
+						"hold": 114,
+						"field": 278,
+						"flick": 35
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 4,
+					"notes": {
+						"tap": 129,
+						"hold": 64,
+						"field": 254,
+						"flick": 35
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": 190,
+						"hold": 342,
+						"field": 414,
+						"flick": 94
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 10,
+					"notes": {
+						"tap": 249,
+						"hold": 565,
+						"field": 334,
+						"flick": 94
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Ghost Ray": {
+			"id": "ghostray",
+			"artist": "Qlarabelle \u0026 crayvxn",
+			"version": "0.2.0",
+			"arc": "In Falsus",
+			"bpm": 157,
+			"length": "2:35",
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 1,
+					"notes": {
+						"tap": 46,
+						"hold": 137,
+						"field": 248,
+						"flick": 14
+					},
+					"chartdesigner": "en"
+				},
+				"evo": {
+					"level": 4,
+					"notes": {
+						"tap": 64,
+						"hold": 243,
+						"field": 250,
+						"flick": 42
+					},
+					"chartdesigner": "en"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": 65,
+						"hold": 486,
+						"field": 346,
+						"flick": 179
+					},
+					"chartdesigner": "en"
+				},
+				"fbd": {
+					"level": 10,
+					"notes": {
+						"tap": 180,
+						"hold": 660,
+						"field": 360,
+						"flick": 284
+					},
+					"chartdesigner": "en + Toaster"
+				}
+			}
+		},
+		"Albedo": {
+			"id": "albedo",
+			"artist": "void (Mournfinale)",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 163,
+			"length": "2:47",
+			"jacketdesigner": "辷",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 111,
+						"hold": 72,
+						"field": 318,
+						"flick": 43
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 150,
+						"hold": 179,
+						"field": 380,
+						"flick": 85
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 221,
+						"hold": 655,
+						"field": 594,
+						"flick": 253
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 486,
+						"hold": 856,
+						"field": 550,
+						"flick": 509
+					},
+					"chartdesigner": "Toaster + sorae"
+				}
+			}
+		},
+		"Deep Into The Vibe": {
+			"id": "deepintothevibe",
+			"artist": "rejection",
+			"version": "0.3.0",
+			"arc": "Arc 1: The First Lie",
+			"bpm": 175,
+			"length": "2:39",
+			"jacketdesigner": "Poyoshi",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 86,
+						"hold": 81,
+						"field": 282,
+						"flick": 73
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 165,
+						"hold": 178,
+						"field": 323,
+						"flick": 117
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 326,
+						"hold": 286,
+						"field": 602,
+						"flick": 192
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"version": "1.0.2c",
+					"level": 12,
+					"notes": {
+						"tap": 312,
+						"hold": 640,
+						"field": 463,
+						"flick": 255
+					},
+					"chartdesigner": "Dex + Toaster"
+				}
+			}
+		},
+		"Papillon blanc": {
+			"id": "papillonblanc",
+			"title": "papillon blanc",
+			"artist": "bermei.inazawa feat.乃花こより",
+			"version": "1.0.2c",
+			"arc": "Arc 2.5: Every Moment",
+			"bpm": "191-196",
+			"length": "2:42",
+			"jacketdesigner": "伊藤らぼ",
+			"difficulties": {
+				"min": {
+					"level": 1,
+					"notes": {
+						"tap": 68,
+						"hold": 211,
+						"field": 123,
+						"flick": 25
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 4,
+					"notes": {
+						"tap": 110,
+						"hold": 154,
+						"field": 191,
+						"flick": 74
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": 227,
+						"hold": 433,
+						"field": 158,
+						"flick": 140
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 10,
+					"notes": {
+						"tap": 301,
+						"hold": 665,
+						"field": 243,
+						"flick": 238
+					},
+					"chartdesigner": "Dex"
+				}
+			}
+		},
+		"Hollow": {
+			"id": "kuukaku",
+			"title_localized": {
+				"jp": "空殻",
+				"ro": "kuu-kaku",
+				"cn": "空殻",
+				"tw": "空殻"
+			},
+			"artist": "Camellia feat. ナノ",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 215,
+			"length": "2:38",
+			"jacketdesigner": "すずなし",
+			"difficulties": {
+				"min": {
+					"level": 5,
+					"notes": {
+						"tap": 137,
+						"hold": 362,
+						"field": 306,
+						"flick": 85
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 8,
+					"notes": {
+						"tap": 228,
+						"hold": 774,
+						"field": 313,
+						"flick": 183
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 12,
+					"notes": {
+						"tap": 462,
+						"hold": 881,
+						"field": 551,
+						"flick": 448
+					},
+					"chartdesigner": "sorae + Toaster"
+				},
+				"fbd": {
+					"level": 14,
+					"notes": {
+						"tap": 656,
+						"hold": 1095,
+						"field": 797,
+						"flick": 600
+					},
+					"chartdesigner": "Toaster + sorae"
+				}
+			},
+			"title_cn": "空殻",
+			"title_tw": "空殻"
+		},
+		"ZFC": {
+			"id": "zfc",
+			"artist": "cybermiso",
+			"version": "1.0.2c",
+			"arc": "Arc 1: The First Lie",
+			"bpm": 180,
+			"length": "2:42",
+			"jacketdesigner": "梅之シイ",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 68,
+						"hold": 141,
+						"field": 194,
+						"flick": 47
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 153,
+						"hold": 310,
+						"field": 263,
+						"flick": 57
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 308,
+						"hold": 400,
+						"field": 388,
+						"flick": 248
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 325,
+						"hold": 747,
+						"field": 425,
+						"flick": 360
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Things I Treasure": {
+			"id": "thingsitreasure",
+			"artist": "黒沢ダイスケ feat. 濱田道子",
+			"version": "1.0.2c",
+			"arc": "Arc 2.5: Every Moment",
+			"bpm": 132,
+			"length": "2:18",
+			"jacketdesigner": "花ヶ田",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 87,
+						"hold": 94,
+						"field": 150,
+						"flick": 23
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 145,
+						"hold": 108,
+						"field": 171,
+						"flick": 66
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 184,
+						"hold": 193,
+						"field": 197,
+						"flick": 139
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 321,
+						"hold": 353,
+						"field": 245,
+						"flick": 202
+					},
+					"chartdesigner": "Dex"
+				}
+			}
+		},
+		"WonderRoom2.0": {
+			"id": "wonderroom",
+			"artist": "virtual Nice dog workS",
+			"version": "1.0.2c",
+			"arc": "Arc 1: The First Lie",
+			"bpm": 150,
+			"length": "2:40",
+			"jacketdesigner": "Rei Kurashima,りたお,すとろぼ",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 124,
+						"hold": 163,
+						"field": 120,
+						"flick": 41
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 260,
+						"hold": 66,
+						"field": 120,
+						"flick": 87
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 217,
+						"hold": 190,
+						"field": 423,
+						"flick": 301
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 10,
+					"notes": {
+						"tap": 282,
+						"hold": 758,
+						"field": 242,
+						"flick": 199
+					},
+					"chartdesigner": "Dex"
+				}
+			}
+		},
+		"Forbidden Souls": {
+			"id": "forbiddensouls",
+			"artist": "Nhato",
+			"version": "1.0.2c",
+			"arc": "In Falsus",
+			"bpm": 128,
+			"length": "2:09",
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 58,
+						"hold": 64,
+						"field": 154,
+						"flick": 44
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 4,
+					"notes": {
+						"tap": 109,
+						"hold": 198,
+						"field": 133,
+						"flick": 27
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 218,
+						"hold": 311,
+						"field": 167,
+						"flick": 65
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 261,
+						"hold": 313,
+						"field": 257,
+						"flick": 162
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"Memories in Noise": {
+			"id": "sunanokioku",
+			"title_localized": {
+				"jp": "砂の記憶",
+				"ro": "Suna no Kioku",
+				"cn": "砂の記憶",
+				"tw": "砂の記憶"
+			},
+			"artist": "Nyolfen",
+			"version": "1.0.2c",
+			"arc": "Arc 1: The First Lie",
+			"bpm": 148,
+			"length": "2:40",
+			"jacketdesigner": "Deep",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 79,
+						"hold": 107,
+						"field": 282,
+						"flick": 18
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 116,
+						"hold": 337,
+						"field": 222,
+						"flick": 101
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 198,
+						"hold": 565,
+						"field": 312,
+						"flick": 257
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 312,
+						"hold": 613,
+						"field": 378,
+						"flick": 259
+					},
+					"chartdesigner": "Toaster"
+				}
+			},
+			"title_cn": "砂の記憶",
+			"title_tw": "砂の記憶"
+		},
+		"Be There": {
+			"id": "bethere",
+			"artist": "PSYQUI",
+			"version": "1.0.2c",
+			"arc": "In Falsus",
+			"bpm": 164,
+			"length": "2:13",
+			"jacketdesigner": "hie",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 92,
+						"hold": 114,
+						"field": 250,
+						"flick": 22
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 278,
+						"hold": 141,
+						"field": 141,
+						"flick": 30
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 319,
+						"hold": 268,
+						"field": 260,
+						"flick": 186
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 429,
+						"hold": 360,
+						"field": 254,
+						"flick": 208
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"NEONViSION": {
+			"id": "neonvision",
+			"artist": "REDALiCE",
+			"version": "1.0.2c",
+			"arc": "Arc 2.5: Every Moment",
+			"bpm": 188,
+			"length": "2:38",
+			"jacketdesigner": "びびすか",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 98,
+						"hold": 218,
+						"field": 188,
+						"flick": 51
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 250,
+						"hold": 168,
+						"field": 197,
+						"flick": 92
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 232,
+						"hold": 766,
+						"field": 319,
+						"flick": 194
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 367,
+						"hold": 551,
+						"field": 425,
+						"flick": 232
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Altered Edge": {
+			"id": "alterededge",
+			"artist": "satella",
+			"version": "1.0.2c",
+			"arc": "Arc 1: The First Lie",
+			"bpm": 142,
+			"length": "2:25",
+			"jacketdesigner": "夏眠",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 54,
+						"hold": 147,
+						"field": 153,
+						"flick": 24
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 105,
+						"hold": 305,
+						"field": 166,
+						"flick": 78
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 176,
+						"hold": 414,
+						"field": 415,
+						"flick": 158
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 327,
+						"hold": 442,
+						"field": 458,
+						"flick": 208
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"My Deadly Sins": {
+			"id": "mydeadlysins",
+			"artist": "Sta",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": 170.5,
+			"length": "2:12",
+			"jacketdesigner": "sta",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 34,
+						"hold": 181,
+						"field": 148,
+						"flick": 58
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 157,
+						"hold": 282,
+						"field": 194,
+						"flick": 38
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 197,
+						"hold": 388,
+						"field": 370,
+						"flick": 165
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 368,
+						"hold": 496,
+						"field": 370,
+						"flick": 258
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Cyaegha": {
+			"id": "cyaegha",
+			"artist": "USAO",
+			"version": "1.0.2c",
+			"arc": "In Falsus",
+			"bpm": 200,
+			"length": "2:19",
+			"jacketdesigner": "シエラ",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 77,
+						"hold": 83,
+						"field": 252,
+						"flick": 37
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 228,
+						"hold": 58,
+						"field": 226,
+						"flick": 78
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 347,
+						"hold": 233,
+						"field": 195,
+						"flick": 213
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 489,
+						"hold": 494,
+						"field": 375,
+						"flick": 340
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Lights Out": {
+			"id": "lightsout",
+			"artist": "USAO",
+			"version": "1.0.2c",
+			"arc": "Arc 2.5: Every Moment",
+			"bpm": 130,
+			"length": "2:25",
+			"jacketdesigner": "花澤明 ",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 72,
+						"hold": 113,
+						"field": 279,
+						"flick": 36
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 168,
+						"hold": 126,
+						"field": 326,
+						"flick": 100
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 324,
+						"hold": 420,
+						"field": 367,
+						"flick": 221
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 600,
+						"hold": 176,
+						"field": 254,
+						"flick": 304
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"Transparency": {
+			"id": "transparency",
+			"artist": "くるぶっこちゃん",
+			"version": "1.0.2c",
+			"arc": "Arc 1: The First Lie",
+			"bpm": 145,
+			"length": "2:37",
+			"jacketdesigner": "cyawa",
+			"difficulties": {
+				"min": {
+					"level": 1,
+					"notes": {
+						"tap": 47,
+						"hold": 102,
+						"field": 152,
+						"flick": 45
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 4,
+					"notes": {
+						"tap": 99,
+						"hold": 87,
+						"field": 177,
+						"flick": 53
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": 132,
+						"hold": 328,
+						"field": 211,
+						"flick": 141
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 10,
+					"notes": {
+						"tap": 220,
+						"hold": 429,
+						"field": 287,
+						"flick": 250
+					},
+					"chartdesigner": "Dex"
+				}
+			}
+		},
+		"F0 CHA0S": {
+			"id": "fochaos",
+			"artist": "Lamanya",
+			"version": "1.0.2c",
+			"arc": "Arc 1: The First Lie",
+			"bpm": 140,
+			"length": "2:24",
+			"jacketdesigner": "Lamanya",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 56,
+						"hold": 29,
+						"field": 263,
+						"flick": 38
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 140,
+						"hold": 72,
+						"field": 218,
+						"flick": 53
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 215,
+						"hold": 274,
+						"field": 404,
+						"flick": 192
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 169,
+						"hold": 601,
+						"field": 508,
+						"flick": 200
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Latent Duality": {
+			"id": "latentduality",
+			"artist": "Palme",
+			"version": "1.0.2c",
+			"arc": "Arc 1: The First Lie",
+			"bpm": 170,
+			"length": "2:35",
+			"jacketdesigner": "祝く月",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 86,
+						"hold": 265,
+						"field": 287,
+						"flick": 104
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 149,
+						"hold": 415,
+						"field": 351,
+						"flick": 162
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 11,
+					"notes": {
+						"tap": 474,
+						"hold": 624,
+						"field": 356,
+						"flick": 310
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 516,
+						"hold": 762,
+						"field": 504,
+						"flick": 362
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Greyscale City": {
+			"id": "greyscalecity",
+			"artist": "litmus*",
+			"version": "1.0.2c",
+			"arc": "Arc 2: A Past Best Untold",
+			"bpm": 128,
+			"length": "2:17",
+			"jacketdesigner": "でいたく",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 32,
+						"hold": 131,
+						"field": 142,
+						"flick": 37
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 137,
+						"hold": 254,
+						"field": 68,
+						"flick": 60
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 312,
+						"hold": 214,
+						"field": 346,
+						"flick": 139
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 469,
+						"hold": 330,
+						"field": 372,
+						"flick": 161
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Init()": {
+			"id": "init",
+			"title": "init()",
+			"artist": "kamome sano",
+			"version": "1.0.2c",
+			"arc": "Arc 2: A Past Best Untold",
+			"bpm": 180,
+			"length": "2:25",
+			"jacketdesigner": "そゐち",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 56,
+						"hold": 141,
+						"field": 310,
+						"flick": 23
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 71,
+						"hold": 376,
+						"field": 394,
+						"flick": 54
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 184,
+						"hold": 280,
+						"field": 632,
+						"flick": 177
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 221,
+						"hold": 463,
+						"field": 626,
+						"flick": 159
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"FFFF (Feel Fall For False)": {
+			"id": "ffff",
+			"artist": "zts",
+			"version": "1.0.2c",
+			"arc": "Arc 2: A Past Best Untold",
+			"bpm": 142,
+			"length": "2:40",
+			"jacketdesigner": "U0",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 85,
+						"hold": 66,
+						"field": 172,
+						"flick": 32
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 175,
+						"hold": 130,
+						"field": 208,
+						"flick": 33
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 286,
+						"hold": 262,
+						"field": 443,
+						"flick": 156
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 337,
+						"hold": 394,
+						"field": 183,
+						"flick": 253
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Hanabi": {
+			"id": "hanabi",
+			"artist": "Snail's House",
+			"version": "1.0.2c",
+			"arc": "Arc 2: A Past Best Untold",
+			"bpm": 183,
+			"length": "2:33",
+			"jacketdesigner": "さんぱち ",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 87,
+						"hold": 15,
+						"field": 259,
+						"flick": 54
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 196,
+						"hold": 116,
+						"field": 217,
+						"flick": 47
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 313,
+						"hold": 228,
+						"field": 202,
+						"flick": 208
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 292,
+						"hold": 442,
+						"field": 476,
+						"flick": 134
+					},
+					"chartdesigner": "Dex"
+				}
+			}
+		},
+		"With Truth": {
+			"id": "withtruth",
+			"artist": "ARForest feat.nayuta",
+			"version": "1.0.2c",
+			"arc": "Arc 2: A Past Best Untold",
+			"bpm": 185,
+			"length": "2:23",
+			"jacketdesigner": "からながれ",
+			"difficulties": {
+				"min": {
+					"level": 1,
+					"notes": {
+						"tap": 55,
+						"hold": 253,
+						"field": 106,
+						"flick": 10
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 4,
+					"notes": {
+						"tap": 100,
+						"hold": 212,
+						"field": 123,
+						"flick": 60
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": 154,
+						"hold": 297,
+						"field": 291,
+						"flick": 100
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 10,
+					"notes": {
+						"tap": 217,
+						"hold": 346,
+						"field": 542,
+						"flick": 243
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"Enigma": {
+			"id": "enigma",
+			"artist": "sanmal",
+			"version": "1.0.2c",
+			"arc": "Arc 2: A Past Best Untold",
+			"bpm": 172,
+			"length": "2:43",
+			"jacketdesigner": "少女人",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 108,
+						"hold": 213,
+						"field": 222,
+						"flick": 74
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 247,
+						"hold": 251,
+						"field": 262,
+						"flick": 121
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 11,
+					"notes": {
+						"tap": 430,
+						"hold": 574,
+						"field": 591,
+						"flick": 374
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 583,
+						"hold": 434,
+						"field": 827,
+						"flick": 325
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"M / O / O / N / D / I / V / E / R": {
+			"id": "moondiver",
+			"artist": "Bitplane",
+			"version": "1.0.2c",
+			"arc": "Arc 2: A Past Best Untold",
+			"bpm": 126,
+			"length": "2:40",
+			"jacketdesigner": "cyclia",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 60,
+						"hold": 52,
+						"field": 154,
+						"flick": 61
+					}
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 188,
+						"hold": 87,
+						"field": 151,
+						"flick": 90
+					}
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 303,
+						"hold": 228,
+						"field": 262,
+						"flick": 174
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 607,
+						"hold": 203,
+						"field": 257,
+						"flick": 299
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Minerva": {
+			"id": "minerva",
+			"artist": "Hylen",
+			"version": "1.0.2c",
+			"arc": "Arc 2: A Past Best Untold",
+			"bpm": 174,
+			"length": "2:30",
+			"jacketdesigner": "Ao",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 101,
+						"hold": 91,
+						"field": 227,
+						"flick": 25
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 169,
+						"hold": 290,
+						"field": 196,
+						"flick": 62
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 190,
+						"hold": 348,
+						"field": 780,
+						"flick": 156
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 390,
+						"hold": 621,
+						"field": 420,
+						"flick": 190
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Chronomia": {
+			"id": "chronomia",
+			"artist": "Lime",
+			"version": "1.0.2c",
+			"arc": "Arc 2: A Past Best Untold",
+			"bpm": 227,
+			"length": "2:28",
+			"jacketdesigner": "inukoro",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 43,
+						"hold": 73,
+						"field": 436,
+						"flick": 25
+					},
+					"chartdesigner": "en + Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 120,
+						"hold": 263,
+						"field": 342,
+						"flick": 20
+					},
+					"chartdesigner": "en"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 343,
+						"hold": 529,
+						"field": 616,
+						"flick": 129
+					},
+					"chartdesigner": "en"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 388,
+						"hold": 614,
+						"field": 429,
+						"flick": 179
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Primeval Texture": {
+			"id": "primevaltexture",
+			"artist": "くるぶっこちゃん",
+			"version": "1.0.2c",
+			"arc": "Arc 2.5: Every Moment",
+			"bpm": 120,
+			"length": "2:13",
+			"jacketdesigner": "LOWRISE",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 48,
+						"hold": 46,
+						"field": 286,
+						"flick": 25
+					},
+					"chartdesigner": "Nitro + Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 56,
+						"hold": 154,
+						"field": 265,
+						"flick": 48
+					},
+					"chartdesigner": "Nitro + Toaster"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": 136,
+						"hold": 206,
+						"field": 325,
+						"flick": 108
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 10,
+					"notes": {
+						"tap": 221,
+						"hold": 260,
+						"field": 302,
+						"flick": 145
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Everything": {
+			"id": "everything",
+			"artist": "Avans",
+			"version": "1.0.2c",
+			"arc": "Arc 2.5: Every Moment",
+			"bpm": 128,
+			"length": "2:21",
+			"jacketdesigner": "猫山桜梨",
+			"difficulties": {
+				"min": {
+					"level": 1,
+					"notes": {
+						"tap": 30,
+						"hold": 84,
+						"field": 113,
+						"flick": 38
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 4,
+					"notes": {
+						"tap": 98,
+						"hold": 34,
+						"field": 239,
+						"flick": 36
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": 183,
+						"hold": 161,
+						"field": 122,
+						"flick": 129
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 10,
+					"notes": {
+						"tap": 278,
+						"hold": 267,
+						"field": 248,
+						"flick": 185
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Mémoire": {
+			"id": "memoire",
+			"artist": "Zekk",
+			"version": "1.0.2c",
+			"arc": "Arc 2.5: Every Moment",
+			"bpm": 180,
+			"length": "2:32",
+			"jacketdesigner": "柚葉わさ",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 87,
+						"hold": 196,
+						"field": 255,
+						"flick": 38
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 169,
+						"hold": 314,
+						"field": 287,
+						"flick": 98
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 11,
+					"notes": {
+						"tap": 300,
+						"hold": 569,
+						"field": 568,
+						"flick": 214
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 476,
+						"hold": 699,
+						"field": 642,
+						"flick": 306
+					},
+					"chartdesigner": "sorae + Toaster"
+				}
+			}
+		},
+		"Cylin": {
+			"id": "cylin",
+			"title": "cylin",
+			"artist": "kalsoer",
+			"version": "1.0.2c",
+			"arc": "Arc 2.5: Every Moment",
+			"bpm": 178,
+			"length": "2:22",
+			"jacketdesigner": "atra + SARYN",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 93,
+						"hold": 26,
+						"field": 201,
+						"flick": 65
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 133,
+						"hold": 280,
+						"field": 263,
+						"flick": 99
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 179,
+						"hold": 397,
+						"field": 615,
+						"flick": 307
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 365,
+						"hold": 614,
+						"field": 598,
+						"flick": 348
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"Kirapico Riot: Kirapicorin": {
+			"id": "kirapico",
+			"title_localized": {
+				"jp": "キラピコ繚乱キラピコリン",
+				"ro": "Kirapiko Ryōran Kirapikorin",
+				"cn": "キラピコ繚乱キラピコリン",
+				"tw": "キラピコ繚乱キラピコリン"
+			},
+			"artist": "立秋 feat. ちょこ",
+			"version": "1.0.2c",
+			"arc": "Arc 2.5: Every Moment",
+			"bpm": "65-192",
+			"length": "2:25",
+			"jacketdesigner": "志月",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 42,
+						"hold": 71,
+						"field": 188,
+						"flick": 40
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 193,
+						"hold": 108,
+						"field": 153,
+						"flick": 63
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 233,
+						"hold": 202,
+						"field": 289,
+						"flick": 155
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 285,
+						"hold": 322,
+						"field": 666,
+						"flick": 262
+					},
+					"chartdesigner": "Toaster"
+				}
+			},
+			"title_cn": "キラピコ繚乱キラピコリン",
+			"title_tw": "キラピコ繚乱キラピコリン"
+		},
+		"Re:Flection": {
+			"id": "reflection",
+			"artist": "t+pazolite",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": 185,
+			"length": "2:35",
+			"jacketdesigner": "ヨ剤",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 130,
+						"hold": 191,
+						"field": 179,
+						"flick": 53
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 253,
+						"hold": 281,
+						"field": 200,
+						"flick": 84
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 343,
+						"hold": 397,
+						"field": 511,
+						"flick": 260
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 534,
+						"hold": 607,
+						"field": 517,
+						"flick": 376
+					},
+					"chartdesigner": "Toaster + Dex"
+				}
+			}
+		},
+		"Falling Shadow": {
+			"id": "fallingshadow",
+			"artist": "callasoiled",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": 188,
+			"length": "2:26",
+			"jacketdesigner": "KIKI輝気",
+			"difficulties": {
+				"min": {
+					"level": 1,
+					"notes": {
+						"tap": 67,
+						"hold": 200,
+						"field": 94,
+						"flick": 19
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 4,
+					"notes": {
+						"tap": 76,
+						"hold": 170,
+						"field": 232,
+						"flick": 70
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": 182,
+						"hold": 426,
+						"field": 239,
+						"flick": 98
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 319,
+						"hold": 516,
+						"field": 546,
+						"flick": 107
+					},
+					"chartdesigner": "Dex"
+				}
+			}
+		},
+		"Self-confrontatioN": {
+			"id": "selfconfrontation",
+			"artist": "s-don",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": 155,
+			"length": "2:35",
+			"jacketdesigner": "辷",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 95,
+						"hold": 56,
+						"field": 248,
+						"flick": 54
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 206,
+						"hold": 229,
+						"field": 193,
+						"flick": 111
+					},
+					"chartdesigner": "Nitro + Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 221,
+						"hold": 412,
+						"field": 237,
+						"flick": 313
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 504,
+						"hold": 357,
+						"field": 325,
+						"flick": 288
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Yggthrasir": {
+			"id": "yggthrasir",
+			"title": "yggthrasir",
+			"artist": "ikaruga_nex",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": "130.5-179",
+			"length": "2:43",
+			"jacketdesigner": "ｽｲﾐﾝ",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 64,
+						"hold": 183,
+						"field": 280,
+						"flick": 62
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 182,
+						"hold": 254,
+						"field": 233,
+						"flick": 103
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 341,
+						"hold": 479,
+						"field": 441,
+						"flick": 154
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 465,
+						"hold": 526,
+						"field": 524,
+						"flick": 242
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Chaoticism Legacy": {
+			"id": "chaoticismlegacy",
+			"artist": "Nothing But Requiem",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": 190,
+			"length": "2:41",
+			"jacketdesigner": "Osu",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 162,
+						"hold": 68,
+						"field": 172,
+						"flick": 97
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 273,
+						"hold": 190,
+						"field": 211,
+						"flick": 156
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 449,
+						"hold": 304,
+						"field": 357,
+						"flick": 359
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 693,
+						"hold": 642,
+						"field": 858,
+						"flick": 479
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Vesper": {
+			"id": "vesper",
+			"artist": "Dustvoxx",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": 200,
+			"length": "2:28",
+			"jacketdesigner": "キリ",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 96,
+						"hold": 102,
+						"field": 215,
+						"flick": 39
+					},
+					"chartdesigner": "Nitro + Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 136,
+						"hold": 287,
+						"field": 326,
+						"flick": 56
+					},
+					"chartdesigner": "Nitro + Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 280,
+						"hold": 370,
+						"field": 539,
+						"flick": 94
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 355,
+						"hold": 662,
+						"field": 606,
+						"flick": 275
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Should have been": {
+			"id": "shouldhavebeen",
+			"title": "should have been",
+			"artist": "Frums",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": "240-956",
+			"length": "2:51",
+			"jacketdesigner": "AT基調",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 74,
+						"hold": 300,
+						"field": 209,
+						"flick": 98
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 249,
+						"hold": 217,
+						"field": 431,
+						"flick": 104
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 500,
+						"hold": 321,
+						"field": 714,
+						"flick": 192
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 529,
+						"hold": 585,
+						"field": 899,
+						"flick": 341
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Trajectory of Hope": {
+			"id": "trajectoryofhope",
+			"artist": "TAG",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": 185,
+			"length": "2:41",
+			"jacketdesigner": "あるてら ",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 80,
+						"hold": 135,
+						"field": 181,
+						"flick": 81
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 146,
+						"hold": 292,
+						"field": 179,
+						"flick": 151
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 388,
+						"hold": 540,
+						"field": 380,
+						"flick": 223
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 578,
+						"hold": 397,
+						"field": 649,
+						"flick": 322
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"Live Fast Die Young": {
+			"id": "lfdy",
+			"artist": "anubasu-anubasu",
+			"version": "1.0.2c",
+			"arc": "Arc 3: Heaven's Chains",
+			"bpm": 153,
+			"length": "2:18",
+			"jacketdesigner": "シエラ",
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 62,
+						"hold": 63,
+						"field": 182,
+						"flick": 46
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 147,
+						"hold": 119,
+						"field": 147,
+						"flick": 67
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 445,
+						"hold": 439,
+						"field": 144,
+						"flick": 194
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 422,
+						"hold": 380,
+						"field": 464,
+						"flick": 312
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"▓": {
+			"id": "tokonagi",
+			"artist": "∞",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 171,
+			"length": "2:35",
+			"jacketdesigner": "すずなし",
+			"difficulties": {
+				"min": {
+					"level": 6,
+					"notes": {
+						"tap": 130,
+						"hold": 235,
+						"field": 363,
+						"flick": 107
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 9,
+					"notes": {
+						"tap": 268,
+						"hold": 630,
+						"field": 218,
+						"flick": 281
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 13,
+					"notes": {
+						"tap": 305,
+						"hold": 1065,
+						"field": 661,
+						"flick": 422
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 15,
+					"notes": {
+						"tap": 535,
+						"hold": 1399,
+						"field": 631,
+						"flick": 543
+					},
+					"chartdesigner": "Toaster + sorae"
+				}
+			}
+		},
+		"Destr0yer": {
+			"id": "destroyer",
+			"artist": "Sakuzyo feat. Nikki Simmons",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 90,
+			"length": "2:42",
+			"jacketdesigner": "yoshimo \u0026 Radiosity",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 106,
+						"hold": 99,
+						"field": 152,
+						"flick": 33
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 131,
+						"hold": 219,
+						"field": 149,
+						"flick": 112
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 210,
+						"hold": 345,
+						"field": 314,
+						"flick": 313
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 366,
+						"hold": 524,
+						"field": 423,
+						"flick": 345
+					},
+					"chartdesigner": "Dex"
+				}
+			}
+		},
+		"Scarlet Espada": {
+			"id": "scarletespada",
+			"artist": "Yooh",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 157,
+			"length": "2:40",
+			"jacketdesigner": "こたろう",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 141,
+						"hold": 60,
+						"field": 132,
+						"flick": 57
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 248,
+						"hold": 234,
+						"field": 104,
+						"flick": 91
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 320,
+						"hold": 262,
+						"field": 198,
+						"flick": 166
+					},
+					"chartdesigner": "Toaster + Nitro"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 548,
+						"hold": 771,
+						"field": 307,
+						"flick": 221
+					},
+					"chartdesigner": "Toaster + Nitro"
+				}
+			}
+		},
+		"Outer Justice": {
+			"id": "outerjustice",
+			"artist": "Morrigan feat.Lily",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 180,
+			"length": "2:39",
+			"jacketdesigner": "左李",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 65,
+						"hold": 248,
+						"field": 296,
+						"flick": 42
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 177,
+						"hold": 414,
+						"field": 188,
+						"flick": 78
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 197,
+						"hold": 503,
+						"field": 310,
+						"flick": 143
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 512,
+						"hold": 1037,
+						"field": 408,
+						"flick": 298
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"Noct Idea": {
+			"id": "noctidea",
+			"artist": "Juggernaut.",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 200,
+			"length": "2:32",
+			"jacketdesigner": "晴",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 99,
+						"hold": 136,
+						"field": 254,
+						"flick": 35
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 186,
+						"hold": 216,
+						"field": 192,
+						"flick": 127
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 364,
+						"hold": 459,
+						"field": 324,
+						"flick": 280
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 356,
+						"hold": 692,
+						"field": 481,
+						"flick": 409
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Toccata Funebre": {
+			"id": "toccatafunebre",
+			"artist": "Katali",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 174,
+			"length": "2:41",
+			"jacketdesigner": "メラー",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 92,
+						"hold": 187,
+						"field": 184,
+						"flick": 37
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 125,
+						"hold": 194,
+						"field": 288,
+						"flick": 93
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 171,
+						"hold": 490,
+						"field": 539,
+						"flick": 290
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 145,
+						"hold": 1095,
+						"field": 935,
+						"flick": 420
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"Rainshower": {
+			"id": "rainshower",
+			"title_localized": {
+				"jp": "驟雨の狭間",
+				"ro": "Shūu no Hazama",
+				"cn": "驟雨の狭間",
+				"tw": "驟雨の狭間"
+			},
+			"artist": "Silentroom",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 174,
+			"length": "3:46",
+			"jacketdesigner": "shun yamaguchi",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 160,
+						"hold": 604,
+						"field": 416,
+						"flick": 94
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 152,
+						"hold": 750,
+						"field": 553,
+						"flick": 222
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 336,
+						"hold": 1006,
+						"field": 639,
+						"flick": 348
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 454,
+						"hold": 1503,
+						"field": 950,
+						"flick": 467
+					},
+					"chartdesigner": "Toaster"
+				}
+			},
+			"title_cn": "驟雨の狭間",
+			"title_tw": "驟雨の狭間"
+		},
+		"Now I know": {
+			"id": "nowiknow",
+			"artist": "lapix feat. RANASOL",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 170,
+			"length": "2:42",
+			"jacketdesigner": "fixro2n",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 74,
+						"hold": 170,
+						"field": 255,
+						"flick": 66
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 156,
+						"hold": 385,
+						"field": 394,
+						"flick": 66
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 369,
+						"hold": 544,
+						"field": 506,
+						"flick": 121
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 401,
+						"hold": 781,
+						"field": 671,
+						"flick": 200
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"World Ender": {
+			"id": "worldender",
+			"title_localized": {
+				"jp": "魔王",
+				"ro": "Maō",
+				"cn": "魔王",
+				"tw": "魔王"
+			},
+			"artist": "sasakure.UK × TJ.hangneil",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": "190-280",
+			"length": "2:40",
+			"jacketdesigner": "米室",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 93,
+						"hold": 89,
+						"field": 229,
+						"flick": 68
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 220,
+						"hold": 235,
+						"field": 227,
+						"flick": 77
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 313,
+						"hold": 529,
+						"field": 503,
+						"flick": 231
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 613,
+						"hold": 600,
+						"field": 735,
+						"flick": 367
+					},
+					"chartdesigner": "Toaster"
+				}
+			},
+			"title_cn": "魔王",
+			"title_tw": "魔王"
+		},
+		"Zetta": {
+			"id": "zetta",
+			"artist": "Hommarju",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 200,
+			"length": "2:35",
+			"jacketdesigner": "Isobe",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 56,
+						"hold": 62,
+						"field": 412,
+						"flick": 77
+					},
+					"chartdesigner": "en + Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 148,
+						"hold": 120,
+						"field": 336,
+						"flick": 89
+					},
+					"chartdesigner": "en + Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 412,
+						"hold": 478,
+						"field": 396,
+						"flick": 389
+					},
+					"chartdesigner": "en + Toaster"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 617,
+						"hold": 807,
+						"field": 676,
+						"flick": 250
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"KIRETSU": {
+			"id": "kiretsu",
+			"title_localized": {
+				"jp": "綺劣",
+				"ro": "",
+				"cn": "綺劣",
+				"tw": "綺劣"
+			},
+			"artist": "Laur",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 200,
+			"length": "2:43",
+			"jacketdesigner": "フリッツ",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 151,
+						"hold": 171,
+						"field": 183,
+						"flick": 39
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 213,
+						"hold": 363,
+						"field": 194,
+						"flick": 102
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 337,
+						"hold": 584,
+						"field": 382,
+						"flick": 270
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 701,
+						"hold": 476,
+						"field": 729,
+						"flick": 327
+					},
+					"chartdesigner": "sorae"
+				}
+			},
+			"title_cn": "綺劣",
+			"title_tw": "綺劣"
+		},
+		"EXCEED MIND LIMIT": {
+			"id": "exceedmind",
+			"artist": "SOUND HOLIC feat. Nana Takahashi",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 158,
+			"length": "2:41",
+			"jacketdesigner": "のせさつき",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 81,
+						"hold": 134,
+						"field": 267,
+						"flick": 71
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 176,
+						"hold": 268,
+						"field": 267,
+						"flick": 110
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 165,
+						"hold": 798,
+						"field": 409,
+						"flick": 254
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 570,
+						"hold": 704,
+						"field": 508,
+						"flick": 247
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Moonsliders": {
+			"id": "moonsliders",
+			"artist": "DJ Noriken",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 194,
+			"length": "2:32",
+			"jacketdesigner": "sena",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 80,
+						"hold": 83,
+						"field": 392,
+						"flick": 41
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 95,
+						"hold": 627,
+						"field": 323,
+						"flick": 153
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 302,
+						"hold": 703,
+						"field": 668,
+						"flick": 175
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 508,
+						"hold": 713,
+						"field": 673,
+						"flick": 211
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Chronophobia": {
+			"id": "chronophobia",
+			"artist": "xi vs かねこちはる",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": "137-225",
+			"length": "2:36",
+			"jacketdesigner": "久蒼穹",
+			"difficulties": {
+				"min": {
+					"level": 6,
+					"notes": {
+						"tap": 215,
+						"hold": 342,
+						"field": 245,
+						"flick": 97
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 9,
+					"notes": {
+						"tap": 313,
+						"hold": 477,
+						"field": 379,
+						"flick": 191
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 11,
+					"notes": {
+						"tap": 639,
+						"hold": 705,
+						"field": 534,
+						"flick": 354
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 14,
+					"notes": {
+						"tap": 954,
+						"hold": 969,
+						"field": 775,
+						"flick": 483
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"TACTOM": {
+			"id": "tactom",
+			"artist": "onoken",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 266,
+			"length": "2:31",
+			"jacketdesigner": "ET",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 99,
+						"hold": 268,
+						"field": 226,
+						"flick": 36
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 8,
+					"notes": {
+						"tap": 220,
+						"hold": 260,
+						"field": 191,
+						"flick": 98
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 11,
+					"notes": {
+						"tap": 385,
+						"hold": 504,
+						"field": 410,
+						"flick": 375
+					},
+					"chartdesigner": "sorae + Toaster"
+				},
+				"fbd": {
+					"level": 14,
+					"notes": {
+						"tap": 810,
+						"hold": 473,
+						"field": 572,
+						"flick": 257
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"PhylaXron": {
+			"id": "phylaxron",
+			"artist": "Taishi",
+			"version": "1.0.2c",
+			"arc": "Arc 4: The Hand of Calamity",
+			"bpm": 138,
+			"length": "3:28",
+			"jacketdesigner": "春昼京芒",
+			"difficulties": {
+				"min": {
+					"level": 6,
+					"notes": {
+						"tap": 245,
+						"hold": 721,
+						"field": 337,
+						"flick": 97
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 9,
+					"notes": {
+						"tap": 379,
+						"hold": 894,
+						"field": 430,
+						"flick": 114
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 12,
+					"notes": {
+						"tap": 559,
+						"hold": 1230,
+						"field": 653,
+						"flick": 271
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 14,
+					"notes": {
+						"tap": 903,
+						"hold": 1335,
+						"field": 623,
+						"flick": 456
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Apparently there's a cheat code to happiness": {
+			"id": "kakushicommand",
+			"title_localized": {
+				"jp": "幸せになれる隠しコマンドがあるらしい",
+				"ro": "Shiawase ni nareru kakushi komando ga arurashī"
+			},
+			"artist": "UtataP",
+			"version": "1.0.5",
+			"arc": "Virtual Singers",
+			"bpm": 142,
+			"length": "2:35",
+			"jacketdesigner": "辷",
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 112,
+						"hold": 96,
+						"field": 194,
+						"flick": 93
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 281,
+						"hold": 242,
+						"field": 180,
+						"flick": 96
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 219,
+						"hold": 498,
+						"field": 493,
+						"flick": 143
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 222,
+						"hold": 886,
+						"field": 258,
+						"flick": 364
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Lost One's Weeping": {
+			"id": "lostonesweeping",
+			"title_localized": {
+				"jp": "ロストワンの号哭",
+				"ro": "Rosuto Wan no Gōkoku"
+			},
+			"artist": "Neru",
+			"version": "1.0.5",
+			"arc": "Virtual Singers",
+			"bpm": 162,
+			"length": "2:14",
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 72,
+						"hold": 135,
+						"field": 134,
+						"flick": 39
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 130,
+						"hold": 92,
+						"field": 145,
+						"flick": 106
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": 168,
+						"hold": 259,
+						"field": 116,
+						"flick": 188
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 166,
+						"hold": 636,
+						"field": 300,
+						"flick": 309
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"Monitoring": {
+			"id": "monitoring",
+			"title_localized": {
+				"jp": "モニタリング",
+				"ro": "Monitaringu"
+			},
+			"artist": "DECO*27",
+			"version": "1.0.5",
+			"arc": "Virtual Singers",
+			"bpm": 132,
+			"length": "2:24",
+			"jacketdesigner": "VIBU",
+			"difficulties": {
+				"min": {
+					"level": 1,
+					"notes": {
+						"tap": 66,
+						"hold": 87,
+						"field": 154,
+						"flick": 15
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 4,
+					"notes": {
+						"tap": 90,
+						"hold": 157,
+						"field": 144,
+						"flick": 59
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": 192,
+						"hold": 142,
+						"field": 177,
+						"flick": 123
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": 341,
+						"hold": 336,
+						"field": 454,
+						"flick": 228
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Non-breath oblige": {
+			"id": "nonbreathoblige",
+			"title_localized": {
+				"jp": "ノンブレス・オブリージュ",
+				"ro": "Nonburesu Oburīju"
+			},
+			"artist": "PinocchioP",
+			"version": "1.0.5",
+			"arc": "Virtual Singers",
+			"bpm": 148,
+			"length": "2:48",
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 71,
+						"hold": 315,
+						"field": 252,
+						"flick": 48
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 250,
+						"hold": 223,
+						"field": 176,
+						"flick": 95
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 144,
+						"hold": 557,
+						"field": 482,
+						"flick": 145
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 200,
+						"hold": 912,
+						"field": 777,
+						"flick": 392
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Roki": {
+			"id": "roki",
+			"title_localized": {
+				"jp": "ロキ",
+				"ro": ""
+			},
+			"artist": "mikitoP",
+			"version": "1.0.5",
+			"arc": "Virtual Singers",
+			"bpm": 150,
+			"length": "2:45",
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 100,
+						"hold": 305,
+						"field": 188,
+						"flick": 79
+					},
+					"chartdesigner": "Toaster + Dex"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 194,
+						"hold": 215,
+						"field": 140,
+						"flick": 171
+					},
+					"chartdesigner": "Toaster + Dex"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 332,
+						"hold": 557,
+						"field": 231,
+						"flick": 306
+					},
+					"chartdesigner": "Toaster + Dex"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 497,
+						"hold": 938,
+						"field": 634,
+						"flick": 514
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Disruptor Array": {
+			"id": "disruptorarray",
+			"artist": "Akira Complex vs kiraku",
+			"version": "1.0.7",
+			"arc": "CHUNITHM Collaboration",
+			"bpm": "115-230",
+			"length": "2:41",
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 5,
+					"notes": {
+						"tap": 143,
+						"hold": 301,
+						"field": 204,
+						"flick": 79
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 8,
+					"notes": {
+						"tap": 216,
+						"hold": 459,
+						"field": 490,
+						"flick": 162
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 11,
+					"notes": {
+						"tap": 432,
+						"hold": 485,
+						"field": 643,
+						"flick": 166
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 14,
+					"notes": {
+						"tap": 686,
+						"hold": 1104,
+						"field": 776,
+						"flick": 398
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Megameteor": {
+			"id": "megameteor",
+			"artist": "削除",
+			"version": "1.0.7",
+			"arc": "CHUNITHM Collaboration",
+			"bpm": 187,
+			"length": "2:26",
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": 146,
+						"hold": 116,
+						"field": 284,
+						"flick": 31
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": 251,
+						"hold": 380,
+						"field": 202,
+						"flick": 118
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 265,
+						"hold": 440,
+						"field": 453,
+						"flick": 213
+					},
+					"chartdesigner": "Toaster + sorae"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 517,
+						"hold": 928,
+						"field": 542,
+						"flick": 329
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"TECHNOPOLIS 2085": {
+			"id": "technopolis",
+			"artist": "PRASTIK DANCEFLOOR",
+			"version": "1.0.7",
+			"arc": "CHUNITHM Collaboration",
+			"bpm": 134,
+			"length": "2:18",
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 49,
+						"hold": 305,
+						"field": 123,
+						"flick": 39
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 84,
+						"hold": 292,
+						"field": 128,
+						"flick": 112
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 70,
+						"hold": 496,
+						"field": 278,
+						"flick": 198
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": 377,
+						"hold": 921,
+						"field": 320,
+						"flick": 279
+					},
+					"chartdesigner": "Toaster + Nitro"
+				}
+			}
+		},
+		"Yume no hajimari": {
+			"id": "yumenohajimari",
+			"artist": "Virtual Cat",
+			"version": "1.0.7",
+			"arc": "CHUNITHM Collaboration",
+			"bpm": 98,
+			"length": "2:29",
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": 62,
+						"hold": 46,
+						"field": 145,
+						"flick": 45
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": 142,
+						"hold": 127,
+						"field": 392,
+						"flick": 41
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": 111,
+						"hold": 308,
+						"field": 494,
+						"flick": 96
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 10,
+					"notes": {
+						"tap": 293,
+						"hold": 295,
+						"field": 521,
+						"flick": 62
+					},
+					"chartdesigner": "Dex"
+				}
+			}
+		},
+		"Space Creation Theory": {
+			"id": "kuukansouzou",
+			"title_localized": {
+				"jp": "空間創造理論",
+				"ro": "Kūkan Sōzō Riron"
+			},
+			"artist": "Sound piercer",
+			"version": "1.0.7",
+			"arc": "CHUNITHM Collaboration",
+			"bpm": 138,
+			"length": "2:27",
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 93,
+						"hold": 141,
+						"field": 143,
+						"flick": 61
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 222,
+						"hold": 258,
+						"field": 94,
+						"flick": 85
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": 433,
+						"hold": 351,
+						"field": 312,
+						"flick": 160
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 651,
+						"hold": 407,
+						"field": 455,
+						"flick": 409
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"See the Lights!": {
+			"id": "seethelights",
+			"artist": "polysha feat. しろさきあや",
+			"version": "1.5.0",
+			"arc": "In Falsus",
+			"bpm": null,
+			"length": null,
+			"jacketdesigner": "桑島黎音",
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": 96,
+						"hold": 160,
+						"field": 133,
+						"flick": 23
+					},
+					"chartdesigner": "sorae"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": 123,
+						"hold": 250,
+						"field": 198,
+						"flick": 98
+					},
+					"chartdesigner": "sorae"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": 146,
+						"hold": 391,
+						"field": 334,
+						"flick": 141
+					},
+					"chartdesigner": "sorae"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": 268,
+						"hold": 533,
+						"field": 412,
+						"flick": 295
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"Elysium": {
+			"id": "elysium",
+			"artist": "Ashrount",
+			"version": "1.5.0",
+			"arc": "In Falsus",
+			"bpm": null,
+			"length": null,
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 6,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "sorae"
+				}
+			}
+		},
+		"Reverie For The Another Sphere": {
+			"id": "anothersphere",
+			"artist": "Taishi",
+			"version": "1.5.0",
+			"arc": "In Falsus",
+			"bpm": null,
+			"length": null,
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Graces of Heaven": {
+			"id": "gracesofheaven",
+			"artist": "aran",
+			"version": "1.5.0",
+			"arc": "HARDCORE TANO*C Collaboration",
+			"bpm": null,
+			"length": null,
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 1,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Dex"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Dex"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Dex"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Dex"
+				}
+			}
+		},
+		"Wind Again": {
+			"id": "windagain",
+			"artist": "Srav3R",
+			"version": "1.5.0",
+			"arc": "HARDCORE TANO*C Collaboration",
+			"bpm": null,
+			"length": null,
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 2,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 8,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 11,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Hercules": {
+			"id": "hercules",
+			"artist": "Gram",
+			"version": "1.5.0",
+			"arc": "HARDCORE TANO*C Collaboration",
+			"bpm": null,
+			"length": null,
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 3,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 5,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 12,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Hope Rewrites": {
+			"id": "hoperewrites",
+			"artist": "Kobaryo",
+			"version": "1.5.0",
+			"arc": "HARDCORE TANO*C Collaboration",
+			"bpm": null,
+			"length": null,
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 10,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		},
+		"Twisted Drop Party": {
+			"id": "twisteddropparty",
+			"artist": "t+pazolite \u0026 Getty",
+			"version": "1.5.0",
+			"arc": "HARDCORE TANO*C Collaboration",
+			"bpm": null,
+			"length": null,
+			"jacketdesigner": null,
+			"difficulties": {
+				"min": {
+					"level": 4,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"evo": {
+					"level": 7,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"ult": {
+					"level": 9,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				},
+				"fbd": {
+					"level": 13,
+					"notes": {
+						"tap": null,
+						"hold": null,
+						"field": null,
+						"flick": null
+					},
+					"chartdesigner": "Toaster"
+				}
+			}
+		}
+	},
+	"sourceCategories": [
+		{
+			"name": "In Falsus originals",
+			"short": "Original",
+			"songs": [
+				"Reconnect",
+				"Code:Leviathan",
+				"Falsequre",
+				"Shadows of Unknown",
+				"Hyaloüyne",
+				"Cold Sea",
+				"Cryogenic",
+				"À la mode",
+				"New Vision",
+				"Sin Utopia",
+				"Albedo",
+				"Hollow",
+				"Papillon blanc",
+				"ZFC",
+				"Things I Treasure",
+				"NEONViSION",
+				"Altered Edge",
+				"My Deadly Sins",
+				"Lights Out",
+				"Memories in Noise",
+				"Transparency",
+				"Latent Duality",
+				"With Truth",
+				"Hanabi",
+				"Greyscale City",
+				"FFFF (Feel Fall For False)",
+				"Enigma",
+				"Mémoire",
+				"Kirapico Riot: Kirapicorin",
+				"Everything",
+				"Chaoticism Legacy",
+				"Falling Shadow",
+				"Re:Flection",
+				"Self-confrontatioN",
+				"Should have been",
+				"Trajectory of Hope",
+				"Vesper",
+				"Yggthrasir",
+				"▓",
+				"Zetta",
+				"TACTOM",
+				"Scarlet Espada",
+				"Toccata Funebre",
+				"PhylaXron",
+				"Outer Justice",
+				"Now I know",
+				"Noct Idea",
+				"Moonsliders",
+				"KIRETSU",
+				"EXCEED MIND LIMIT",
+				"Chronophobia"
+			]
+		},
+		{
+			"name": "Arcaea originals",
+			"short": "Arcaea",
+			"songs": [
+				"MIRINAE",
+				"Be There",
+				"Cyaegha",
+				"Init()",
+				"Primeval Texture",
+				"Live Fast Die Young",
+				"World Ender",
+				"See the Lights!"
+			]
+		},
+		{
+			"name": "Licensed songs",
+			"short": "Licensed",
+			"songs": [
+				"Ordirehv",
+				"Ghost Ray",
+				"Deep Into The Vibe",
+				"WonderRoom2.0",
+				"Forbidden Souls",
+				"F0 CHA0S",
+				"Minerva",
+				"M / O / O / N / D / I / V / E / R",
+				"Chronomia",
+				"Cylin",
+				"Rainshower",
+				"Destr0yer",
+				"Apparently there's a cheat code to happiness",
+				"Lost One's Weeping",
+				"Monitoring",
+				"Non-breath oblige",
+				"Roki",
+				"Disruptor Array",
+				"Megameteor",
+				"TECHNOPOLIS 2085",
+				"Yume no hajimari",
+				"Space Creation Theory",
+				"Elysium",
+				"Reverie For The Another Sphere",
+				"Graces of Heaven",
+				"Wind Again",
+				"Hercules",
+				"Hope Rewrites",
+				"Twisted Drop Party"
+			]
+		}
 	]
 }

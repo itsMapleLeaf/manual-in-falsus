@@ -3,20 +3,21 @@ let root_dir: string = $env.CURRENT_FILE | path dirname --num-levels 2
 def main [--gen] {
     cd $root_dir
 
+    print "Building..."
     uv run -m scripts.build
 
     do {
-        cd .local\Archipelago\
+        cd C:\ProgramData\Archipelago\
 
         if $gen {
             job spawn {
-                prefixed_output "[gen] " { uv run Generate.py }
+                prefixed_output "[gen] " { ArchipelagoGenerate.exe }
                 job send 0
             }
         }
 
-        uv run Launcher.py 'Generate Template Options' -- '--skip_open_folder'
-        cp Players/Templates/Manual_InFalsus_MapleLeaf.yaml ../../build
+        print "Generating template options..."
+        ArchipelagoLauncher.exe 'Generate Template Options' -- '--skip_open_folder'
     }
 }
 

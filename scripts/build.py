@@ -1,11 +1,12 @@
+from lib.types import ArchipelagoJson
+from lib.world import generate_world_data
 import logging
 import dataclasses
 from pathlib import Path
 import json
 import shutil
 from tempfile import TemporaryDirectory
-from lib.world import generate_world_data, load_songs
-from lib.types import ArchipelagoJson
+
 
 def __main():
     world_data = generate_world_data()
@@ -21,14 +22,13 @@ def __main():
         "data/items.json": world_data.items,
         "data/locations.json": world_data.locations,
         "data/options.json": world_data.options,
-        "data/songs.json": load_songs(),
     }
 
     root = Path(__file__).parent.parent
     src = root / "src"
 
     for path, data in files_to_write.items():
-        with open(src / path, "w") as f:
+        with open(src / path, "w", encoding="utf8") as f:
             json.dump(data, f, indent="\t", ensure_ascii=False)
 
     game_name = ap_json.game
@@ -49,9 +49,10 @@ def __main():
     apworld = shutil.copy(apworld_zip, apworld_zip.with_name(f"{world_name}.apworld"))
     logging.info(f"Built to {apworld}")
 
-    user_copy = shutil.copy(apworld, "C:/ProgramData/Archipelago/custom_worlds")
+    user_copy = shutil.copy(apworld, Path("C:/ProgramData/Archipelago/custom_worlds"))
     logging.info(f"Copied to {user_copy}")
 
 
 if __name__ == "__main__":
+    logging.basicConfig(level=logging.INFO)
     __main()
