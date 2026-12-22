@@ -5,8 +5,8 @@ from pathlib import Path
 import json
 import shutil
 from tempfile import TemporaryDirectory
-from .__world import generate_world_data, load_songs
-from .__types import ArchipelagoJson
+from .lib.world import generate_world_data, load_songs
+from .lib.types import ArchipelagoJson
 
 def __main():
     world_data = generate_world_data()
@@ -48,10 +48,6 @@ def __main():
         )
 
     apworld = shutil.copy(apworld_zip, apworld_zip.with_name(f"{world_name}.apworld"))
-
-    custom_worlds_dir = root / ".local/Archipelago/custom_worlds"
-    os.makedirs(custom_worlds_dir, exist_ok=True)
-    shutil.copy(apworld, custom_worlds_dir)
 
     shutil.copy(apworld, "C:/ProgramData/Archipelago/custom_worlds")
 

@@ -1,6 +1,6 @@
 from functools import cache
 
-from .__types import (
+from .types import (
     WorldData,
     GameData,
     StartingItemData,
