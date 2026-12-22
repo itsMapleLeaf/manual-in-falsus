@@ -47,6 +47,7 @@ class ItemData(TypedDict):
     name: str
     category: NotRequired[list[str]]
     progression: NotRequired[bool]
+    progression_skip_balancing: NotRequired[bool]
     useful: NotRequired[bool]
     filler: NotRequired[bool]
     count: NotRequired[int]

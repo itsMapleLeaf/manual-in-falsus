@@ -73,7 +73,7 @@ def __generate_world_data() -> "WorldData":
             "The percentage of remnants required to complete your multiworld",
             range_start=0,
             range_end=100,
-            default=50,
+            default=40,
         ),
     }
 
@@ -83,7 +83,7 @@ def __generate_world_data() -> "WorldData":
     remnant = ItemData(
         name="Remnant",
         category=["(Remnants)"],
-        progression=True,
+        progression_skip_balancing=True,  # so we get these ideally less often than songs
     )
     items.append(remnant)
 
@@ -168,7 +168,7 @@ def __main():
         with open(src / path, "w") as f:
             json.dump(data, f, indent="\t", ensure_ascii=False)
 
-    game_name = str(ap_json.game)
+    game_name = ap_json.game
     world_name = game_name[0].lower() + game_name[1:]
 
     shutil.rmtree(root / "build", ignore_errors=True)

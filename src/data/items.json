@@ -4,7 +4,7 @@
 		"category": [
 			"(Remnants)"
 		],
-		"progression": true
+		"progression_skip_balancing": true
 	},
 	{
 		"name": "Completed Goal Song",

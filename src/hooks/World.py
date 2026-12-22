@@ -25,12 +25,14 @@ from ..Helpers import (
 
 # calling logging.info("message") anywhere below in this file will output the message to both console and log file
 import logging
+import math
 
 # Local world state
 from .State import (
     song_pools_by_player,
     disabled_items_by_player,
     disabled_locations_by_player,
+    goal_songs_by_player,
 )
 
 ########################################################################################
@@ -44,6 +46,18 @@ from .State import (
 ## The create_item method is used by plando and start_inventory settings to create an item from an item name.
 ## The fill_slot_data method will be used to send data to the Manual client for later use, like deathlink.
 ########################################################################################
+
+
+def resolve_set_option_value(
+    multiworld: MultiWorld, player: int, name: str
+) -> set[str]:
+    value = get_option_value(multiworld, player, name)
+    if isinstance(value, list):
+        value = set(value)
+    assert isinstance(
+        value, set
+    ), f'Fatal: expected option "{name}" to be a set, was "{type(value)}"\nOption value: {value}'
+    return value
 
 
 # Use this function to change the valid filler items to be created to replace item links or starting items.
@@ -60,11 +74,20 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
 
-    include_songs = set(get_option_value(multiworld, player, "include_songs"))
-    exclude_songs = set(get_option_value(multiworld, player, "exclude_songs"))
+
+def before_create_regions(world: World, multiworld: MultiWorld, player: int):
+    """
+    Called before regions and locations are created. Not clear why you'd want this, but it's here.
+    Victory location is included, but Victory event is not placed yet.
+    """
+
+    include_songs = resolve_set_option_value(multiworld, player, "include_songs")
+    exclude_songs = resolve_set_option_value(multiworld, player, "exclude_songs")
     total_song_count: int = get_option_value(multiworld, player, "song_count")
 
-    # print(f"Player {player}:\n\t{include_songs=}\n\t{exclude_songs=}\n\t{total_song_count=}")
+    logging.debug(
+        f"Player {player}:\n\t{include_songs=}\n\t{exclude_songs=}\n\t{total_song_count=}"
+    )
 
     songs_by_group: dict[str, list[str]] = load_data_file("songs.json")
     songs = set(song for song_list in songs_by_group.values() for song in song_list)
@@ -73,7 +96,9 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
 
     if len(player_songs) < total_song_count:
         remaining_song_count = total_song_count - len(player_songs)
-        # print(f"Player {player}: including {remaining_song_count} additional songs")
+        logging.debug(
+            f"Player {player}: including {remaining_song_count} additional songs"
+        )
         player_songs.update(
             multiworld.random.sample(
                 list(songs - player_songs - exclude_songs),
@@ -82,7 +107,7 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
         )
 
     song_pools_by_player[player] = set(player_songs)
-    # print(f"Player {player} song pool: {song_pools_by_player[player]}")
+    logging.debug(f"Player {player} song pool: {song_pools_by_player[player]}")
 
     disabled_items_by_player[player] = set(
         song for song in songs if song not in player_songs
@@ -95,13 +120,6 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
         for location in (f"{song} - 1", f"{song} - 2")
     )
 
-
-def before_create_regions(world: World, multiworld: MultiWorld, player: int):
-    """
-    Called before regions and locations are created. Not clear why you'd want this, but it's here.
-    Victory location is included, but Victory event is not placed yet.
-    """
-    pass
 
 def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     """
@@ -167,21 +185,31 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         location.place_locked_item(item)
         remove_specific_item(item_pool, item)
 
-    goal_song_choices = set(get_option_value(multiworld, player, "goal_songs"))
+    goal_song_choices = resolve_set_option_value(multiworld, player, "goal_songs")
 
     if goal_song_choices == set():
         goal_song_choices = set(song_pools_by_player[player])
-        # print(f"Player {player}: No goal song choices given, using entire song pool")
+        logging.debug(
+            f"Player {player}: No goal song choices given, using entire song pool"
+        )
     else:
         goal_song_choices.intersection_update(song_pools_by_player[player])
-        # print(f"Player {player}: {goal_song_choices=}")
+        logging.debug(f"Player {player}: {goal_song_choices=}")
 
     goal_song = multiworld.random.choice(list(goal_song_choices))
-    # print(f"Player {player}: {goal_song=}")
+    goal_songs_by_player[player] = goal_song
+    logging.debug(f"Player {player}: {goal_song=}")
 
     place_item_at_location(goal_song, "Unlock Goal Song")
     place_item_at_location("Completed Goal Song", f"{goal_song} - 1")
     place_item_at_location("Completed Goal Song", f"{goal_song} - 2")
+
+    world.options.start_location_hints.value.update(
+        {
+            f"{goal_song} - 1",
+            f"{goal_song} - 2",
+        }
+    )
 
     return item_pool
 
@@ -301,8 +329,24 @@ def before_extend_hint_information(hint_data: dict[int, dict[int, str]], world: 
 
     pass
 
-def after_extend_hint_information(hint_data: dict[int, dict[int, str]], world: World, multiworld: MultiWorld, player: int) -> None:
-    pass
+
+def after_extend_hint_information(
+    hint_data: dict[int, dict[int, str]],
+    world: World,
+    multiworld: MultiWorld,
+    player: int,
+) -> None:
+    total: int = world.get_item_counts(player, only_progression=True)["Remnant"]
+    percentage: int = get_option_value(
+        multiworld, player, "required_remnant_percentage"
+    )
+    required = math.ceil(total * (percentage / 100.0))
+
+    location = multiworld.get_location("Unlock Goal Song", player)
+    assert location.address != None
+    player_hint_data = hint_data.setdefault(player, {})
+    player_hint_data[location.address] = f"Remnants required: {required}"
+
 
 def hook_interpret_slot_data(world: World, player: int, slot_data: dict[str, Any]) -> dict[str, Any]:
     """

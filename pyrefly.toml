@@ -1,0 +1,2 @@
+project-includes = ["**/*.py*", "**/*.ipynb"]
+search-path = ["src", ".local/Archipelago", "scripts"]

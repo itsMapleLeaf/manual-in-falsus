@@ -38,7 +38,7 @@ def is_option_enabled(multiworld: MultiWorld, player: int, name: str) -> bool:
     return get_option_value(multiworld, player, name) > 0
 
 
-def get_option_value(multiworld: MultiWorld, player: int, name: str) -> object:
+def get_option_value(multiworld: MultiWorld, player: int, name: str) -> Any:
     option = getattr(multiworld.worlds[player].options, name, None)
     if option is None:
         return 0
