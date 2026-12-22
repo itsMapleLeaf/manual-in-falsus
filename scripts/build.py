@@ -1,12 +1,11 @@
+import logging
 import dataclasses
-from functools import cache
-import os
 from pathlib import Path
 import json
 import shutil
 from tempfile import TemporaryDirectory
-from .lib.world import generate_world_data, load_songs
-from .lib.types import ArchipelagoJson
+from lib.world import generate_world_data, load_songs
+from lib.types import ArchipelagoJson
 
 def __main():
     world_data = generate_world_data()
@@ -48,8 +47,10 @@ def __main():
         )
 
     apworld = shutil.copy(apworld_zip, apworld_zip.with_name(f"{world_name}.apworld"))
+    logging.info(f"Built to {apworld}")
 
-    shutil.copy(apworld, "C:/ProgramData/Archipelago/custom_worlds")
+    user_copy = shutil.copy(apworld, "C:/ProgramData/Archipelago/custom_worlds")
+    logging.info(f"Copied to {user_copy}")
 
 
 if __name__ == "__main__":

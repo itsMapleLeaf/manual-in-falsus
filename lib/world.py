@@ -1,6 +1,8 @@
+from lib.env import is_release_mode
+import os
 from functools import cache
 
-from .types import (
+from lib.types import (
     WorldData,
     GameData,
     StartingItemData,
@@ -53,6 +55,9 @@ def generate_world_data() -> "WorldData":
             )
         ],
     )
+
+    if is_release_mode:
+        game["game"] += "_dev"
 
     required_remnant_percentage_option = "required_remnant_percentage"
     user_options = {

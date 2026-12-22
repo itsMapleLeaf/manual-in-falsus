@@ -1,2 +1,2 @@
 project-includes = ["**/*.py*", "**/*.ipynb"]
-search-path = ["src", ".local/Archipelago", "scripts"]
+search-path = [".", ".local/Archipelago"]
