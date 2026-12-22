@@ -1,4 +1,8 @@
+let root_dir: string = $env.CURRENT_FILE | path dirname --num-levels 2
+
 def main [--gen] {
+    cd $root_dir
+
     uv run -m scripts.build
 
     do {
