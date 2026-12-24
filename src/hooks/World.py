@@ -232,12 +232,18 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
 
     return item_config
 
+
 # The item pool before place_item(_category) are processed, in case you want to see the raw item pool at that stage
-def before_create_items_place_items(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
+def before_create_items_place_items(
+    item_pool: list[Item], world: World, multiworld: MultiWorld, player: int
+) -> list[Item]:
     return item_pool
 
+
 # The item pool before starting items are processed, in case you want to see the raw item pool at that stage
-def before_create_items_starting(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
+def before_create_items_starting(
+    item_pool: list[Item], world: World, multiworld: MultiWorld, player: int
+) -> list[Item]:
 
     def get_location_by_name(name: str):
         locations = multiworld.get_unfilled_locations(player=player)
@@ -272,6 +278,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         location.place_locked_item(item)
         remove_specific_item(item_pool, item)
 
+    # place goal song items
     goal_chart = goal_charts_by_player[player]
 
     place_item_at_location(
@@ -284,6 +291,25 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         place_item_at_location("Completed Goal Song", location_name)
 
     world.options.start_location_hints.value.update(goal_song_location_names)
+
+    # place starting songs
+    starting_song_count: int = get_option_value(
+        multiworld, player, "starting_song_count"
+    )
+
+    player_song_titles = set(
+        chart["song_title"]
+        for chart in chart_pools_by_player[player]
+        if chart != goal_chart
+    )
+    starting_song_titles = multiworld.random.sample(
+        list(player_song_titles), k=starting_song_count
+    )
+
+    for starting_song_title in starting_song_titles:
+        item = get_item_by_name(song_map[starting_song_title]["item_name"])
+        world.push_precollected(item)
+        item_pool.remove(item)
 
     return item_pool
 

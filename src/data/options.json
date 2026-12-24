@@ -8,6 +8,13 @@
 			"range_end": 88,
 			"default": 50
 		},
+		"starting_song_count": {
+			"type": "Range",
+			"description": "The number of songs you'll have unlocked at the start",
+			"range_start": 1,
+			"range_end": 10,
+			"default": 3
+		},
 		"required_remnant_percentage": {
 			"type": "Range",
 			"description": "The percentage of remnants required to complete your multiworld",

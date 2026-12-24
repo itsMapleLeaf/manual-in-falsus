@@ -1,10 +1,10 @@
 [
 	{
-		"name": "Lower Interference",
+		"name": "Lower Interference Level",
 		"category": [
 			"(Interference)"
 		],
-		"progression_skip_balancing": true,
+		"progression": true,
 		"count": 12,
 		"early": 1
 	},

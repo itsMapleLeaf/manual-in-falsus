@@ -1,50 +1,50 @@
 [
 	{
-		"name": "Extreme (EX+ Rank)",
+		"name": "5 - Extreme (EX+ Rank Required)",
 		"category": [
 			"(Interference)"
 		],
-		"requires": "|Lower Interference:0|",
+		"requires": "|Lower Interference Level:0|",
 		"visible": true
 	},
 	{
-		"name": "Heavy (EX Rank)",
+		"name": "4 - Heavy (EX Rank Required)",
 		"category": [
 			"(Interference)"
 		],
-		"requires": "|Lower Interference:1|",
+		"requires": "|Lower Interference Level:1|",
 		"visible": true
 	},
 	{
-		"name": "Medium (AA Rank)",
+		"name": "3 - Medium (AA Rank Required)",
 		"category": [
 			"(Interference)"
 		],
-		"requires": "|Lower Interference:2|",
+		"requires": "|Lower Interference Level:2|",
 		"visible": true
 	},
 	{
-		"name": "Light (A Rank)",
+		"name": "2 - Light (A Rank Required)",
 		"category": [
 			"(Interference)"
 		],
-		"requires": "|Lower Interference:3|",
+		"requires": "|Lower Interference Level:3|",
 		"visible": true
 	},
 	{
-		"name": "Minor (B Rank)",
+		"name": "1 - Minor (B Rank Required)",
 		"category": [
 			"(Interference)"
 		],
-		"requires": "|Lower Interference:4|",
+		"requires": "|Lower Interference Level:4|",
 		"visible": true
 	},
 	{
-		"name": "None (C Rank)",
+		"name": "0 - None (C Rank Required)",
 		"category": [
 			"(Interference)"
 		],
-		"requires": "|Lower Interference:5|",
+		"requires": "|Lower Interference Level:5|",
 		"visible": true
 	}
 ]

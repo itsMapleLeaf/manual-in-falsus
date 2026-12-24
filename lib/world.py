@@ -1,7 +1,7 @@
 from lib.types import EventData
 import logging
 import dataclasses
-from typing import Literal, ClassVar, Unpack
+from typing import Literal, ClassVar, Unpack, Any
 import re
 from lib.env import is_release_mode
 import json
@@ -87,12 +87,7 @@ def create_world_data() -> WorldData:
         game="InFalsus",
         creator="MapleLeaf",
         filler_item_name="False Remnant",
-        starting_items=[
-            StartingItemData(
-                item_categories=[songs_category],
-                random=1,
-            )
-        ],
+        starting_items=[],
     )
 
     if not is_release_mode:
@@ -107,6 +102,12 @@ def create_world_data() -> WorldData:
             range_start=5,
             range_end=total_song_count,
             default=50,
+        ),
+        "starting_song_count": range_option(
+            "The number of songs you'll have unlocked at the start",
+            range_start=1,
+            range_end=10,
+            default=3,
         ),
         required_remnant_percentage_option: range_option(
             "The percentage of remnants required to complete your multiworld",
@@ -129,15 +130,20 @@ def create_world_data() -> WorldData:
     }
 
     items = list[ItemData]()
-    def item(**args: Unpack[ItemData]):
+
+    def item(*, sort_key: str | None = None, **args: Unpack[ItemData]):
         data = ItemData(**args)
+        if sort_key != None:
+            data["sort-key"] = sort_key
         items.append(data)
         return data
 
     locations = list[LocationData]()
 
-    def location(**args: Unpack[LocationData]):
+    def location(*, sort_key: str | None = None, **args: Unpack[LocationData]):
         data = LocationData(**args)
+        if sort_key != None:
+            data["sort-key"] = sort_key
         locations.append(data)
         return data
 
@@ -149,25 +155,25 @@ def create_world_data() -> WorldData:
         return data
 
     interference_levels = [
-        "Extreme (EX+ Rank)",
-        "Heavy (EX Rank)",
-        "Medium (AA Rank)",
-        "Light (A Rank)",
-        "Minor (B Rank)",
-        "None (C Rank)",
+        "Extreme (EX+ Rank Required)",
+        "Heavy (EX Rank Required)",
+        "Medium (AA Rank Required)",
+        "Light (A Rank Required)",
+        "Minor (B Rank Required)",
+        "None (C Rank Required)",
     ]
 
     lower_interference_item = item(
-        name="Lower Interference",
+        name="Lower Interference Level",
         category=["(Interference)"],
-        progression_skip_balancing=True,  # so we get these ideally less often than songs
+        progression=True,
         count=len(interference_levels) * 2,
         early=1,
     )["name"]
 
     for index, interference_level in enumerate(interference_levels):
         event(
-            name=interference_level,
+            name=f"{len(interference_levels) - index - 1} - {interference_level}",
             category=["(Interference)"],
             requires=f"|{lower_interference_item}:{index}|",
             visible=True,
@@ -187,13 +193,14 @@ def create_world_data() -> WorldData:
     location(
         name="Unlock Goal Song",
         category=["(Goal)"],
-        requires=(
-            "{OptionCountPercent(%s, %s)}"
-            % (remnant["name"], required_remnant_percentage_option)
-        )
-        + " and "
-        + f"|{lower_interference_item}:{len(interference_levels)}|",
         prehint=True,
+        requires=requires_all(
+            requires_option_percent(
+                item_name=remnant["name"],
+                option_name=required_remnant_percentage_option,
+            ),
+            f"|{lower_interference_item}:{len(interference_levels)}|",
+        ),
     )
 
     location(
@@ -208,23 +215,25 @@ def create_world_data() -> WorldData:
             name=song.item_name,
             category=[songs_category, song.group],
             progression=True,
-            **{"sort-key": song.item_name.lower()},
+            sort_key=song.item_name.lower(),
         )
+
+        song_levels_shortlist = "/".join(str(chart.level) for chart in song.charts)
 
         for chart in song.charts:
             for location_index, location_name in enumerate(chart.location_names):
                 location(
                     name=location_name,
-                    category=[songs_category, song.group],
+                    category=[
+                        songs_category,
+                        f"{songs_category} (Level {chart.level})",
+                        f"{songs_category} {song.title} [{song_levels_shortlist}]",
+                        song.group,
+                    ],
                     requires=f"|{song.item_name}|",
-                    **{
-                        "sort-key": ":".join(
-                            map(
-                                str,
-                                [song.title.lower(), chart.level, location_index],
-                            )
-                        )
-                    },
+                    sort_key=compound_sort_key(
+                        song.title.lower(), chart.level, location_index
+                    ),
                 )
 
     return WorldData(
@@ -237,3 +246,18 @@ def create_world_data() -> WorldData:
             user=user_options,
         ),
     )
+
+
+def compound_sort_key(*values: object):
+    return ":".join(str(item) for item in values)
+
+
+def requires_option_percent(
+    item_name: str,
+    option_name: str,
+):
+    return "{OptionCountPercent(%s, %s)}" % (item_name, option_name)
+
+
+def requires_all(*requirements: str):
+    return " and ".join(requirements)

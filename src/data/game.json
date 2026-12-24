@@ -2,12 +2,5 @@
 	"game": "InFalsus",
 	"creator": "MapleLeaf",
 	"filler_item_name": "False Remnant",
-	"starting_items": [
-		{
-			"item_categories": [
-				"(Songs)"
-			],
-			"random": 1
-		}
-	]
+	"starting_items": []
 }

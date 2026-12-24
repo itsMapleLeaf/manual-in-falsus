@@ -4,7 +4,7 @@
 		"category": [
 			"(Goal)"
 		],
-		"requires": "{OptionCountPercent(Remnant, required_remnant_percentage)} and |Lower Interference:6|",
+		"requires": "{OptionCountPercent(Remnant, required_remnant_percentage)} and |Lower Interference Level:6|",
 		"prehint": true
 	},
 	{
@@ -19,6 +19,8 @@
 		"name": "Reconnect [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Reconnect [2/5/9/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Reconnect|",
@@ -28,6 +30,8 @@
 		"name": "Reconnect [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Reconnect [2/5/9/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Reconnect|",
@@ -37,6 +41,8 @@
 		"name": "Reconnect [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Reconnect [2/5/9/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Reconnect|",
@@ -46,6 +52,8 @@
 		"name": "Reconnect [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Reconnect [2/5/9/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Reconnect|",
@@ -55,6 +63,8 @@
 		"name": "Reconnect [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Reconnect [2/5/9/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Reconnect|",
@@ -64,6 +74,8 @@
 		"name": "Reconnect [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Reconnect [2/5/9/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Reconnect|",
@@ -73,6 +85,8 @@
 		"name": "Reconnect [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Reconnect [2/5/9/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Reconnect|",
@@ -82,6 +96,8 @@
 		"name": "Reconnect [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Reconnect [2/5/9/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Reconnect|",
@@ -91,6 +107,8 @@
 		"name": "code:Leviathan [MIN 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) code:Leviathan [5/8/11/14]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|code Leviathan|",
@@ -100,6 +118,8 @@
 		"name": "code:Leviathan [MIN 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) code:Leviathan [5/8/11/14]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|code Leviathan|",
@@ -109,6 +129,8 @@
 		"name": "code:Leviathan [EVO 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) code:Leviathan [5/8/11/14]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|code Leviathan|",
@@ -118,6 +140,8 @@
 		"name": "code:Leviathan [EVO 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) code:Leviathan [5/8/11/14]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|code Leviathan|",
@@ -127,6 +151,8 @@
 		"name": "code:Leviathan [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) code:Leviathan [5/8/11/14]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|code Leviathan|",
@@ -136,6 +162,8 @@
 		"name": "code:Leviathan [ULT 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) code:Leviathan [5/8/11/14]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|code Leviathan|",
@@ -145,6 +173,8 @@
 		"name": "code:Leviathan [FBD 14] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 14)",
+			"(Songs) code:Leviathan [5/8/11/14]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|code Leviathan|",
@@ -154,6 +184,8 @@
 		"name": "code:Leviathan [FBD 14] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 14)",
+			"(Songs) code:Leviathan [5/8/11/14]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|code Leviathan|",
@@ -163,6 +195,8 @@
 		"name": "Falsequre [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Falsequre [2/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Falsequre|",
@@ -172,6 +206,8 @@
 		"name": "Falsequre [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Falsequre [2/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Falsequre|",
@@ -181,6 +217,8 @@
 		"name": "Falsequre [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Falsequre [2/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Falsequre|",
@@ -190,6 +228,8 @@
 		"name": "Falsequre [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Falsequre [2/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Falsequre|",
@@ -199,6 +239,8 @@
 		"name": "Falsequre [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Falsequre [2/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Falsequre|",
@@ -208,6 +250,8 @@
 		"name": "Falsequre [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Falsequre [2/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Falsequre|",
@@ -217,6 +261,8 @@
 		"name": "Falsequre [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Falsequre [2/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Falsequre|",
@@ -226,6 +272,8 @@
 		"name": "Falsequre [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Falsequre [2/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Falsequre|",
@@ -235,6 +283,8 @@
 		"name": "Shadows of Unknown [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Shadows of Unknown [4/7/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Shadows of Unknown|",
@@ -244,6 +294,8 @@
 		"name": "Shadows of Unknown [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Shadows of Unknown [4/7/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Shadows of Unknown|",
@@ -253,6 +305,8 @@
 		"name": "Shadows of Unknown [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Shadows of Unknown [4/7/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Shadows of Unknown|",
@@ -262,6 +316,8 @@
 		"name": "Shadows of Unknown [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Shadows of Unknown [4/7/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Shadows of Unknown|",
@@ -271,6 +327,8 @@
 		"name": "Shadows of Unknown [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Shadows of Unknown [4/7/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Shadows of Unknown|",
@@ -280,6 +338,8 @@
 		"name": "Shadows of Unknown [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Shadows of Unknown [4/7/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Shadows of Unknown|",
@@ -289,6 +349,8 @@
 		"name": "Shadows of Unknown [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Shadows of Unknown [4/7/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Shadows of Unknown|",
@@ -298,6 +360,8 @@
 		"name": "Shadows of Unknown [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Shadows of Unknown [4/7/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Shadows of Unknown|",
@@ -307,6 +371,8 @@
 		"name": "Hyaloüyne [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Hyaloüyne [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Hyaloüyne|",
@@ -316,6 +382,8 @@
 		"name": "Hyaloüyne [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Hyaloüyne [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Hyaloüyne|",
@@ -325,6 +393,8 @@
 		"name": "Hyaloüyne [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Hyaloüyne [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Hyaloüyne|",
@@ -334,6 +404,8 @@
 		"name": "Hyaloüyne [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Hyaloüyne [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Hyaloüyne|",
@@ -343,6 +415,8 @@
 		"name": "Hyaloüyne [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Hyaloüyne [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Hyaloüyne|",
@@ -352,6 +426,8 @@
 		"name": "Hyaloüyne [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Hyaloüyne [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Hyaloüyne|",
@@ -361,6 +437,8 @@
 		"name": "Hyaloüyne [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Hyaloüyne [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Hyaloüyne|",
@@ -370,6 +448,8 @@
 		"name": "Hyaloüyne [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Hyaloüyne [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Hyaloüyne|",
@@ -379,6 +459,8 @@
 		"name": "Cold Sea [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Cold Sea [4/7/11/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Cold Sea|",
@@ -388,6 +470,8 @@
 		"name": "Cold Sea [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Cold Sea [4/7/11/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Cold Sea|",
@@ -397,6 +481,8 @@
 		"name": "Cold Sea [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Cold Sea [4/7/11/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Cold Sea|",
@@ -406,6 +492,8 @@
 		"name": "Cold Sea [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Cold Sea [4/7/11/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Cold Sea|",
@@ -415,6 +503,8 @@
 		"name": "Cold Sea [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Cold Sea [4/7/11/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Cold Sea|",
@@ -424,6 +514,8 @@
 		"name": "Cold Sea [ULT 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Cold Sea [4/7/11/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Cold Sea|",
@@ -433,6 +525,8 @@
 		"name": "Cold Sea [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Cold Sea [4/7/11/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Cold Sea|",
@@ -442,6 +536,8 @@
 		"name": "Cold Sea [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Cold Sea [4/7/11/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Cold Sea|",
@@ -451,6 +547,8 @@
 		"name": "Cryogenic [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Cryogenic [2/5/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Cryogenic|",
@@ -460,6 +558,8 @@
 		"name": "Cryogenic [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Cryogenic [2/5/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Cryogenic|",
@@ -469,6 +569,8 @@
 		"name": "Cryogenic [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Cryogenic [2/5/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Cryogenic|",
@@ -478,6 +580,8 @@
 		"name": "Cryogenic [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Cryogenic [2/5/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Cryogenic|",
@@ -487,6 +591,8 @@
 		"name": "Cryogenic [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Cryogenic [2/5/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Cryogenic|",
@@ -496,6 +602,8 @@
 		"name": "Cryogenic [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Cryogenic [2/5/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Cryogenic|",
@@ -505,6 +613,8 @@
 		"name": "Cryogenic [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Cryogenic [2/5/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Cryogenic|",
@@ -514,6 +624,8 @@
 		"name": "Cryogenic [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Cryogenic [2/5/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Cryogenic|",
@@ -523,6 +635,8 @@
 		"name": "à la mode [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) à la mode [1/5/9/11]",
 			"In Falsus"
 		],
 		"requires": "|à la mode|",
@@ -532,6 +646,8 @@
 		"name": "à la mode [MIN 1] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) à la mode [1/5/9/11]",
 			"In Falsus"
 		],
 		"requires": "|à la mode|",
@@ -541,6 +657,8 @@
 		"name": "à la mode [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) à la mode [1/5/9/11]",
 			"In Falsus"
 		],
 		"requires": "|à la mode|",
@@ -550,6 +668,8 @@
 		"name": "à la mode [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) à la mode [1/5/9/11]",
 			"In Falsus"
 		],
 		"requires": "|à la mode|",
@@ -559,6 +679,8 @@
 		"name": "à la mode [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) à la mode [1/5/9/11]",
 			"In Falsus"
 		],
 		"requires": "|à la mode|",
@@ -568,6 +690,8 @@
 		"name": "à la mode [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) à la mode [1/5/9/11]",
 			"In Falsus"
 		],
 		"requires": "|à la mode|",
@@ -577,6 +701,8 @@
 		"name": "à la mode [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) à la mode [1/5/9/11]",
 			"In Falsus"
 		],
 		"requires": "|à la mode|",
@@ -586,6 +712,8 @@
 		"name": "à la mode [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) à la mode [1/5/9/11]",
 			"In Falsus"
 		],
 		"requires": "|à la mode|",
@@ -595,6 +723,8 @@
 		"name": "New Vision [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) New Vision [1/4/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|New Vision|",
@@ -604,6 +734,8 @@
 		"name": "New Vision [MIN 1] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) New Vision [1/4/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|New Vision|",
@@ -613,6 +745,8 @@
 		"name": "New Vision [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) New Vision [1/4/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|New Vision|",
@@ -622,6 +756,8 @@
 		"name": "New Vision [EVO 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) New Vision [1/4/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|New Vision|",
@@ -631,6 +767,8 @@
 		"name": "New Vision [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) New Vision [1/4/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|New Vision|",
@@ -640,6 +778,8 @@
 		"name": "New Vision [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) New Vision [1/4/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|New Vision|",
@@ -649,6 +789,8 @@
 		"name": "New Vision [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) New Vision [1/4/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|New Vision|",
@@ -658,6 +800,8 @@
 		"name": "New Vision [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) New Vision [1/4/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|New Vision|",
@@ -667,6 +811,8 @@
 		"name": "Sin Utopia [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Sin Utopia [3/7/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Sin Utopia|",
@@ -676,6 +822,8 @@
 		"name": "Sin Utopia [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Sin Utopia [3/7/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Sin Utopia|",
@@ -685,6 +833,8 @@
 		"name": "Sin Utopia [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Sin Utopia [3/7/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Sin Utopia|",
@@ -694,6 +844,8 @@
 		"name": "Sin Utopia [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Sin Utopia [3/7/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Sin Utopia|",
@@ -703,6 +855,8 @@
 		"name": "Sin Utopia [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Sin Utopia [3/7/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Sin Utopia|",
@@ -712,6 +866,8 @@
 		"name": "Sin Utopia [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Sin Utopia [3/7/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Sin Utopia|",
@@ -721,6 +877,8 @@
 		"name": "Sin Utopia [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Sin Utopia [3/7/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Sin Utopia|",
@@ -730,6 +888,8 @@
 		"name": "Sin Utopia [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Sin Utopia [3/7/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Sin Utopia|",
@@ -739,6 +899,8 @@
 		"name": "MIRINAE [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) MIRINAE [2/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|MIRINAE|",
@@ -748,6 +910,8 @@
 		"name": "MIRINAE [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) MIRINAE [2/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|MIRINAE|",
@@ -757,6 +921,8 @@
 		"name": "MIRINAE [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) MIRINAE [2/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|MIRINAE|",
@@ -766,6 +932,8 @@
 		"name": "MIRINAE [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) MIRINAE [2/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|MIRINAE|",
@@ -775,6 +943,8 @@
 		"name": "MIRINAE [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) MIRINAE [2/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|MIRINAE|",
@@ -784,6 +954,8 @@
 		"name": "MIRINAE [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) MIRINAE [2/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|MIRINAE|",
@@ -793,6 +965,8 @@
 		"name": "MIRINAE [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) MIRINAE [2/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|MIRINAE|",
@@ -802,6 +976,8 @@
 		"name": "MIRINAE [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) MIRINAE [2/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|MIRINAE|",
@@ -811,6 +987,8 @@
 		"name": "Ordirehv [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Ordirehv [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ordirehv|",
@@ -820,6 +998,8 @@
 		"name": "Ordirehv [MIN 1] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Ordirehv [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ordirehv|",
@@ -829,6 +1009,8 @@
 		"name": "Ordirehv [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Ordirehv [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ordirehv|",
@@ -838,6 +1020,8 @@
 		"name": "Ordirehv [EVO 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Ordirehv [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ordirehv|",
@@ -847,6 +1031,8 @@
 		"name": "Ordirehv [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Ordirehv [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ordirehv|",
@@ -856,6 +1042,8 @@
 		"name": "Ordirehv [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Ordirehv [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ordirehv|",
@@ -865,6 +1053,8 @@
 		"name": "Ordirehv [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Ordirehv [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ordirehv|",
@@ -874,6 +1064,8 @@
 		"name": "Ordirehv [FBD 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Ordirehv [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ordirehv|",
@@ -883,6 +1075,8 @@
 		"name": "Ghost Ray [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Ghost Ray [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ghost Ray|",
@@ -892,6 +1086,8 @@
 		"name": "Ghost Ray [MIN 1] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Ghost Ray [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ghost Ray|",
@@ -901,6 +1097,8 @@
 		"name": "Ghost Ray [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Ghost Ray [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ghost Ray|",
@@ -910,6 +1108,8 @@
 		"name": "Ghost Ray [EVO 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Ghost Ray [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ghost Ray|",
@@ -919,6 +1119,8 @@
 		"name": "Ghost Ray [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Ghost Ray [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ghost Ray|",
@@ -928,6 +1130,8 @@
 		"name": "Ghost Ray [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Ghost Ray [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ghost Ray|",
@@ -937,6 +1141,8 @@
 		"name": "Ghost Ray [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Ghost Ray [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ghost Ray|",
@@ -946,6 +1152,8 @@
 		"name": "Ghost Ray [FBD 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Ghost Ray [1/4/8/10]",
 			"In Falsus"
 		],
 		"requires": "|Ghost Ray|",
@@ -955,6 +1163,8 @@
 		"name": "Albedo [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Albedo [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Albedo|",
@@ -964,6 +1174,8 @@
 		"name": "Albedo [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Albedo [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Albedo|",
@@ -973,6 +1185,8 @@
 		"name": "Albedo [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Albedo [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Albedo|",
@@ -982,6 +1196,8 @@
 		"name": "Albedo [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Albedo [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Albedo|",
@@ -991,6 +1207,8 @@
 		"name": "Albedo [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Albedo [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Albedo|",
@@ -1000,6 +1218,8 @@
 		"name": "Albedo [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Albedo [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Albedo|",
@@ -1009,6 +1229,8 @@
 		"name": "Albedo [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Albedo [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Albedo|",
@@ -1018,6 +1240,8 @@
 		"name": "Albedo [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Albedo [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Albedo|",
@@ -1027,6 +1251,8 @@
 		"name": "Deep Into The Vibe [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Deep Into The Vibe [3/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Deep Into The Vibe|",
@@ -1036,6 +1262,8 @@
 		"name": "Deep Into The Vibe [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Deep Into The Vibe [3/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Deep Into The Vibe|",
@@ -1045,6 +1273,8 @@
 		"name": "Deep Into The Vibe [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Deep Into The Vibe [3/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Deep Into The Vibe|",
@@ -1054,6 +1284,8 @@
 		"name": "Deep Into The Vibe [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Deep Into The Vibe [3/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Deep Into The Vibe|",
@@ -1063,6 +1295,8 @@
 		"name": "Deep Into The Vibe [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Deep Into The Vibe [3/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Deep Into The Vibe|",
@@ -1072,6 +1306,8 @@
 		"name": "Deep Into The Vibe [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Deep Into The Vibe [3/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Deep Into The Vibe|",
@@ -1081,6 +1317,8 @@
 		"name": "Deep Into The Vibe [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Deep Into The Vibe [3/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Deep Into The Vibe|",
@@ -1090,6 +1328,8 @@
 		"name": "Deep Into The Vibe [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Deep Into The Vibe [3/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Deep Into The Vibe|",
@@ -1099,6 +1339,8 @@
 		"name": "papillon blanc [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) papillon blanc [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|papillon blanc|",
@@ -1108,6 +1350,8 @@
 		"name": "papillon blanc [MIN 1] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) papillon blanc [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|papillon blanc|",
@@ -1117,6 +1361,8 @@
 		"name": "papillon blanc [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) papillon blanc [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|papillon blanc|",
@@ -1126,6 +1372,8 @@
 		"name": "papillon blanc [EVO 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) papillon blanc [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|papillon blanc|",
@@ -1135,6 +1383,8 @@
 		"name": "papillon blanc [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) papillon blanc [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|papillon blanc|",
@@ -1144,6 +1394,8 @@
 		"name": "papillon blanc [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) papillon blanc [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|papillon blanc|",
@@ -1153,6 +1405,8 @@
 		"name": "papillon blanc [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) papillon blanc [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|papillon blanc|",
@@ -1162,6 +1416,8 @@
 		"name": "papillon blanc [FBD 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) papillon blanc [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|papillon blanc|",
@@ -1171,6 +1427,8 @@
 		"name": "Hollow [MIN 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Hollow [5/8/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Hollow|",
@@ -1180,6 +1438,8 @@
 		"name": "Hollow [MIN 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Hollow [5/8/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Hollow|",
@@ -1189,6 +1449,8 @@
 		"name": "Hollow [EVO 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Hollow [5/8/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Hollow|",
@@ -1198,6 +1460,8 @@
 		"name": "Hollow [EVO 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Hollow [5/8/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Hollow|",
@@ -1207,6 +1471,8 @@
 		"name": "Hollow [ULT 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Hollow [5/8/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Hollow|",
@@ -1216,6 +1482,8 @@
 		"name": "Hollow [ULT 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Hollow [5/8/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Hollow|",
@@ -1225,6 +1493,8 @@
 		"name": "Hollow [FBD 14] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 14)",
+			"(Songs) Hollow [5/8/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Hollow|",
@@ -1234,6 +1504,8 @@
 		"name": "Hollow [FBD 14] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 14)",
+			"(Songs) Hollow [5/8/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Hollow|",
@@ -1243,6 +1515,8 @@
 		"name": "ZFC [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) ZFC [2/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|ZFC|",
@@ -1252,6 +1526,8 @@
 		"name": "ZFC [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) ZFC [2/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|ZFC|",
@@ -1261,6 +1537,8 @@
 		"name": "ZFC [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) ZFC [2/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|ZFC|",
@@ -1270,6 +1548,8 @@
 		"name": "ZFC [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) ZFC [2/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|ZFC|",
@@ -1279,6 +1559,8 @@
 		"name": "ZFC [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) ZFC [2/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|ZFC|",
@@ -1288,6 +1570,8 @@
 		"name": "ZFC [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) ZFC [2/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|ZFC|",
@@ -1297,6 +1581,8 @@
 		"name": "ZFC [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) ZFC [2/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|ZFC|",
@@ -1306,6 +1592,8 @@
 		"name": "ZFC [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) ZFC [2/6/10/12]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|ZFC|",
@@ -1315,6 +1603,8 @@
 		"name": "Things I Treasure [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Things I Treasure [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Things I Treasure|",
@@ -1324,6 +1614,8 @@
 		"name": "Things I Treasure [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Things I Treasure [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Things I Treasure|",
@@ -1333,6 +1625,8 @@
 		"name": "Things I Treasure [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Things I Treasure [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Things I Treasure|",
@@ -1342,6 +1636,8 @@
 		"name": "Things I Treasure [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Things I Treasure [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Things I Treasure|",
@@ -1351,6 +1647,8 @@
 		"name": "Things I Treasure [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Things I Treasure [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Things I Treasure|",
@@ -1360,6 +1658,8 @@
 		"name": "Things I Treasure [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Things I Treasure [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Things I Treasure|",
@@ -1369,6 +1669,8 @@
 		"name": "Things I Treasure [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Things I Treasure [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Things I Treasure|",
@@ -1378,6 +1680,8 @@
 		"name": "Things I Treasure [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Things I Treasure [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Things I Treasure|",
@@ -1387,6 +1691,8 @@
 		"name": "WonderRoom2.0 [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) WonderRoom2.0 [3/6/9/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|WonderRoom2.0|",
@@ -1396,6 +1702,8 @@
 		"name": "WonderRoom2.0 [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) WonderRoom2.0 [3/6/9/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|WonderRoom2.0|",
@@ -1405,6 +1713,8 @@
 		"name": "WonderRoom2.0 [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) WonderRoom2.0 [3/6/9/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|WonderRoom2.0|",
@@ -1414,6 +1724,8 @@
 		"name": "WonderRoom2.0 [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) WonderRoom2.0 [3/6/9/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|WonderRoom2.0|",
@@ -1423,6 +1735,8 @@
 		"name": "WonderRoom2.0 [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) WonderRoom2.0 [3/6/9/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|WonderRoom2.0|",
@@ -1432,6 +1746,8 @@
 		"name": "WonderRoom2.0 [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) WonderRoom2.0 [3/6/9/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|WonderRoom2.0|",
@@ -1441,6 +1757,8 @@
 		"name": "WonderRoom2.0 [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) WonderRoom2.0 [3/6/9/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|WonderRoom2.0|",
@@ -1450,6 +1768,8 @@
 		"name": "WonderRoom2.0 [FBD 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) WonderRoom2.0 [3/6/9/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|WonderRoom2.0|",
@@ -1459,6 +1779,8 @@
 		"name": "Forbidden Souls [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Forbidden Souls [2/4/9/11]",
 			"In Falsus"
 		],
 		"requires": "|Forbidden Souls|",
@@ -1468,6 +1790,8 @@
 		"name": "Forbidden Souls [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Forbidden Souls [2/4/9/11]",
 			"In Falsus"
 		],
 		"requires": "|Forbidden Souls|",
@@ -1477,6 +1801,8 @@
 		"name": "Forbidden Souls [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Forbidden Souls [2/4/9/11]",
 			"In Falsus"
 		],
 		"requires": "|Forbidden Souls|",
@@ -1486,6 +1812,8 @@
 		"name": "Forbidden Souls [EVO 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Forbidden Souls [2/4/9/11]",
 			"In Falsus"
 		],
 		"requires": "|Forbidden Souls|",
@@ -1495,6 +1823,8 @@
 		"name": "Forbidden Souls [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Forbidden Souls [2/4/9/11]",
 			"In Falsus"
 		],
 		"requires": "|Forbidden Souls|",
@@ -1504,6 +1834,8 @@
 		"name": "Forbidden Souls [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Forbidden Souls [2/4/9/11]",
 			"In Falsus"
 		],
 		"requires": "|Forbidden Souls|",
@@ -1513,6 +1845,8 @@
 		"name": "Forbidden Souls [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Forbidden Souls [2/4/9/11]",
 			"In Falsus"
 		],
 		"requires": "|Forbidden Souls|",
@@ -1522,6 +1856,8 @@
 		"name": "Forbidden Souls [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Forbidden Souls [2/4/9/11]",
 			"In Falsus"
 		],
 		"requires": "|Forbidden Souls|",
@@ -1531,6 +1867,8 @@
 		"name": "Memories in Noise [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Memories in Noise [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Memories in Noise|",
@@ -1540,6 +1878,8 @@
 		"name": "Memories in Noise [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Memories in Noise [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Memories in Noise|",
@@ -1549,6 +1889,8 @@
 		"name": "Memories in Noise [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Memories in Noise [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Memories in Noise|",
@@ -1558,6 +1900,8 @@
 		"name": "Memories in Noise [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Memories in Noise [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Memories in Noise|",
@@ -1567,6 +1911,8 @@
 		"name": "Memories in Noise [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Memories in Noise [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Memories in Noise|",
@@ -1576,6 +1922,8 @@
 		"name": "Memories in Noise [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Memories in Noise [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Memories in Noise|",
@@ -1585,6 +1933,8 @@
 		"name": "Memories in Noise [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Memories in Noise [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Memories in Noise|",
@@ -1594,6 +1944,8 @@
 		"name": "Memories in Noise [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Memories in Noise [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Memories in Noise|",
@@ -1603,6 +1955,8 @@
 		"name": "Be There [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Be There [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Be There|",
@@ -1612,6 +1966,8 @@
 		"name": "Be There [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Be There [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Be There|",
@@ -1621,6 +1977,8 @@
 		"name": "Be There [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Be There [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Be There|",
@@ -1630,6 +1988,8 @@
 		"name": "Be There [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Be There [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Be There|",
@@ -1639,6 +1999,8 @@
 		"name": "Be There [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Be There [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Be There|",
@@ -1648,6 +2010,8 @@
 		"name": "Be There [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Be There [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Be There|",
@@ -1657,6 +2021,8 @@
 		"name": "Be There [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Be There [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Be There|",
@@ -1666,6 +2032,8 @@
 		"name": "Be There [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Be There [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Be There|",
@@ -1675,6 +2043,8 @@
 		"name": "NEONViSION [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) NEONViSION [3/6/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|NEONViSION|",
@@ -1684,6 +2054,8 @@
 		"name": "NEONViSION [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) NEONViSION [3/6/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|NEONViSION|",
@@ -1693,6 +2065,8 @@
 		"name": "NEONViSION [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) NEONViSION [3/6/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|NEONViSION|",
@@ -1702,6 +2076,8 @@
 		"name": "NEONViSION [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) NEONViSION [3/6/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|NEONViSION|",
@@ -1711,6 +2087,8 @@
 		"name": "NEONViSION [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) NEONViSION [3/6/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|NEONViSION|",
@@ -1720,6 +2098,8 @@
 		"name": "NEONViSION [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) NEONViSION [3/6/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|NEONViSION|",
@@ -1729,6 +2109,8 @@
 		"name": "NEONViSION [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) NEONViSION [3/6/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|NEONViSION|",
@@ -1738,6 +2120,8 @@
 		"name": "NEONViSION [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) NEONViSION [3/6/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|NEONViSION|",
@@ -1747,6 +2131,8 @@
 		"name": "Altered Edge [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Altered Edge [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Altered Edge|",
@@ -1756,6 +2142,8 @@
 		"name": "Altered Edge [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Altered Edge [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Altered Edge|",
@@ -1765,6 +2153,8 @@
 		"name": "Altered Edge [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Altered Edge [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Altered Edge|",
@@ -1774,6 +2164,8 @@
 		"name": "Altered Edge [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Altered Edge [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Altered Edge|",
@@ -1783,6 +2175,8 @@
 		"name": "Altered Edge [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Altered Edge [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Altered Edge|",
@@ -1792,6 +2186,8 @@
 		"name": "Altered Edge [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Altered Edge [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Altered Edge|",
@@ -1801,6 +2197,8 @@
 		"name": "Altered Edge [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Altered Edge [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Altered Edge|",
@@ -1810,6 +2208,8 @@
 		"name": "Altered Edge [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Altered Edge [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Altered Edge|",
@@ -1819,6 +2219,8 @@
 		"name": "My Deadly Sins [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) My Deadly Sins [2/6/9/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|My Deadly Sins|",
@@ -1828,6 +2230,8 @@
 		"name": "My Deadly Sins [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) My Deadly Sins [2/6/9/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|My Deadly Sins|",
@@ -1837,6 +2241,8 @@
 		"name": "My Deadly Sins [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) My Deadly Sins [2/6/9/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|My Deadly Sins|",
@@ -1846,6 +2252,8 @@
 		"name": "My Deadly Sins [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) My Deadly Sins [2/6/9/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|My Deadly Sins|",
@@ -1855,6 +2263,8 @@
 		"name": "My Deadly Sins [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) My Deadly Sins [2/6/9/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|My Deadly Sins|",
@@ -1864,6 +2274,8 @@
 		"name": "My Deadly Sins [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) My Deadly Sins [2/6/9/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|My Deadly Sins|",
@@ -1873,6 +2285,8 @@
 		"name": "My Deadly Sins [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) My Deadly Sins [2/6/9/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|My Deadly Sins|",
@@ -1882,6 +2296,8 @@
 		"name": "My Deadly Sins [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) My Deadly Sins [2/6/9/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|My Deadly Sins|",
@@ -1891,6 +2307,8 @@
 		"name": "Cyaegha [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Cyaegha [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Cyaegha|",
@@ -1900,6 +2318,8 @@
 		"name": "Cyaegha [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Cyaegha [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Cyaegha|",
@@ -1909,6 +2329,8 @@
 		"name": "Cyaegha [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Cyaegha [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Cyaegha|",
@@ -1918,6 +2340,8 @@
 		"name": "Cyaegha [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Cyaegha [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Cyaegha|",
@@ -1927,6 +2351,8 @@
 		"name": "Cyaegha [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Cyaegha [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Cyaegha|",
@@ -1936,6 +2362,8 @@
 		"name": "Cyaegha [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Cyaegha [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Cyaegha|",
@@ -1945,6 +2373,8 @@
 		"name": "Cyaegha [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Cyaegha [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Cyaegha|",
@@ -1954,6 +2384,8 @@
 		"name": "Cyaegha [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Cyaegha [3/6/10/12]",
 			"In Falsus"
 		],
 		"requires": "|Cyaegha|",
@@ -1963,6 +2395,8 @@
 		"name": "Lights Out [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Lights Out [4/7/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Lights Out|",
@@ -1972,6 +2406,8 @@
 		"name": "Lights Out [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Lights Out [4/7/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Lights Out|",
@@ -1981,6 +2417,8 @@
 		"name": "Lights Out [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Lights Out [4/7/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Lights Out|",
@@ -1990,6 +2428,8 @@
 		"name": "Lights Out [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Lights Out [4/7/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Lights Out|",
@@ -1999,6 +2439,8 @@
 		"name": "Lights Out [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Lights Out [4/7/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Lights Out|",
@@ -2008,6 +2450,8 @@
 		"name": "Lights Out [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Lights Out [4/7/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Lights Out|",
@@ -2017,6 +2461,8 @@
 		"name": "Lights Out [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Lights Out [4/7/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Lights Out|",
@@ -2026,6 +2472,8 @@
 		"name": "Lights Out [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Lights Out [4/7/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Lights Out|",
@@ -2035,6 +2483,8 @@
 		"name": "Transparency [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Transparency [1/4/8/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Transparency|",
@@ -2044,6 +2494,8 @@
 		"name": "Transparency [MIN 1] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Transparency [1/4/8/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Transparency|",
@@ -2053,6 +2505,8 @@
 		"name": "Transparency [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Transparency [1/4/8/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Transparency|",
@@ -2062,6 +2516,8 @@
 		"name": "Transparency [EVO 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Transparency [1/4/8/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Transparency|",
@@ -2071,6 +2527,8 @@
 		"name": "Transparency [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Transparency [1/4/8/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Transparency|",
@@ -2080,6 +2538,8 @@
 		"name": "Transparency [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Transparency [1/4/8/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Transparency|",
@@ -2089,6 +2549,8 @@
 		"name": "Transparency [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Transparency [1/4/8/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Transparency|",
@@ -2098,6 +2560,8 @@
 		"name": "Transparency [FBD 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Transparency [1/4/8/10]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Transparency|",
@@ -2107,6 +2571,8 @@
 		"name": "F0 CHA0S [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) F0 CHA0S [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|F0 CHA0S|",
@@ -2116,6 +2582,8 @@
 		"name": "F0 CHA0S [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) F0 CHA0S [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|F0 CHA0S|",
@@ -2125,6 +2593,8 @@
 		"name": "F0 CHA0S [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) F0 CHA0S [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|F0 CHA0S|",
@@ -2134,6 +2604,8 @@
 		"name": "F0 CHA0S [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) F0 CHA0S [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|F0 CHA0S|",
@@ -2143,6 +2615,8 @@
 		"name": "F0 CHA0S [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) F0 CHA0S [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|F0 CHA0S|",
@@ -2152,6 +2626,8 @@
 		"name": "F0 CHA0S [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) F0 CHA0S [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|F0 CHA0S|",
@@ -2161,6 +2637,8 @@
 		"name": "F0 CHA0S [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) F0 CHA0S [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|F0 CHA0S|",
@@ -2170,6 +2648,8 @@
 		"name": "F0 CHA0S [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) F0 CHA0S [2/5/9/11]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|F0 CHA0S|",
@@ -2179,6 +2659,8 @@
 		"name": "Latent Duality [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Latent Duality [4/7/11/13]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Latent Duality|",
@@ -2188,6 +2670,8 @@
 		"name": "Latent Duality [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Latent Duality [4/7/11/13]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Latent Duality|",
@@ -2197,6 +2681,8 @@
 		"name": "Latent Duality [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Latent Duality [4/7/11/13]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Latent Duality|",
@@ -2206,6 +2692,8 @@
 		"name": "Latent Duality [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Latent Duality [4/7/11/13]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Latent Duality|",
@@ -2215,6 +2703,8 @@
 		"name": "Latent Duality [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Latent Duality [4/7/11/13]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Latent Duality|",
@@ -2224,6 +2714,8 @@
 		"name": "Latent Duality [ULT 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Latent Duality [4/7/11/13]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Latent Duality|",
@@ -2233,6 +2725,8 @@
 		"name": "Latent Duality [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Latent Duality [4/7/11/13]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Latent Duality|",
@@ -2242,6 +2736,8 @@
 		"name": "Latent Duality [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Latent Duality [4/7/11/13]",
 			"Arc 1: The First Lie"
 		],
 		"requires": "|Latent Duality|",
@@ -2251,6 +2747,8 @@
 		"name": "Greyscale City [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Greyscale City [2/5/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Greyscale City|",
@@ -2260,6 +2758,8 @@
 		"name": "Greyscale City [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Greyscale City [2/5/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Greyscale City|",
@@ -2269,6 +2769,8 @@
 		"name": "Greyscale City [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Greyscale City [2/5/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Greyscale City|",
@@ -2278,6 +2780,8 @@
 		"name": "Greyscale City [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Greyscale City [2/5/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Greyscale City|",
@@ -2287,6 +2791,8 @@
 		"name": "Greyscale City [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Greyscale City [2/5/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Greyscale City|",
@@ -2296,6 +2802,8 @@
 		"name": "Greyscale City [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Greyscale City [2/5/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Greyscale City|",
@@ -2305,6 +2813,8 @@
 		"name": "Greyscale City [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Greyscale City [2/5/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Greyscale City|",
@@ -2314,6 +2824,8 @@
 		"name": "Greyscale City [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Greyscale City [2/5/10/12]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Greyscale City|",
@@ -2323,6 +2835,8 @@
 		"name": "init() [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) init() [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|init()|",
@@ -2332,6 +2846,8 @@
 		"name": "init() [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) init() [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|init()|",
@@ -2341,6 +2857,8 @@
 		"name": "init() [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) init() [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|init()|",
@@ -2350,6 +2868,8 @@
 		"name": "init() [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) init() [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|init()|",
@@ -2359,6 +2879,8 @@
 		"name": "init() [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) init() [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|init()|",
@@ -2368,6 +2890,8 @@
 		"name": "init() [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) init() [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|init()|",
@@ -2377,6 +2901,8 @@
 		"name": "init() [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) init() [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|init()|",
@@ -2386,6 +2912,8 @@
 		"name": "init() [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) init() [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|init()|",
@@ -2395,6 +2923,8 @@
 		"name": "FFFF (Feel Fall For False) [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) FFFF (Feel Fall For False) [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|FFFF (Feel Fall For False)|",
@@ -2404,6 +2934,8 @@
 		"name": "FFFF (Feel Fall For False) [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) FFFF (Feel Fall For False) [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|FFFF (Feel Fall For False)|",
@@ -2413,6 +2945,8 @@
 		"name": "FFFF (Feel Fall For False) [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) FFFF (Feel Fall For False) [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|FFFF (Feel Fall For False)|",
@@ -2422,6 +2956,8 @@
 		"name": "FFFF (Feel Fall For False) [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) FFFF (Feel Fall For False) [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|FFFF (Feel Fall For False)|",
@@ -2431,6 +2967,8 @@
 		"name": "FFFF (Feel Fall For False) [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) FFFF (Feel Fall For False) [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|FFFF (Feel Fall For False)|",
@@ -2440,6 +2978,8 @@
 		"name": "FFFF (Feel Fall For False) [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) FFFF (Feel Fall For False) [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|FFFF (Feel Fall For False)|",
@@ -2449,6 +2989,8 @@
 		"name": "FFFF (Feel Fall For False) [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) FFFF (Feel Fall For False) [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|FFFF (Feel Fall For False)|",
@@ -2458,6 +3000,8 @@
 		"name": "FFFF (Feel Fall For False) [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) FFFF (Feel Fall For False) [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|FFFF (Feel Fall For False)|",
@@ -2467,6 +3011,8 @@
 		"name": "Hanabi [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Hanabi [2/6/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Hanabi|",
@@ -2476,6 +3022,8 @@
 		"name": "Hanabi [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Hanabi [2/6/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Hanabi|",
@@ -2485,6 +3033,8 @@
 		"name": "Hanabi [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Hanabi [2/6/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Hanabi|",
@@ -2494,6 +3044,8 @@
 		"name": "Hanabi [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Hanabi [2/6/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Hanabi|",
@@ -2503,6 +3055,8 @@
 		"name": "Hanabi [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Hanabi [2/6/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Hanabi|",
@@ -2512,6 +3066,8 @@
 		"name": "Hanabi [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Hanabi [2/6/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Hanabi|",
@@ -2521,6 +3077,8 @@
 		"name": "Hanabi [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Hanabi [2/6/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Hanabi|",
@@ -2530,6 +3088,8 @@
 		"name": "Hanabi [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Hanabi [2/6/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Hanabi|",
@@ -2539,6 +3099,8 @@
 		"name": "With Truth [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) With Truth [1/4/8/10]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|With Truth|",
@@ -2548,6 +3110,8 @@
 		"name": "With Truth [MIN 1] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) With Truth [1/4/8/10]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|With Truth|",
@@ -2557,6 +3121,8 @@
 		"name": "With Truth [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) With Truth [1/4/8/10]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|With Truth|",
@@ -2566,6 +3132,8 @@
 		"name": "With Truth [EVO 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) With Truth [1/4/8/10]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|With Truth|",
@@ -2575,6 +3143,8 @@
 		"name": "With Truth [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) With Truth [1/4/8/10]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|With Truth|",
@@ -2584,6 +3154,8 @@
 		"name": "With Truth [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) With Truth [1/4/8/10]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|With Truth|",
@@ -2593,6 +3165,8 @@
 		"name": "With Truth [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) With Truth [1/4/8/10]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|With Truth|",
@@ -2602,6 +3176,8 @@
 		"name": "With Truth [FBD 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) With Truth [1/4/8/10]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|With Truth|",
@@ -2611,6 +3187,8 @@
 		"name": "Enigma [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Enigma [4/7/11/13]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Enigma|",
@@ -2620,6 +3198,8 @@
 		"name": "Enigma [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Enigma [4/7/11/13]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Enigma|",
@@ -2629,6 +3209,8 @@
 		"name": "Enigma [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Enigma [4/7/11/13]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Enigma|",
@@ -2638,6 +3220,8 @@
 		"name": "Enigma [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Enigma [4/7/11/13]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Enigma|",
@@ -2647,6 +3231,8 @@
 		"name": "Enigma [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Enigma [4/7/11/13]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Enigma|",
@@ -2656,6 +3242,8 @@
 		"name": "Enigma [ULT 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Enigma [4/7/11/13]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Enigma|",
@@ -2665,6 +3253,8 @@
 		"name": "Enigma [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Enigma [4/7/11/13]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Enigma|",
@@ -2674,6 +3264,8 @@
 		"name": "Enigma [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Enigma [4/7/11/13]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Enigma|",
@@ -2683,6 +3275,8 @@
 		"name": "M / O / O / N / D / I / V / E / R [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) M / O / O / N / D / I / V / E / R [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|M / O / O / N / D / I / V / E / R|",
@@ -2692,6 +3286,8 @@
 		"name": "M / O / O / N / D / I / V / E / R [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) M / O / O / N / D / I / V / E / R [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|M / O / O / N / D / I / V / E / R|",
@@ -2701,6 +3297,8 @@
 		"name": "M / O / O / N / D / I / V / E / R [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) M / O / O / N / D / I / V / E / R [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|M / O / O / N / D / I / V / E / R|",
@@ -2710,6 +3308,8 @@
 		"name": "M / O / O / N / D / I / V / E / R [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) M / O / O / N / D / I / V / E / R [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|M / O / O / N / D / I / V / E / R|",
@@ -2719,6 +3319,8 @@
 		"name": "M / O / O / N / D / I / V / E / R [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) M / O / O / N / D / I / V / E / R [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|M / O / O / N / D / I / V / E / R|",
@@ -2728,6 +3330,8 @@
 		"name": "M / O / O / N / D / I / V / E / R [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) M / O / O / N / D / I / V / E / R [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|M / O / O / N / D / I / V / E / R|",
@@ -2737,6 +3341,8 @@
 		"name": "M / O / O / N / D / I / V / E / R [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) M / O / O / N / D / I / V / E / R [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|M / O / O / N / D / I / V / E / R|",
@@ -2746,6 +3352,8 @@
 		"name": "M / O / O / N / D / I / V / E / R [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) M / O / O / N / D / I / V / E / R [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|M / O / O / N / D / I / V / E / R|",
@@ -2755,6 +3363,8 @@
 		"name": "Minerva [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Minerva [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Minerva|",
@@ -2764,6 +3374,8 @@
 		"name": "Minerva [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Minerva [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Minerva|",
@@ -2773,6 +3385,8 @@
 		"name": "Minerva [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Minerva [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Minerva|",
@@ -2782,6 +3396,8 @@
 		"name": "Minerva [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Minerva [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Minerva|",
@@ -2791,6 +3407,8 @@
 		"name": "Minerva [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Minerva [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Minerva|",
@@ -2800,6 +3418,8 @@
 		"name": "Minerva [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Minerva [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Minerva|",
@@ -2809,6 +3429,8 @@
 		"name": "Minerva [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Minerva [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Minerva|",
@@ -2818,6 +3440,8 @@
 		"name": "Minerva [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Minerva [2/5/9/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Minerva|",
@@ -2827,6 +3451,8 @@
 		"name": "Chronomia [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Chronomia [2/5/10/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Chronomia|",
@@ -2836,6 +3462,8 @@
 		"name": "Chronomia [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Chronomia [2/5/10/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Chronomia|",
@@ -2845,6 +3473,8 @@
 		"name": "Chronomia [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Chronomia [2/5/10/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Chronomia|",
@@ -2854,6 +3484,8 @@
 		"name": "Chronomia [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Chronomia [2/5/10/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Chronomia|",
@@ -2863,6 +3495,8 @@
 		"name": "Chronomia [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Chronomia [2/5/10/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Chronomia|",
@@ -2872,6 +3506,8 @@
 		"name": "Chronomia [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Chronomia [2/5/10/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Chronomia|",
@@ -2881,6 +3517,8 @@
 		"name": "Chronomia [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Chronomia [2/5/10/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Chronomia|",
@@ -2890,6 +3528,8 @@
 		"name": "Chronomia [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Chronomia [2/5/10/11]",
 			"Arc 2: A Past Best Untold"
 		],
 		"requires": "|Chronomia|",
@@ -2899,6 +3539,8 @@
 		"name": "Primeval Texture [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Primeval Texture [2/5/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Primeval Texture|",
@@ -2908,6 +3550,8 @@
 		"name": "Primeval Texture [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Primeval Texture [2/5/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Primeval Texture|",
@@ -2917,6 +3561,8 @@
 		"name": "Primeval Texture [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Primeval Texture [2/5/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Primeval Texture|",
@@ -2926,6 +3572,8 @@
 		"name": "Primeval Texture [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Primeval Texture [2/5/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Primeval Texture|",
@@ -2935,6 +3583,8 @@
 		"name": "Primeval Texture [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Primeval Texture [2/5/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Primeval Texture|",
@@ -2944,6 +3594,8 @@
 		"name": "Primeval Texture [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Primeval Texture [2/5/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Primeval Texture|",
@@ -2953,6 +3605,8 @@
 		"name": "Primeval Texture [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Primeval Texture [2/5/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Primeval Texture|",
@@ -2962,6 +3616,8 @@
 		"name": "Primeval Texture [FBD 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Primeval Texture [2/5/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Primeval Texture|",
@@ -2971,6 +3627,8 @@
 		"name": "Everything [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Everything [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Everything|",
@@ -2980,6 +3638,8 @@
 		"name": "Everything [MIN 1] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Everything [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Everything|",
@@ -2989,6 +3649,8 @@
 		"name": "Everything [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Everything [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Everything|",
@@ -2998,6 +3660,8 @@
 		"name": "Everything [EVO 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Everything [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Everything|",
@@ -3007,6 +3671,8 @@
 		"name": "Everything [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Everything [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Everything|",
@@ -3016,6 +3682,8 @@
 		"name": "Everything [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Everything [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Everything|",
@@ -3025,6 +3693,8 @@
 		"name": "Everything [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Everything [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Everything|",
@@ -3034,6 +3704,8 @@
 		"name": "Everything [FBD 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Everything [1/4/8/10]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Everything|",
@@ -3043,6 +3715,8 @@
 		"name": "Mémoire [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Mémoire [4/7/11/13]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Mémoire|",
@@ -3052,6 +3726,8 @@
 		"name": "Mémoire [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Mémoire [4/7/11/13]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Mémoire|",
@@ -3061,6 +3737,8 @@
 		"name": "Mémoire [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Mémoire [4/7/11/13]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Mémoire|",
@@ -3070,6 +3748,8 @@
 		"name": "Mémoire [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Mémoire [4/7/11/13]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Mémoire|",
@@ -3079,6 +3759,8 @@
 		"name": "Mémoire [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Mémoire [4/7/11/13]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Mémoire|",
@@ -3088,6 +3770,8 @@
 		"name": "Mémoire [ULT 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Mémoire [4/7/11/13]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Mémoire|",
@@ -3097,6 +3781,8 @@
 		"name": "Mémoire [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Mémoire [4/7/11/13]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Mémoire|",
@@ -3106,6 +3792,8 @@
 		"name": "Mémoire [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Mémoire [4/7/11/13]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Mémoire|",
@@ -3115,6 +3803,8 @@
 		"name": "cylin [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) cylin [3/6/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|cylin|",
@@ -3124,6 +3814,8 @@
 		"name": "cylin [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) cylin [3/6/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|cylin|",
@@ -3133,6 +3825,8 @@
 		"name": "cylin [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) cylin [3/6/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|cylin|",
@@ -3142,6 +3836,8 @@
 		"name": "cylin [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) cylin [3/6/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|cylin|",
@@ -3151,6 +3847,8 @@
 		"name": "cylin [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) cylin [3/6/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|cylin|",
@@ -3160,6 +3858,8 @@
 		"name": "cylin [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) cylin [3/6/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|cylin|",
@@ -3169,6 +3869,8 @@
 		"name": "cylin [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) cylin [3/6/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|cylin|",
@@ -3178,6 +3880,8 @@
 		"name": "cylin [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) cylin [3/6/10/12]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|cylin|",
@@ -3187,6 +3891,8 @@
 		"name": "Kirapico Riot: Kirapicorin [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Kirapico Riot: Kirapicorin [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Kirapico Riot Kirapicorin|",
@@ -3196,6 +3902,8 @@
 		"name": "Kirapico Riot: Kirapicorin [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Kirapico Riot: Kirapicorin [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Kirapico Riot Kirapicorin|",
@@ -3205,6 +3913,8 @@
 		"name": "Kirapico Riot: Kirapicorin [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Kirapico Riot: Kirapicorin [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Kirapico Riot Kirapicorin|",
@@ -3214,6 +3924,8 @@
 		"name": "Kirapico Riot: Kirapicorin [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Kirapico Riot: Kirapicorin [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Kirapico Riot Kirapicorin|",
@@ -3223,6 +3935,8 @@
 		"name": "Kirapico Riot: Kirapicorin [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Kirapico Riot: Kirapicorin [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Kirapico Riot Kirapicorin|",
@@ -3232,6 +3946,8 @@
 		"name": "Kirapico Riot: Kirapicorin [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Kirapico Riot: Kirapicorin [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Kirapico Riot Kirapicorin|",
@@ -3241,6 +3957,8 @@
 		"name": "Kirapico Riot: Kirapicorin [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Kirapico Riot: Kirapicorin [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Kirapico Riot Kirapicorin|",
@@ -3250,6 +3968,8 @@
 		"name": "Kirapico Riot: Kirapicorin [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Kirapico Riot: Kirapicorin [2/5/9/11]",
 			"Arc 2.5: Every Moment"
 		],
 		"requires": "|Kirapico Riot Kirapicorin|",
@@ -3259,6 +3979,8 @@
 		"name": "Re:Flection [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Re:Flection [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Re Flection|",
@@ -3268,6 +3990,8 @@
 		"name": "Re:Flection [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Re:Flection [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Re Flection|",
@@ -3277,6 +4001,8 @@
 		"name": "Re:Flection [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Re:Flection [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Re Flection|",
@@ -3286,6 +4012,8 @@
 		"name": "Re:Flection [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Re:Flection [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Re Flection|",
@@ -3295,6 +4023,8 @@
 		"name": "Re:Flection [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Re:Flection [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Re Flection|",
@@ -3304,6 +4034,8 @@
 		"name": "Re:Flection [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Re:Flection [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Re Flection|",
@@ -3313,6 +4045,8 @@
 		"name": "Re:Flection [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Re:Flection [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Re Flection|",
@@ -3322,6 +4056,8 @@
 		"name": "Re:Flection [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Re:Flection [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Re Flection|",
@@ -3331,6 +4067,8 @@
 		"name": "Falling Shadow [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Falling Shadow [1/4/8/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Falling Shadow|",
@@ -3340,6 +4078,8 @@
 		"name": "Falling Shadow [MIN 1] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Falling Shadow [1/4/8/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Falling Shadow|",
@@ -3349,6 +4089,8 @@
 		"name": "Falling Shadow [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Falling Shadow [1/4/8/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Falling Shadow|",
@@ -3358,6 +4100,8 @@
 		"name": "Falling Shadow [EVO 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Falling Shadow [1/4/8/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Falling Shadow|",
@@ -3367,6 +4111,8 @@
 		"name": "Falling Shadow [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Falling Shadow [1/4/8/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Falling Shadow|",
@@ -3376,6 +4122,8 @@
 		"name": "Falling Shadow [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Falling Shadow [1/4/8/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Falling Shadow|",
@@ -3385,6 +4133,8 @@
 		"name": "Falling Shadow [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Falling Shadow [1/4/8/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Falling Shadow|",
@@ -3394,6 +4144,8 @@
 		"name": "Falling Shadow [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Falling Shadow [1/4/8/11]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Falling Shadow|",
@@ -3403,6 +4155,8 @@
 		"name": "Self-confrontatioN [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Self-confrontatioN [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Self-confrontatioN|",
@@ -3412,6 +4166,8 @@
 		"name": "Self-confrontatioN [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Self-confrontatioN [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Self-confrontatioN|",
@@ -3421,6 +4177,8 @@
 		"name": "Self-confrontatioN [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Self-confrontatioN [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Self-confrontatioN|",
@@ -3430,6 +4188,8 @@
 		"name": "Self-confrontatioN [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Self-confrontatioN [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Self-confrontatioN|",
@@ -3439,6 +4199,8 @@
 		"name": "Self-confrontatioN [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Self-confrontatioN [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Self-confrontatioN|",
@@ -3448,6 +4210,8 @@
 		"name": "Self-confrontatioN [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Self-confrontatioN [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Self-confrontatioN|",
@@ -3457,6 +4221,8 @@
 		"name": "Self-confrontatioN [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Self-confrontatioN [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Self-confrontatioN|",
@@ -3466,6 +4232,8 @@
 		"name": "Self-confrontatioN [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Self-confrontatioN [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Self-confrontatioN|",
@@ -3475,6 +4243,8 @@
 		"name": "yggthrasir [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) yggthrasir [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|yggthrasir|",
@@ -3484,6 +4254,8 @@
 		"name": "yggthrasir [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) yggthrasir [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|yggthrasir|",
@@ -3493,6 +4265,8 @@
 		"name": "yggthrasir [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) yggthrasir [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|yggthrasir|",
@@ -3502,6 +4276,8 @@
 		"name": "yggthrasir [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) yggthrasir [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|yggthrasir|",
@@ -3511,6 +4287,8 @@
 		"name": "yggthrasir [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) yggthrasir [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|yggthrasir|",
@@ -3520,6 +4298,8 @@
 		"name": "yggthrasir [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) yggthrasir [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|yggthrasir|",
@@ -3529,6 +4309,8 @@
 		"name": "yggthrasir [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) yggthrasir [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|yggthrasir|",
@@ -3538,6 +4320,8 @@
 		"name": "yggthrasir [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) yggthrasir [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|yggthrasir|",
@@ -3547,6 +4331,8 @@
 		"name": "Chaoticism Legacy [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Chaoticism Legacy [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Chaoticism Legacy|",
@@ -3556,6 +4342,8 @@
 		"name": "Chaoticism Legacy [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Chaoticism Legacy [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Chaoticism Legacy|",
@@ -3565,6 +4353,8 @@
 		"name": "Chaoticism Legacy [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Chaoticism Legacy [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Chaoticism Legacy|",
@@ -3574,6 +4364,8 @@
 		"name": "Chaoticism Legacy [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Chaoticism Legacy [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Chaoticism Legacy|",
@@ -3583,6 +4375,8 @@
 		"name": "Chaoticism Legacy [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Chaoticism Legacy [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Chaoticism Legacy|",
@@ -3592,6 +4386,8 @@
 		"name": "Chaoticism Legacy [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Chaoticism Legacy [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Chaoticism Legacy|",
@@ -3601,6 +4397,8 @@
 		"name": "Chaoticism Legacy [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Chaoticism Legacy [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Chaoticism Legacy|",
@@ -3610,6 +4408,8 @@
 		"name": "Chaoticism Legacy [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Chaoticism Legacy [4/7/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Chaoticism Legacy|",
@@ -3619,6 +4419,8 @@
 		"name": "Vesper [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Vesper [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Vesper|",
@@ -3628,6 +4430,8 @@
 		"name": "Vesper [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Vesper [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Vesper|",
@@ -3637,6 +4441,8 @@
 		"name": "Vesper [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Vesper [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Vesper|",
@@ -3646,6 +4452,8 @@
 		"name": "Vesper [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Vesper [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Vesper|",
@@ -3655,6 +4463,8 @@
 		"name": "Vesper [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Vesper [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Vesper|",
@@ -3664,6 +4474,8 @@
 		"name": "Vesper [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Vesper [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Vesper|",
@@ -3673,6 +4485,8 @@
 		"name": "Vesper [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Vesper [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Vesper|",
@@ -3682,6 +4496,8 @@
 		"name": "Vesper [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Vesper [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Vesper|",
@@ -3691,6 +4507,8 @@
 		"name": "should have been [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) should have been [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|should have been|",
@@ -3700,6 +4518,8 @@
 		"name": "should have been [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) should have been [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|should have been|",
@@ -3709,6 +4529,8 @@
 		"name": "should have been [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) should have been [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|should have been|",
@@ -3718,6 +4540,8 @@
 		"name": "should have been [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) should have been [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|should have been|",
@@ -3727,6 +4551,8 @@
 		"name": "should have been [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) should have been [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|should have been|",
@@ -3736,6 +4562,8 @@
 		"name": "should have been [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) should have been [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|should have been|",
@@ -3745,6 +4573,8 @@
 		"name": "should have been [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) should have been [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|should have been|",
@@ -3754,6 +4584,8 @@
 		"name": "should have been [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) should have been [3/6/10/13]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|should have been|",
@@ -3763,6 +4595,8 @@
 		"name": "Trajectory of Hope [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Trajectory of Hope [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Trajectory of Hope|",
@@ -3772,6 +4606,8 @@
 		"name": "Trajectory of Hope [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Trajectory of Hope [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Trajectory of Hope|",
@@ -3781,6 +4617,8 @@
 		"name": "Trajectory of Hope [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Trajectory of Hope [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Trajectory of Hope|",
@@ -3790,6 +4628,8 @@
 		"name": "Trajectory of Hope [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Trajectory of Hope [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Trajectory of Hope|",
@@ -3799,6 +4639,8 @@
 		"name": "Trajectory of Hope [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Trajectory of Hope [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Trajectory of Hope|",
@@ -3808,6 +4650,8 @@
 		"name": "Trajectory of Hope [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Trajectory of Hope [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Trajectory of Hope|",
@@ -3817,6 +4661,8 @@
 		"name": "Trajectory of Hope [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Trajectory of Hope [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Trajectory of Hope|",
@@ -3826,6 +4672,8 @@
 		"name": "Trajectory of Hope [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Trajectory of Hope [3/6/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Trajectory of Hope|",
@@ -3835,6 +4683,8 @@
 		"name": "Live Fast Die Young [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Live Fast Die Young [2/5/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Live Fast Die Young|",
@@ -3844,6 +4694,8 @@
 		"name": "Live Fast Die Young [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Live Fast Die Young [2/5/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Live Fast Die Young|",
@@ -3853,6 +4705,8 @@
 		"name": "Live Fast Die Young [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Live Fast Die Young [2/5/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Live Fast Die Young|",
@@ -3862,6 +4716,8 @@
 		"name": "Live Fast Die Young [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Live Fast Die Young [2/5/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Live Fast Die Young|",
@@ -3871,6 +4727,8 @@
 		"name": "Live Fast Die Young [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Live Fast Die Young [2/5/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Live Fast Die Young|",
@@ -3880,6 +4738,8 @@
 		"name": "Live Fast Die Young [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Live Fast Die Young [2/5/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Live Fast Die Young|",
@@ -3889,6 +4749,8 @@
 		"name": "Live Fast Die Young [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Live Fast Die Young [2/5/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Live Fast Die Young|",
@@ -3898,6 +4760,8 @@
 		"name": "Live Fast Die Young [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Live Fast Die Young [2/5/10/12]",
 			"Arc 3: Heaven's Chains"
 		],
 		"requires": "|Live Fast Die Young|",
@@ -3907,6 +4771,8 @@
 		"name": "▓ [MIN 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) ▓ [6/9/13/15]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|▓|",
@@ -3916,6 +4782,8 @@
 		"name": "▓ [MIN 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) ▓ [6/9/13/15]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|▓|",
@@ -3925,6 +4793,8 @@
 		"name": "▓ [EVO 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) ▓ [6/9/13/15]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|▓|",
@@ -3934,6 +4804,8 @@
 		"name": "▓ [EVO 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) ▓ [6/9/13/15]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|▓|",
@@ -3943,6 +4815,8 @@
 		"name": "▓ [ULT 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) ▓ [6/9/13/15]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|▓|",
@@ -3952,6 +4826,8 @@
 		"name": "▓ [ULT 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) ▓ [6/9/13/15]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|▓|",
@@ -3961,6 +4837,8 @@
 		"name": "▓ [FBD 15] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 15)",
+			"(Songs) ▓ [6/9/13/15]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|▓|",
@@ -3970,6 +4848,8 @@
 		"name": "▓ [FBD 15] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 15)",
+			"(Songs) ▓ [6/9/13/15]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|▓|",
@@ -3979,6 +4859,8 @@
 		"name": "Destr0yer [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Destr0yer [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Destr0yer|",
@@ -3988,6 +4870,8 @@
 		"name": "Destr0yer [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Destr0yer [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Destr0yer|",
@@ -3997,6 +4881,8 @@
 		"name": "Destr0yer [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Destr0yer [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Destr0yer|",
@@ -4006,6 +4892,8 @@
 		"name": "Destr0yer [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Destr0yer [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Destr0yer|",
@@ -4015,6 +4903,8 @@
 		"name": "Destr0yer [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Destr0yer [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Destr0yer|",
@@ -4024,6 +4914,8 @@
 		"name": "Destr0yer [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Destr0yer [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Destr0yer|",
@@ -4033,6 +4925,8 @@
 		"name": "Destr0yer [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Destr0yer [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Destr0yer|",
@@ -4042,6 +4936,8 @@
 		"name": "Destr0yer [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Destr0yer [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Destr0yer|",
@@ -4051,6 +4947,8 @@
 		"name": "Scarlet Espada [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Scarlet Espada [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Scarlet Espada|",
@@ -4060,6 +4958,8 @@
 		"name": "Scarlet Espada [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Scarlet Espada [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Scarlet Espada|",
@@ -4069,6 +4969,8 @@
 		"name": "Scarlet Espada [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Scarlet Espada [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Scarlet Espada|",
@@ -4078,6 +4980,8 @@
 		"name": "Scarlet Espada [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Scarlet Espada [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Scarlet Espada|",
@@ -4087,6 +4991,8 @@
 		"name": "Scarlet Espada [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Scarlet Espada [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Scarlet Espada|",
@@ -4096,6 +5002,8 @@
 		"name": "Scarlet Espada [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Scarlet Espada [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Scarlet Espada|",
@@ -4105,6 +5013,8 @@
 		"name": "Scarlet Espada [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Scarlet Espada [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Scarlet Espada|",
@@ -4114,6 +5024,8 @@
 		"name": "Scarlet Espada [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Scarlet Espada [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Scarlet Espada|",
@@ -4123,6 +5035,8 @@
 		"name": "Outer Justice [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Outer Justice [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Outer Justice|",
@@ -4132,6 +5046,8 @@
 		"name": "Outer Justice [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Outer Justice [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Outer Justice|",
@@ -4141,6 +5057,8 @@
 		"name": "Outer Justice [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Outer Justice [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Outer Justice|",
@@ -4150,6 +5068,8 @@
 		"name": "Outer Justice [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Outer Justice [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Outer Justice|",
@@ -4159,6 +5079,8 @@
 		"name": "Outer Justice [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Outer Justice [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Outer Justice|",
@@ -4168,6 +5090,8 @@
 		"name": "Outer Justice [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Outer Justice [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Outer Justice|",
@@ -4177,6 +5101,8 @@
 		"name": "Outer Justice [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Outer Justice [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Outer Justice|",
@@ -4186,6 +5112,8 @@
 		"name": "Outer Justice [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Outer Justice [3/6/9/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Outer Justice|",
@@ -4195,6 +5123,8 @@
 		"name": "Noct Idea [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Noct Idea [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Noct Idea|",
@@ -4204,6 +5134,8 @@
 		"name": "Noct Idea [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Noct Idea [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Noct Idea|",
@@ -4213,6 +5145,8 @@
 		"name": "Noct Idea [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Noct Idea [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Noct Idea|",
@@ -4222,6 +5156,8 @@
 		"name": "Noct Idea [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Noct Idea [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Noct Idea|",
@@ -4231,6 +5167,8 @@
 		"name": "Noct Idea [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Noct Idea [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Noct Idea|",
@@ -4240,6 +5178,8 @@
 		"name": "Noct Idea [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Noct Idea [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Noct Idea|",
@@ -4249,6 +5189,8 @@
 		"name": "Noct Idea [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Noct Idea [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Noct Idea|",
@@ -4258,6 +5200,8 @@
 		"name": "Noct Idea [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Noct Idea [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Noct Idea|",
@@ -4267,6 +5211,8 @@
 		"name": "Toccata Funebre [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Toccata Funebre [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Toccata Funebre|",
@@ -4276,6 +5222,8 @@
 		"name": "Toccata Funebre [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Toccata Funebre [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Toccata Funebre|",
@@ -4285,6 +5233,8 @@
 		"name": "Toccata Funebre [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Toccata Funebre [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Toccata Funebre|",
@@ -4294,6 +5244,8 @@
 		"name": "Toccata Funebre [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Toccata Funebre [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Toccata Funebre|",
@@ -4303,6 +5255,8 @@
 		"name": "Toccata Funebre [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Toccata Funebre [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Toccata Funebre|",
@@ -4312,6 +5266,8 @@
 		"name": "Toccata Funebre [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Toccata Funebre [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Toccata Funebre|",
@@ -4321,6 +5277,8 @@
 		"name": "Toccata Funebre [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Toccata Funebre [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Toccata Funebre|",
@@ -4330,6 +5288,8 @@
 		"name": "Toccata Funebre [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Toccata Funebre [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Toccata Funebre|",
@@ -4339,6 +5299,8 @@
 		"name": "Rainshower [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Rainshower [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Rainshower|",
@@ -4348,6 +5310,8 @@
 		"name": "Rainshower [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Rainshower [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Rainshower|",
@@ -4357,6 +5321,8 @@
 		"name": "Rainshower [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Rainshower [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Rainshower|",
@@ -4366,6 +5332,8 @@
 		"name": "Rainshower [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Rainshower [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Rainshower|",
@@ -4375,6 +5343,8 @@
 		"name": "Rainshower [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Rainshower [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Rainshower|",
@@ -4384,6 +5354,8 @@
 		"name": "Rainshower [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Rainshower [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Rainshower|",
@@ -4393,6 +5365,8 @@
 		"name": "Rainshower [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Rainshower [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Rainshower|",
@@ -4402,6 +5376,8 @@
 		"name": "Rainshower [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Rainshower [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Rainshower|",
@@ -4411,6 +5387,8 @@
 		"name": "Now I know [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Now I know [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Now I know|",
@@ -4420,6 +5398,8 @@
 		"name": "Now I know [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Now I know [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Now I know|",
@@ -4429,6 +5409,8 @@
 		"name": "Now I know [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Now I know [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Now I know|",
@@ -4438,6 +5420,8 @@
 		"name": "Now I know [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Now I know [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Now I know|",
@@ -4447,6 +5431,8 @@
 		"name": "Now I know [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Now I know [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Now I know|",
@@ -4456,6 +5442,8 @@
 		"name": "Now I know [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Now I know [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Now I know|",
@@ -4465,6 +5453,8 @@
 		"name": "Now I know [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Now I know [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Now I know|",
@@ -4474,6 +5464,8 @@
 		"name": "Now I know [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Now I know [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Now I know|",
@@ -4483,6 +5475,8 @@
 		"name": "World Ender [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) World Ender [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|World Ender|",
@@ -4492,6 +5486,8 @@
 		"name": "World Ender [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) World Ender [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|World Ender|",
@@ -4501,6 +5497,8 @@
 		"name": "World Ender [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) World Ender [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|World Ender|",
@@ -4510,6 +5508,8 @@
 		"name": "World Ender [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) World Ender [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|World Ender|",
@@ -4519,6 +5519,8 @@
 		"name": "World Ender [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) World Ender [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|World Ender|",
@@ -4528,6 +5530,8 @@
 		"name": "World Ender [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) World Ender [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|World Ender|",
@@ -4537,6 +5541,8 @@
 		"name": "World Ender [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) World Ender [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|World Ender|",
@@ -4546,6 +5552,8 @@
 		"name": "World Ender [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) World Ender [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|World Ender|",
@@ -4555,6 +5563,8 @@
 		"name": "Zetta [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Zetta [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Zetta|",
@@ -4564,6 +5574,8 @@
 		"name": "Zetta [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Zetta [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Zetta|",
@@ -4573,6 +5585,8 @@
 		"name": "Zetta [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Zetta [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Zetta|",
@@ -4582,6 +5596,8 @@
 		"name": "Zetta [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Zetta [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Zetta|",
@@ -4591,6 +5607,8 @@
 		"name": "Zetta [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Zetta [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Zetta|",
@@ -4600,6 +5618,8 @@
 		"name": "Zetta [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Zetta [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Zetta|",
@@ -4609,6 +5629,8 @@
 		"name": "Zetta [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Zetta [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Zetta|",
@@ -4618,6 +5640,8 @@
 		"name": "Zetta [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Zetta [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Zetta|",
@@ -4627,6 +5651,8 @@
 		"name": "KIRETSU [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) KIRETSU [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|KIRETSU|",
@@ -4636,6 +5662,8 @@
 		"name": "KIRETSU [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) KIRETSU [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|KIRETSU|",
@@ -4645,6 +5673,8 @@
 		"name": "KIRETSU [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) KIRETSU [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|KIRETSU|",
@@ -4654,6 +5684,8 @@
 		"name": "KIRETSU [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) KIRETSU [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|KIRETSU|",
@@ -4663,6 +5695,8 @@
 		"name": "KIRETSU [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) KIRETSU [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|KIRETSU|",
@@ -4672,6 +5706,8 @@
 		"name": "KIRETSU [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) KIRETSU [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|KIRETSU|",
@@ -4681,6 +5717,8 @@
 		"name": "KIRETSU [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) KIRETSU [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|KIRETSU|",
@@ -4690,6 +5728,8 @@
 		"name": "KIRETSU [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) KIRETSU [4/7/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|KIRETSU|",
@@ -4699,6 +5739,8 @@
 		"name": "EXCEED MIND LIMIT [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) EXCEED MIND LIMIT [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|EXCEED MIND LIMIT|",
@@ -4708,6 +5750,8 @@
 		"name": "EXCEED MIND LIMIT [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) EXCEED MIND LIMIT [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|EXCEED MIND LIMIT|",
@@ -4717,6 +5761,8 @@
 		"name": "EXCEED MIND LIMIT [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) EXCEED MIND LIMIT [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|EXCEED MIND LIMIT|",
@@ -4726,6 +5772,8 @@
 		"name": "EXCEED MIND LIMIT [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) EXCEED MIND LIMIT [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|EXCEED MIND LIMIT|",
@@ -4735,6 +5783,8 @@
 		"name": "EXCEED MIND LIMIT [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) EXCEED MIND LIMIT [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|EXCEED MIND LIMIT|",
@@ -4744,6 +5794,8 @@
 		"name": "EXCEED MIND LIMIT [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) EXCEED MIND LIMIT [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|EXCEED MIND LIMIT|",
@@ -4753,6 +5805,8 @@
 		"name": "EXCEED MIND LIMIT [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) EXCEED MIND LIMIT [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|EXCEED MIND LIMIT|",
@@ -4762,6 +5816,8 @@
 		"name": "EXCEED MIND LIMIT [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) EXCEED MIND LIMIT [3/6/10/12]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|EXCEED MIND LIMIT|",
@@ -4771,6 +5827,8 @@
 		"name": "Moonsliders [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Moonsliders [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Moonsliders|",
@@ -4780,6 +5838,8 @@
 		"name": "Moonsliders [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Moonsliders [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Moonsliders|",
@@ -4789,6 +5849,8 @@
 		"name": "Moonsliders [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Moonsliders [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Moonsliders|",
@@ -4798,6 +5860,8 @@
 		"name": "Moonsliders [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Moonsliders [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Moonsliders|",
@@ -4807,6 +5871,8 @@
 		"name": "Moonsliders [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Moonsliders [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Moonsliders|",
@@ -4816,6 +5882,8 @@
 		"name": "Moonsliders [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Moonsliders [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Moonsliders|",
@@ -4825,6 +5893,8 @@
 		"name": "Moonsliders [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Moonsliders [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Moonsliders|",
@@ -4834,6 +5904,8 @@
 		"name": "Moonsliders [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Moonsliders [3/6/10/13]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Moonsliders|",
@@ -4843,6 +5915,8 @@
 		"name": "Chronophobia [MIN 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Chronophobia [6/9/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Chronophobia|",
@@ -4852,6 +5926,8 @@
 		"name": "Chronophobia [MIN 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Chronophobia [6/9/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Chronophobia|",
@@ -4861,6 +5937,8 @@
 		"name": "Chronophobia [EVO 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Chronophobia [6/9/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Chronophobia|",
@@ -4870,6 +5948,8 @@
 		"name": "Chronophobia [EVO 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Chronophobia [6/9/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Chronophobia|",
@@ -4879,6 +5959,8 @@
 		"name": "Chronophobia [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Chronophobia [6/9/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Chronophobia|",
@@ -4888,6 +5970,8 @@
 		"name": "Chronophobia [ULT 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Chronophobia [6/9/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Chronophobia|",
@@ -4897,6 +5981,8 @@
 		"name": "Chronophobia [FBD 14] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 14)",
+			"(Songs) Chronophobia [6/9/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Chronophobia|",
@@ -4906,6 +5992,8 @@
 		"name": "Chronophobia [FBD 14] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 14)",
+			"(Songs) Chronophobia [6/9/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|Chronophobia|",
@@ -4915,6 +6003,8 @@
 		"name": "TACTOM [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) TACTOM [4/8/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|TACTOM|",
@@ -4924,6 +6014,8 @@
 		"name": "TACTOM [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) TACTOM [4/8/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|TACTOM|",
@@ -4933,6 +6025,8 @@
 		"name": "TACTOM [EVO 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) TACTOM [4/8/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|TACTOM|",
@@ -4942,6 +6036,8 @@
 		"name": "TACTOM [EVO 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) TACTOM [4/8/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|TACTOM|",
@@ -4951,6 +6047,8 @@
 		"name": "TACTOM [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) TACTOM [4/8/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|TACTOM|",
@@ -4960,6 +6058,8 @@
 		"name": "TACTOM [ULT 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) TACTOM [4/8/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|TACTOM|",
@@ -4969,6 +6069,8 @@
 		"name": "TACTOM [FBD 14] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 14)",
+			"(Songs) TACTOM [4/8/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|TACTOM|",
@@ -4978,6 +6080,8 @@
 		"name": "TACTOM [FBD 14] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 14)",
+			"(Songs) TACTOM [4/8/11/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|TACTOM|",
@@ -4987,6 +6091,8 @@
 		"name": "PhylaXron [MIN 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) PhylaXron [6/9/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|PhylaXron|",
@@ -4996,6 +6102,8 @@
 		"name": "PhylaXron [MIN 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) PhylaXron [6/9/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|PhylaXron|",
@@ -5005,6 +6113,8 @@
 		"name": "PhylaXron [EVO 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) PhylaXron [6/9/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|PhylaXron|",
@@ -5014,6 +6124,8 @@
 		"name": "PhylaXron [EVO 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) PhylaXron [6/9/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|PhylaXron|",
@@ -5023,6 +6135,8 @@
 		"name": "PhylaXron [ULT 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) PhylaXron [6/9/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|PhylaXron|",
@@ -5032,6 +6146,8 @@
 		"name": "PhylaXron [ULT 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) PhylaXron [6/9/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|PhylaXron|",
@@ -5041,6 +6157,8 @@
 		"name": "PhylaXron [FBD 14] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 14)",
+			"(Songs) PhylaXron [6/9/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|PhylaXron|",
@@ -5050,6 +6168,8 @@
 		"name": "PhylaXron [FBD 14] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 14)",
+			"(Songs) PhylaXron [6/9/12/14]",
 			"Arc 4: The Hand of Calamity"
 		],
 		"requires": "|PhylaXron|",
@@ -5059,6 +6179,8 @@
 		"name": "Apparently there's a cheat code to happiness [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Apparently there's a cheat code to happiness [4/7/10/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Apparently there's a cheat code to happiness|",
@@ -5068,6 +6190,8 @@
 		"name": "Apparently there's a cheat code to happiness [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Apparently there's a cheat code to happiness [4/7/10/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Apparently there's a cheat code to happiness|",
@@ -5077,6 +6201,8 @@
 		"name": "Apparently there's a cheat code to happiness [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Apparently there's a cheat code to happiness [4/7/10/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Apparently there's a cheat code to happiness|",
@@ -5086,6 +6212,8 @@
 		"name": "Apparently there's a cheat code to happiness [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Apparently there's a cheat code to happiness [4/7/10/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Apparently there's a cheat code to happiness|",
@@ -5095,6 +6223,8 @@
 		"name": "Apparently there's a cheat code to happiness [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Apparently there's a cheat code to happiness [4/7/10/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Apparently there's a cheat code to happiness|",
@@ -5104,6 +6234,8 @@
 		"name": "Apparently there's a cheat code to happiness [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Apparently there's a cheat code to happiness [4/7/10/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Apparently there's a cheat code to happiness|",
@@ -5113,6 +6245,8 @@
 		"name": "Apparently there's a cheat code to happiness [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Apparently there's a cheat code to happiness [4/7/10/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Apparently there's a cheat code to happiness|",
@@ -5122,6 +6256,8 @@
 		"name": "Apparently there's a cheat code to happiness [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Apparently there's a cheat code to happiness [4/7/10/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Apparently there's a cheat code to happiness|",
@@ -5131,6 +6267,8 @@
 		"name": "Lost One's Weeping [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Lost One's Weeping [2/5/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Lost One's Weeping|",
@@ -5140,6 +6278,8 @@
 		"name": "Lost One's Weeping [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Lost One's Weeping [2/5/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Lost One's Weeping|",
@@ -5149,6 +6289,8 @@
 		"name": "Lost One's Weeping [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Lost One's Weeping [2/5/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Lost One's Weeping|",
@@ -5158,6 +6300,8 @@
 		"name": "Lost One's Weeping [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Lost One's Weeping [2/5/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Lost One's Weeping|",
@@ -5167,6 +6311,8 @@
 		"name": "Lost One's Weeping [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Lost One's Weeping [2/5/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Lost One's Weeping|",
@@ -5176,6 +6322,8 @@
 		"name": "Lost One's Weeping [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Lost One's Weeping [2/5/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Lost One's Weeping|",
@@ -5185,6 +6333,8 @@
 		"name": "Lost One's Weeping [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Lost One's Weeping [2/5/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Lost One's Weeping|",
@@ -5194,6 +6344,8 @@
 		"name": "Lost One's Weeping [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Lost One's Weeping [2/5/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Lost One's Weeping|",
@@ -5203,6 +6355,8 @@
 		"name": "Monitoring [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Monitoring [1/4/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Monitoring|",
@@ -5212,6 +6366,8 @@
 		"name": "Monitoring [MIN 1] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Monitoring [1/4/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Monitoring|",
@@ -5221,6 +6377,8 @@
 		"name": "Monitoring [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Monitoring [1/4/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Monitoring|",
@@ -5230,6 +6388,8 @@
 		"name": "Monitoring [EVO 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Monitoring [1/4/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Monitoring|",
@@ -5239,6 +6399,8 @@
 		"name": "Monitoring [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Monitoring [1/4/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Monitoring|",
@@ -5248,6 +6410,8 @@
 		"name": "Monitoring [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Monitoring [1/4/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Monitoring|",
@@ -5257,6 +6421,8 @@
 		"name": "Monitoring [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Monitoring [1/4/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Monitoring|",
@@ -5266,6 +6432,8 @@
 		"name": "Monitoring [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Monitoring [1/4/8/11]",
 			"Virtual Singers"
 		],
 		"requires": "|Monitoring|",
@@ -5275,6 +6443,8 @@
 		"name": "Non-breath oblige [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Non-breath oblige [3/6/9/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Non-breath oblige|",
@@ -5284,6 +6454,8 @@
 		"name": "Non-breath oblige [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Non-breath oblige [3/6/9/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Non-breath oblige|",
@@ -5293,6 +6465,8 @@
 		"name": "Non-breath oblige [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Non-breath oblige [3/6/9/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Non-breath oblige|",
@@ -5302,6 +6476,8 @@
 		"name": "Non-breath oblige [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Non-breath oblige [3/6/9/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Non-breath oblige|",
@@ -5311,6 +6487,8 @@
 		"name": "Non-breath oblige [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Non-breath oblige [3/6/9/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Non-breath oblige|",
@@ -5320,6 +6498,8 @@
 		"name": "Non-breath oblige [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Non-breath oblige [3/6/9/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Non-breath oblige|",
@@ -5329,6 +6509,8 @@
 		"name": "Non-breath oblige [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Non-breath oblige [3/6/9/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Non-breath oblige|",
@@ -5338,6 +6520,8 @@
 		"name": "Non-breath oblige [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Non-breath oblige [3/6/9/12]",
 			"Virtual Singers"
 		],
 		"requires": "|Non-breath oblige|",
@@ -5347,6 +6531,8 @@
 		"name": "Roki [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Roki [4/7/10/13]",
 			"Virtual Singers"
 		],
 		"requires": "|Roki|",
@@ -5356,6 +6542,8 @@
 		"name": "Roki [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Roki [4/7/10/13]",
 			"Virtual Singers"
 		],
 		"requires": "|Roki|",
@@ -5365,6 +6553,8 @@
 		"name": "Roki [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Roki [4/7/10/13]",
 			"Virtual Singers"
 		],
 		"requires": "|Roki|",
@@ -5374,6 +6564,8 @@
 		"name": "Roki [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Roki [4/7/10/13]",
 			"Virtual Singers"
 		],
 		"requires": "|Roki|",
@@ -5383,6 +6575,8 @@
 		"name": "Roki [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Roki [4/7/10/13]",
 			"Virtual Singers"
 		],
 		"requires": "|Roki|",
@@ -5392,6 +6586,8 @@
 		"name": "Roki [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Roki [4/7/10/13]",
 			"Virtual Singers"
 		],
 		"requires": "|Roki|",
@@ -5401,6 +6597,8 @@
 		"name": "Roki [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Roki [4/7/10/13]",
 			"Virtual Singers"
 		],
 		"requires": "|Roki|",
@@ -5410,6 +6608,8 @@
 		"name": "Roki [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Roki [4/7/10/13]",
 			"Virtual Singers"
 		],
 		"requires": "|Roki|",
@@ -5419,6 +6619,8 @@
 		"name": "Disruptor Array [MIN 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Disruptor Array [5/8/11/14]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Disruptor Array|",
@@ -5428,6 +6630,8 @@
 		"name": "Disruptor Array [MIN 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Disruptor Array [5/8/11/14]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Disruptor Array|",
@@ -5437,6 +6641,8 @@
 		"name": "Disruptor Array [EVO 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Disruptor Array [5/8/11/14]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Disruptor Array|",
@@ -5446,6 +6652,8 @@
 		"name": "Disruptor Array [EVO 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Disruptor Array [5/8/11/14]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Disruptor Array|",
@@ -5455,6 +6663,8 @@
 		"name": "Disruptor Array [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Disruptor Array [5/8/11/14]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Disruptor Array|",
@@ -5464,6 +6674,8 @@
 		"name": "Disruptor Array [ULT 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Disruptor Array [5/8/11/14]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Disruptor Array|",
@@ -5473,6 +6685,8 @@
 		"name": "Disruptor Array [FBD 14] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 14)",
+			"(Songs) Disruptor Array [5/8/11/14]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Disruptor Array|",
@@ -5482,6 +6696,8 @@
 		"name": "Disruptor Array [FBD 14] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 14)",
+			"(Songs) Disruptor Array [5/8/11/14]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Disruptor Array|",
@@ -5491,6 +6707,8 @@
 		"name": "Megameteor [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Megameteor [4/7/10/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Megameteor|",
@@ -5500,6 +6718,8 @@
 		"name": "Megameteor [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Megameteor [4/7/10/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Megameteor|",
@@ -5509,6 +6729,8 @@
 		"name": "Megameteor [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Megameteor [4/7/10/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Megameteor|",
@@ -5518,6 +6740,8 @@
 		"name": "Megameteor [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Megameteor [4/7/10/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Megameteor|",
@@ -5527,6 +6751,8 @@
 		"name": "Megameteor [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Megameteor [4/7/10/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Megameteor|",
@@ -5536,6 +6762,8 @@
 		"name": "Megameteor [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Megameteor [4/7/10/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Megameteor|",
@@ -5545,6 +6773,8 @@
 		"name": "Megameteor [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Megameteor [4/7/10/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Megameteor|",
@@ -5554,6 +6784,8 @@
 		"name": "Megameteor [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Megameteor [4/7/10/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Megameteor|",
@@ -5563,6 +6795,8 @@
 		"name": "TECHNOPOLIS 2085 [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) TECHNOPOLIS 2085 [2/5/9/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|TECHNOPOLIS 2085|",
@@ -5572,6 +6806,8 @@
 		"name": "TECHNOPOLIS 2085 [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) TECHNOPOLIS 2085 [2/5/9/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|TECHNOPOLIS 2085|",
@@ -5581,6 +6817,8 @@
 		"name": "TECHNOPOLIS 2085 [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) TECHNOPOLIS 2085 [2/5/9/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|TECHNOPOLIS 2085|",
@@ -5590,6 +6828,8 @@
 		"name": "TECHNOPOLIS 2085 [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) TECHNOPOLIS 2085 [2/5/9/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|TECHNOPOLIS 2085|",
@@ -5599,6 +6839,8 @@
 		"name": "TECHNOPOLIS 2085 [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) TECHNOPOLIS 2085 [2/5/9/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|TECHNOPOLIS 2085|",
@@ -5608,6 +6850,8 @@
 		"name": "TECHNOPOLIS 2085 [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) TECHNOPOLIS 2085 [2/5/9/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|TECHNOPOLIS 2085|",
@@ -5617,6 +6861,8 @@
 		"name": "TECHNOPOLIS 2085 [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) TECHNOPOLIS 2085 [2/5/9/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|TECHNOPOLIS 2085|",
@@ -5626,6 +6872,8 @@
 		"name": "TECHNOPOLIS 2085 [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) TECHNOPOLIS 2085 [2/5/9/13]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|TECHNOPOLIS 2085|",
@@ -5635,6 +6883,8 @@
 		"name": "Yume no hajimari [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Yume no hajimari [2/5/8/10]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Yume no hajimari|",
@@ -5644,6 +6894,8 @@
 		"name": "Yume no hajimari [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Yume no hajimari [2/5/8/10]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Yume no hajimari|",
@@ -5653,6 +6905,8 @@
 		"name": "Yume no hajimari [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Yume no hajimari [2/5/8/10]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Yume no hajimari|",
@@ -5662,6 +6916,8 @@
 		"name": "Yume no hajimari [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Yume no hajimari [2/5/8/10]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Yume no hajimari|",
@@ -5671,6 +6927,8 @@
 		"name": "Yume no hajimari [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Yume no hajimari [2/5/8/10]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Yume no hajimari|",
@@ -5680,6 +6938,8 @@
 		"name": "Yume no hajimari [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Yume no hajimari [2/5/8/10]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Yume no hajimari|",
@@ -5689,6 +6949,8 @@
 		"name": "Yume no hajimari [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Yume no hajimari [2/5/8/10]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Yume no hajimari|",
@@ -5698,6 +6960,8 @@
 		"name": "Yume no hajimari [FBD 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Yume no hajimari [2/5/8/10]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Yume no hajimari|",
@@ -5707,6 +6971,8 @@
 		"name": "Space Creation Theory [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Space Creation Theory [3/6/10/12]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Space Creation Theory|",
@@ -5716,6 +6982,8 @@
 		"name": "Space Creation Theory [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Space Creation Theory [3/6/10/12]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Space Creation Theory|",
@@ -5725,6 +6993,8 @@
 		"name": "Space Creation Theory [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Space Creation Theory [3/6/10/12]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Space Creation Theory|",
@@ -5734,6 +7004,8 @@
 		"name": "Space Creation Theory [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Space Creation Theory [3/6/10/12]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Space Creation Theory|",
@@ -5743,6 +7015,8 @@
 		"name": "Space Creation Theory [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Space Creation Theory [3/6/10/12]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Space Creation Theory|",
@@ -5752,6 +7026,8 @@
 		"name": "Space Creation Theory [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Space Creation Theory [3/6/10/12]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Space Creation Theory|",
@@ -5761,6 +7037,8 @@
 		"name": "Space Creation Theory [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Space Creation Theory [3/6/10/12]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Space Creation Theory|",
@@ -5770,6 +7048,8 @@
 		"name": "Space Creation Theory [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Space Creation Theory [3/6/10/12]",
 			"CHUNITHM Collaboration"
 		],
 		"requires": "|Space Creation Theory|",
@@ -5779,6 +7059,8 @@
 		"name": "See the Lights! [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) See the Lights! [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|See the Lights!|",
@@ -5788,6 +7070,8 @@
 		"name": "See the Lights! [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) See the Lights! [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|See the Lights!|",
@@ -5797,6 +7081,8 @@
 		"name": "See the Lights! [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) See the Lights! [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|See the Lights!|",
@@ -5806,6 +7092,8 @@
 		"name": "See the Lights! [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) See the Lights! [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|See the Lights!|",
@@ -5815,6 +7103,8 @@
 		"name": "See the Lights! [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) See the Lights! [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|See the Lights!|",
@@ -5824,6 +7114,8 @@
 		"name": "See the Lights! [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) See the Lights! [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|See the Lights!|",
@@ -5833,6 +7125,8 @@
 		"name": "See the Lights! [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) See the Lights! [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|See the Lights!|",
@@ -5842,6 +7136,8 @@
 		"name": "See the Lights! [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) See the Lights! [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|See the Lights!|",
@@ -5851,6 +7147,8 @@
 		"name": "Elysium [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Elysium [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Elysium|",
@@ -5860,6 +7158,8 @@
 		"name": "Elysium [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Elysium [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Elysium|",
@@ -5869,6 +7169,8 @@
 		"name": "Elysium [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Elysium [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Elysium|",
@@ -5878,6 +7180,8 @@
 		"name": "Elysium [EVO 6] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 6)",
+			"(Songs) Elysium [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Elysium|",
@@ -5887,6 +7191,8 @@
 		"name": "Elysium [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Elysium [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Elysium|",
@@ -5896,6 +7202,8 @@
 		"name": "Elysium [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Elysium [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Elysium|",
@@ -5905,6 +7213,8 @@
 		"name": "Elysium [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Elysium [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Elysium|",
@@ -5914,6 +7224,8 @@
 		"name": "Elysium [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Elysium [3/6/9/12]",
 			"In Falsus"
 		],
 		"requires": "|Elysium|",
@@ -5923,6 +7235,8 @@
 		"name": "Reverie For The Another Sphere [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Reverie For The Another Sphere [2/5/8/11]",
 			"In Falsus"
 		],
 		"requires": "|Reverie For The Another Sphere|",
@@ -5932,6 +7246,8 @@
 		"name": "Reverie For The Another Sphere [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Reverie For The Another Sphere [2/5/8/11]",
 			"In Falsus"
 		],
 		"requires": "|Reverie For The Another Sphere|",
@@ -5941,6 +7257,8 @@
 		"name": "Reverie For The Another Sphere [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Reverie For The Another Sphere [2/5/8/11]",
 			"In Falsus"
 		],
 		"requires": "|Reverie For The Another Sphere|",
@@ -5950,6 +7268,8 @@
 		"name": "Reverie For The Another Sphere [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Reverie For The Another Sphere [2/5/8/11]",
 			"In Falsus"
 		],
 		"requires": "|Reverie For The Another Sphere|",
@@ -5959,6 +7279,8 @@
 		"name": "Reverie For The Another Sphere [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Reverie For The Another Sphere [2/5/8/11]",
 			"In Falsus"
 		],
 		"requires": "|Reverie For The Another Sphere|",
@@ -5968,6 +7290,8 @@
 		"name": "Reverie For The Another Sphere [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Reverie For The Another Sphere [2/5/8/11]",
 			"In Falsus"
 		],
 		"requires": "|Reverie For The Another Sphere|",
@@ -5977,6 +7301,8 @@
 		"name": "Reverie For The Another Sphere [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Reverie For The Another Sphere [2/5/8/11]",
 			"In Falsus"
 		],
 		"requires": "|Reverie For The Another Sphere|",
@@ -5986,6 +7312,8 @@
 		"name": "Reverie For The Another Sphere [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Reverie For The Another Sphere [2/5/8/11]",
 			"In Falsus"
 		],
 		"requires": "|Reverie For The Another Sphere|",
@@ -5995,6 +7323,8 @@
 		"name": "Graces of Heaven [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Graces of Heaven [1/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Graces of Heaven|",
@@ -6004,6 +7334,8 @@
 		"name": "Graces of Heaven [MIN 1] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 1)",
+			"(Songs) Graces of Heaven [1/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Graces of Heaven|",
@@ -6013,6 +7345,8 @@
 		"name": "Graces of Heaven [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Graces of Heaven [1/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Graces of Heaven|",
@@ -6022,6 +7356,8 @@
 		"name": "Graces of Heaven [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Graces of Heaven [1/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Graces of Heaven|",
@@ -6031,6 +7367,8 @@
 		"name": "Graces of Heaven [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Graces of Heaven [1/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Graces of Heaven|",
@@ -6040,6 +7378,8 @@
 		"name": "Graces of Heaven [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Graces of Heaven [1/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Graces of Heaven|",
@@ -6049,6 +7389,8 @@
 		"name": "Graces of Heaven [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Graces of Heaven [1/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Graces of Heaven|",
@@ -6058,6 +7400,8 @@
 		"name": "Graces of Heaven [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Graces of Heaven [1/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Graces of Heaven|",
@@ -6067,6 +7411,8 @@
 		"name": "Wind Again [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Wind Again [2/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Wind Again|",
@@ -6076,6 +7422,8 @@
 		"name": "Wind Again [MIN 2] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 2)",
+			"(Songs) Wind Again [2/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Wind Again|",
@@ -6085,6 +7433,8 @@
 		"name": "Wind Again [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Wind Again [2/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Wind Again|",
@@ -6094,6 +7444,8 @@
 		"name": "Wind Again [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Wind Again [2/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Wind Again|",
@@ -6103,6 +7455,8 @@
 		"name": "Wind Again [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Wind Again [2/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Wind Again|",
@@ -6112,6 +7466,8 @@
 		"name": "Wind Again [ULT 8] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 8)",
+			"(Songs) Wind Again [2/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Wind Again|",
@@ -6121,6 +7477,8 @@
 		"name": "Wind Again [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Wind Again [2/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Wind Again|",
@@ -6130,6 +7488,8 @@
 		"name": "Wind Again [FBD 11] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 11)",
+			"(Songs) Wind Again [2/5/8/11]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Wind Again|",
@@ -6139,6 +7499,8 @@
 		"name": "Hercules [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Hercules [3/5/9/12]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hercules|",
@@ -6148,6 +7510,8 @@
 		"name": "Hercules [MIN 3] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 3)",
+			"(Songs) Hercules [3/5/9/12]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hercules|",
@@ -6157,6 +7521,8 @@
 		"name": "Hercules [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Hercules [3/5/9/12]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hercules|",
@@ -6166,6 +7532,8 @@
 		"name": "Hercules [EVO 5] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 5)",
+			"(Songs) Hercules [3/5/9/12]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hercules|",
@@ -6175,6 +7543,8 @@
 		"name": "Hercules [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Hercules [3/5/9/12]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hercules|",
@@ -6184,6 +7554,8 @@
 		"name": "Hercules [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Hercules [3/5/9/12]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hercules|",
@@ -6193,6 +7565,8 @@
 		"name": "Hercules [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Hercules [3/5/9/12]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hercules|",
@@ -6202,6 +7576,8 @@
 		"name": "Hercules [FBD 12] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 12)",
+			"(Songs) Hercules [3/5/9/12]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hercules|",
@@ -6211,6 +7587,8 @@
 		"name": "Hope Rewrites [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Hope Rewrites [4/7/10/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hope Rewrites|",
@@ -6220,6 +7598,8 @@
 		"name": "Hope Rewrites [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Hope Rewrites [4/7/10/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hope Rewrites|",
@@ -6229,6 +7609,8 @@
 		"name": "Hope Rewrites [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Hope Rewrites [4/7/10/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hope Rewrites|",
@@ -6238,6 +7620,8 @@
 		"name": "Hope Rewrites [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Hope Rewrites [4/7/10/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hope Rewrites|",
@@ -6247,6 +7631,8 @@
 		"name": "Hope Rewrites [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Hope Rewrites [4/7/10/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hope Rewrites|",
@@ -6256,6 +7642,8 @@
 		"name": "Hope Rewrites [ULT 10] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 10)",
+			"(Songs) Hope Rewrites [4/7/10/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hope Rewrites|",
@@ -6265,6 +7653,8 @@
 		"name": "Hope Rewrites [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Hope Rewrites [4/7/10/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hope Rewrites|",
@@ -6274,6 +7664,8 @@
 		"name": "Hope Rewrites [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Hope Rewrites [4/7/10/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Hope Rewrites|",
@@ -6283,6 +7675,8 @@
 		"name": "Twisted Drop Party [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Twisted Drop Party [4/7/9/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Twisted Drop Party|",
@@ -6292,6 +7686,8 @@
 		"name": "Twisted Drop Party [MIN 4] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 4)",
+			"(Songs) Twisted Drop Party [4/7/9/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Twisted Drop Party|",
@@ -6301,6 +7697,8 @@
 		"name": "Twisted Drop Party [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Twisted Drop Party [4/7/9/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Twisted Drop Party|",
@@ -6310,6 +7708,8 @@
 		"name": "Twisted Drop Party [EVO 7] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 7)",
+			"(Songs) Twisted Drop Party [4/7/9/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Twisted Drop Party|",
@@ -6319,6 +7719,8 @@
 		"name": "Twisted Drop Party [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Twisted Drop Party [4/7/9/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Twisted Drop Party|",
@@ -6328,6 +7730,8 @@
 		"name": "Twisted Drop Party [ULT 9] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 9)",
+			"(Songs) Twisted Drop Party [4/7/9/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Twisted Drop Party|",
@@ -6337,6 +7741,8 @@
 		"name": "Twisted Drop Party [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Twisted Drop Party [4/7/9/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Twisted Drop Party|",
@@ -6346,6 +7752,8 @@
 		"name": "Twisted Drop Party [FBD 13] - Interference Clear",
 		"category": [
 			"(Songs)",
+			"(Songs) (Level 13)",
+			"(Songs) Twisted Drop Party [4/7/9/13]",
 			"HARDCORE TANO*C Collaboration"
 		],
 		"requires": "|Twisted Drop Party|",
