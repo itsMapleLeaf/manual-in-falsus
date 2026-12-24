@@ -1,5 +1,14 @@
 [
 	{
+		"name": "Lower Interference",
+		"category": [
+			"(Interference)"
+		],
+		"progression_skip_balancing": true,
+		"count": 12,
+		"early": 1
+	},
+	{
 		"name": "Remnant",
 		"category": [
 			"(Remnants)"

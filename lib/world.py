@@ -1,6 +1,7 @@
+from lib.types import EventData
 import logging
 import dataclasses
-from typing import Literal, ClassVar
+from typing import Literal, ClassVar, Unpack
 import re
 from lib.env import is_release_mode
 import json
@@ -44,8 +45,11 @@ class SongChartData:
 
     def __post_init__(self):
         self.location_names = [
-            f"{self.song_title} [{self.diff.upper()} {self.level}] - {number}"
-            for number in range(1, SongChartData.location_count + 1)
+            f"{self.song_title} [{self.diff.upper()} {self.level}] - {goal}"
+            for goal in [
+                "Connected",
+                "Interference Clear",
+            ]
         ]
 
 
@@ -125,73 +129,109 @@ def create_world_data() -> WorldData:
     }
 
     items = list[ItemData]()
+    def item(**args: Unpack[ItemData]):
+        data = ItemData(**args)
+        items.append(data)
+        return data
+
     locations = list[LocationData]()
 
-    remnant = ItemData(
+    def location(**args: Unpack[LocationData]):
+        data = LocationData(**args)
+        locations.append(data)
+        return data
+
+    events = list[EventData]()
+
+    def event(**args: Unpack[EventData]):
+        data = EventData(**args)
+        events.append(data)
+        return data
+
+    interference_levels = [
+        "Extreme (EX+ Rank)",
+        "Heavy (EX Rank)",
+        "Medium (AA Rank)",
+        "Light (A Rank)",
+        "Minor (B Rank)",
+        "None (C Rank)",
+    ]
+
+    lower_interference_item = item(
+        name="Lower Interference",
+        category=["(Interference)"],
+        progression_skip_balancing=True,  # so we get these ideally less often than songs
+        count=len(interference_levels) * 2,
+        early=1,
+    )["name"]
+
+    for index, interference_level in enumerate(interference_levels):
+        event(
+            name=interference_level,
+            category=["(Interference)"],
+            requires=f"|{lower_interference_item}:{index}|",
+            visible=True,
+        )
+
+    remnant = item(
         name="Remnant",
         category=["(Remnants)"],
         progression_skip_balancing=True,  # so we get these ideally less often than songs
     )
-    items.append(remnant)
 
-    completed_goal_song = ItemData(
+    completed_goal_song = item(
         name="Completed Goal Song",
         progression=True,
     )
-    items.append(completed_goal_song)
 
-    locations.append(
-        LocationData(
-            name="Unlock Goal Song",
-            category=["(Goal)"],
-            requires=(
-                "{OptionCountPercent(%s, %s)}"
-                % (remnant["name"], required_remnant_percentage_option)
-            ),
-            prehint=True,
+    location(
+        name="Unlock Goal Song",
+        category=["(Goal)"],
+        requires=(
+            "{OptionCountPercent(%s, %s)}"
+            % (remnant["name"], required_remnant_percentage_option)
         )
+        + " and "
+        + f"|{lower_interference_item}:{len(interference_levels)}|",
+        prehint=True,
     )
 
-    locations.append(
-        LocationData(
-            name="Completed Goal Song",
-            category=["(Goal Completion)"],
-            victory=True,
-            requires=f"|{completed_goal_song['name']}|",
-        )
+    location(
+        name="Completed Goal Song",
+        category=["(Goal Completion)"],
+        victory=True,
+        requires=f"|{completed_goal_song['name']}|",
     )
 
     for song in songs:
-        item = ItemData(
+        item(
             name=song.item_name,
             category=[songs_category, song.group],
             progression=True,
             **{"sort-key": song.item_name.lower()},
         )
-        items.append(item)
 
         for chart in song.charts:
             for location_index, location_name in enumerate(chart.location_names):
-                locations.append(
-                    LocationData(
-                        name=location_name,
-                        category=[songs_category, song.group],
-                        requires=f"|{song.item_name}|",
-                        **{
-                            "sort-key": ":".join(
-                                map(
-                                    str,
-                                    [song.title.lower(), chart.level, location_index],
-                                )
+                location(
+                    name=location_name,
+                    category=[songs_category, song.group],
+                    requires=f"|{song.item_name}|",
+                    **{
+                        "sort-key": ":".join(
+                            map(
+                                str,
+                                [song.title.lower(), chart.level, location_index],
                             )
-                        },
-                    )
+                        )
+                    },
                 )
 
     return WorldData(
         game=game,
         items=items,
         locations=locations,
+        events=events,
         options=OptionsData(
             core=CoreOptionsData(),
             user=user_options,

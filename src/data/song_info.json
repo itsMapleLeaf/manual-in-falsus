@@ -9,8 +9,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Reconnect [MIN 2] - 1",
-					"Reconnect [MIN 2] - 2"
+					"Reconnect [MIN 2] - Connected",
+					"Reconnect [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -18,8 +18,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Reconnect [EVO 5] - 1",
-					"Reconnect [EVO 5] - 2"
+					"Reconnect [EVO 5] - Connected",
+					"Reconnect [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -27,8 +27,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Reconnect [ULT 9] - 1",
-					"Reconnect [ULT 9] - 2"
+					"Reconnect [ULT 9] - Connected",
+					"Reconnect [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -36,8 +36,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Reconnect [FBD 11] - 1",
-					"Reconnect [FBD 11] - 2"
+					"Reconnect [FBD 11] - Connected",
+					"Reconnect [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -52,8 +52,8 @@
 				"diff": "min",
 				"level": 5,
 				"location_names": [
-					"code:Leviathan [MIN 5] - 1",
-					"code:Leviathan [MIN 5] - 2"
+					"code:Leviathan [MIN 5] - Connected",
+					"code:Leviathan [MIN 5] - Interference Clear"
 				]
 			},
 			{
@@ -61,8 +61,8 @@
 				"diff": "evo",
 				"level": 8,
 				"location_names": [
-					"code:Leviathan [EVO 8] - 1",
-					"code:Leviathan [EVO 8] - 2"
+					"code:Leviathan [EVO 8] - Connected",
+					"code:Leviathan [EVO 8] - Interference Clear"
 				]
 			},
 			{
@@ -70,8 +70,8 @@
 				"diff": "ult",
 				"level": 11,
 				"location_names": [
-					"code:Leviathan [ULT 11] - 1",
-					"code:Leviathan [ULT 11] - 2"
+					"code:Leviathan [ULT 11] - Connected",
+					"code:Leviathan [ULT 11] - Interference Clear"
 				]
 			},
 			{
@@ -79,8 +79,8 @@
 				"diff": "fbd",
 				"level": 14,
 				"location_names": [
-					"code:Leviathan [FBD 14] - 1",
-					"code:Leviathan [FBD 14] - 2"
+					"code:Leviathan [FBD 14] - Connected",
+					"code:Leviathan [FBD 14] - Interference Clear"
 				]
 			}
 		]
@@ -95,8 +95,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Falsequre [MIN 2] - 1",
-					"Falsequre [MIN 2] - 2"
+					"Falsequre [MIN 2] - Connected",
+					"Falsequre [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -104,8 +104,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Falsequre [EVO 6] - 1",
-					"Falsequre [EVO 6] - 2"
+					"Falsequre [EVO 6] - Connected",
+					"Falsequre [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -113,8 +113,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Falsequre [ULT 10] - 1",
-					"Falsequre [ULT 10] - 2"
+					"Falsequre [ULT 10] - Connected",
+					"Falsequre [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -122,8 +122,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Falsequre [FBD 12] - 1",
-					"Falsequre [FBD 12] - 2"
+					"Falsequre [FBD 12] - Connected",
+					"Falsequre [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -138,8 +138,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Shadows of Unknown [MIN 4] - 1",
-					"Shadows of Unknown [MIN 4] - 2"
+					"Shadows of Unknown [MIN 4] - Connected",
+					"Shadows of Unknown [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -147,8 +147,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Shadows of Unknown [EVO 7] - 1",
-					"Shadows of Unknown [EVO 7] - 2"
+					"Shadows of Unknown [EVO 7] - Connected",
+					"Shadows of Unknown [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -156,8 +156,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Shadows of Unknown [ULT 10] - 1",
-					"Shadows of Unknown [ULT 10] - 2"
+					"Shadows of Unknown [ULT 10] - Connected",
+					"Shadows of Unknown [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -165,8 +165,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Shadows of Unknown [FBD 12] - 1",
-					"Shadows of Unknown [FBD 12] - 2"
+					"Shadows of Unknown [FBD 12] - Connected",
+					"Shadows of Unknown [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -181,8 +181,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Hyaloüyne [MIN 3] - 1",
-					"Hyaloüyne [MIN 3] - 2"
+					"Hyaloüyne [MIN 3] - Connected",
+					"Hyaloüyne [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -190,8 +190,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Hyaloüyne [EVO 6] - 1",
-					"Hyaloüyne [EVO 6] - 2"
+					"Hyaloüyne [EVO 6] - Connected",
+					"Hyaloüyne [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -199,8 +199,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Hyaloüyne [ULT 10] - 1",
-					"Hyaloüyne [ULT 10] - 2"
+					"Hyaloüyne [ULT 10] - Connected",
+					"Hyaloüyne [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -208,8 +208,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Hyaloüyne [FBD 12] - 1",
-					"Hyaloüyne [FBD 12] - 2"
+					"Hyaloüyne [FBD 12] - Connected",
+					"Hyaloüyne [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -224,8 +224,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Cold Sea [MIN 4] - 1",
-					"Cold Sea [MIN 4] - 2"
+					"Cold Sea [MIN 4] - Connected",
+					"Cold Sea [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -233,8 +233,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Cold Sea [EVO 7] - 1",
-					"Cold Sea [EVO 7] - 2"
+					"Cold Sea [EVO 7] - Connected",
+					"Cold Sea [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -242,8 +242,8 @@
 				"diff": "ult",
 				"level": 11,
 				"location_names": [
-					"Cold Sea [ULT 11] - 1",
-					"Cold Sea [ULT 11] - 2"
+					"Cold Sea [ULT 11] - Connected",
+					"Cold Sea [ULT 11] - Interference Clear"
 				]
 			},
 			{
@@ -251,8 +251,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Cold Sea [FBD 13] - 1",
-					"Cold Sea [FBD 13] - 2"
+					"Cold Sea [FBD 13] - Connected",
+					"Cold Sea [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -267,8 +267,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Cryogenic [MIN 2] - 1",
-					"Cryogenic [MIN 2] - 2"
+					"Cryogenic [MIN 2] - Connected",
+					"Cryogenic [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -276,8 +276,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Cryogenic [EVO 5] - 1",
-					"Cryogenic [EVO 5] - 2"
+					"Cryogenic [EVO 5] - Connected",
+					"Cryogenic [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -285,8 +285,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Cryogenic [ULT 9] - 1",
-					"Cryogenic [ULT 9] - 2"
+					"Cryogenic [ULT 9] - Connected",
+					"Cryogenic [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -294,8 +294,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Cryogenic [FBD 12] - 1",
-					"Cryogenic [FBD 12] - 2"
+					"Cryogenic [FBD 12] - Connected",
+					"Cryogenic [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -310,8 +310,8 @@
 				"diff": "min",
 				"level": 1,
 				"location_names": [
-					"à la mode [MIN 1] - 1",
-					"à la mode [MIN 1] - 2"
+					"à la mode [MIN 1] - Connected",
+					"à la mode [MIN 1] - Interference Clear"
 				]
 			},
 			{
@@ -319,8 +319,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"à la mode [EVO 5] - 1",
-					"à la mode [EVO 5] - 2"
+					"à la mode [EVO 5] - Connected",
+					"à la mode [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -328,8 +328,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"à la mode [ULT 9] - 1",
-					"à la mode [ULT 9] - 2"
+					"à la mode [ULT 9] - Connected",
+					"à la mode [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -337,8 +337,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"à la mode [FBD 11] - 1",
-					"à la mode [FBD 11] - 2"
+					"à la mode [FBD 11] - Connected",
+					"à la mode [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -353,8 +353,8 @@
 				"diff": "min",
 				"level": 1,
 				"location_names": [
-					"New Vision [MIN 1] - 1",
-					"New Vision [MIN 1] - 2"
+					"New Vision [MIN 1] - Connected",
+					"New Vision [MIN 1] - Interference Clear"
 				]
 			},
 			{
@@ -362,8 +362,8 @@
 				"diff": "evo",
 				"level": 4,
 				"location_names": [
-					"New Vision [EVO 4] - 1",
-					"New Vision [EVO 4] - 2"
+					"New Vision [EVO 4] - Connected",
+					"New Vision [EVO 4] - Interference Clear"
 				]
 			},
 			{
@@ -371,8 +371,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"New Vision [ULT 9] - 1",
-					"New Vision [ULT 9] - 2"
+					"New Vision [ULT 9] - Connected",
+					"New Vision [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -380,8 +380,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"New Vision [FBD 11] - 1",
-					"New Vision [FBD 11] - 2"
+					"New Vision [FBD 11] - Connected",
+					"New Vision [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -396,8 +396,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Sin Utopia [MIN 3] - 1",
-					"Sin Utopia [MIN 3] - 2"
+					"Sin Utopia [MIN 3] - Connected",
+					"Sin Utopia [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -405,8 +405,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Sin Utopia [EVO 7] - 1",
-					"Sin Utopia [EVO 7] - 2"
+					"Sin Utopia [EVO 7] - Connected",
+					"Sin Utopia [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -414,8 +414,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Sin Utopia [ULT 10] - 1",
-					"Sin Utopia [ULT 10] - 2"
+					"Sin Utopia [ULT 10] - Connected",
+					"Sin Utopia [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -423,8 +423,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Sin Utopia [FBD 12] - 1",
-					"Sin Utopia [FBD 12] - 2"
+					"Sin Utopia [FBD 12] - Connected",
+					"Sin Utopia [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -439,8 +439,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"MIRINAE [MIN 2] - 1",
-					"MIRINAE [MIN 2] - 2"
+					"MIRINAE [MIN 2] - Connected",
+					"MIRINAE [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -448,8 +448,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"MIRINAE [EVO 6] - 1",
-					"MIRINAE [EVO 6] - 2"
+					"MIRINAE [EVO 6] - Connected",
+					"MIRINAE [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -457,8 +457,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"MIRINAE [ULT 9] - 1",
-					"MIRINAE [ULT 9] - 2"
+					"MIRINAE [ULT 9] - Connected",
+					"MIRINAE [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -466,8 +466,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"MIRINAE [FBD 12] - 1",
-					"MIRINAE [FBD 12] - 2"
+					"MIRINAE [FBD 12] - Connected",
+					"MIRINAE [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -482,8 +482,8 @@
 				"diff": "min",
 				"level": 1,
 				"location_names": [
-					"Ordirehv [MIN 1] - 1",
-					"Ordirehv [MIN 1] - 2"
+					"Ordirehv [MIN 1] - Connected",
+					"Ordirehv [MIN 1] - Interference Clear"
 				]
 			},
 			{
@@ -491,8 +491,8 @@
 				"diff": "evo",
 				"level": 4,
 				"location_names": [
-					"Ordirehv [EVO 4] - 1",
-					"Ordirehv [EVO 4] - 2"
+					"Ordirehv [EVO 4] - Connected",
+					"Ordirehv [EVO 4] - Interference Clear"
 				]
 			},
 			{
@@ -500,8 +500,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"Ordirehv [ULT 8] - 1",
-					"Ordirehv [ULT 8] - 2"
+					"Ordirehv [ULT 8] - Connected",
+					"Ordirehv [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -509,8 +509,8 @@
 				"diff": "fbd",
 				"level": 10,
 				"location_names": [
-					"Ordirehv [FBD 10] - 1",
-					"Ordirehv [FBD 10] - 2"
+					"Ordirehv [FBD 10] - Connected",
+					"Ordirehv [FBD 10] - Interference Clear"
 				]
 			}
 		]
@@ -525,8 +525,8 @@
 				"diff": "min",
 				"level": 1,
 				"location_names": [
-					"Ghost Ray [MIN 1] - 1",
-					"Ghost Ray [MIN 1] - 2"
+					"Ghost Ray [MIN 1] - Connected",
+					"Ghost Ray [MIN 1] - Interference Clear"
 				]
 			},
 			{
@@ -534,8 +534,8 @@
 				"diff": "evo",
 				"level": 4,
 				"location_names": [
-					"Ghost Ray [EVO 4] - 1",
-					"Ghost Ray [EVO 4] - 2"
+					"Ghost Ray [EVO 4] - Connected",
+					"Ghost Ray [EVO 4] - Interference Clear"
 				]
 			},
 			{
@@ -543,8 +543,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"Ghost Ray [ULT 8] - 1",
-					"Ghost Ray [ULT 8] - 2"
+					"Ghost Ray [ULT 8] - Connected",
+					"Ghost Ray [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -552,8 +552,8 @@
 				"diff": "fbd",
 				"level": 10,
 				"location_names": [
-					"Ghost Ray [FBD 10] - 1",
-					"Ghost Ray [FBD 10] - 2"
+					"Ghost Ray [FBD 10] - Connected",
+					"Ghost Ray [FBD 10] - Interference Clear"
 				]
 			}
 		]
@@ -568,8 +568,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Albedo [MIN 3] - 1",
-					"Albedo [MIN 3] - 2"
+					"Albedo [MIN 3] - Connected",
+					"Albedo [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -577,8 +577,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Albedo [EVO 6] - 1",
-					"Albedo [EVO 6] - 2"
+					"Albedo [EVO 6] - Connected",
+					"Albedo [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -586,8 +586,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Albedo [ULT 10] - 1",
-					"Albedo [ULT 10] - 2"
+					"Albedo [ULT 10] - Connected",
+					"Albedo [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -595,8 +595,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Albedo [FBD 13] - 1",
-					"Albedo [FBD 13] - 2"
+					"Albedo [FBD 13] - Connected",
+					"Albedo [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -611,8 +611,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Deep Into The Vibe [MIN 3] - 1",
-					"Deep Into The Vibe [MIN 3] - 2"
+					"Deep Into The Vibe [MIN 3] - Connected",
+					"Deep Into The Vibe [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -620,8 +620,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Deep Into The Vibe [EVO 6] - 1",
-					"Deep Into The Vibe [EVO 6] - 2"
+					"Deep Into The Vibe [EVO 6] - Connected",
+					"Deep Into The Vibe [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -629,8 +629,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Deep Into The Vibe [ULT 10] - 1",
-					"Deep Into The Vibe [ULT 10] - 2"
+					"Deep Into The Vibe [ULT 10] - Connected",
+					"Deep Into The Vibe [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -638,8 +638,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Deep Into The Vibe [FBD 12] - 1",
-					"Deep Into The Vibe [FBD 12] - 2"
+					"Deep Into The Vibe [FBD 12] - Connected",
+					"Deep Into The Vibe [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -654,8 +654,8 @@
 				"diff": "min",
 				"level": 1,
 				"location_names": [
-					"papillon blanc [MIN 1] - 1",
-					"papillon blanc [MIN 1] - 2"
+					"papillon blanc [MIN 1] - Connected",
+					"papillon blanc [MIN 1] - Interference Clear"
 				]
 			},
 			{
@@ -663,8 +663,8 @@
 				"diff": "evo",
 				"level": 4,
 				"location_names": [
-					"papillon blanc [EVO 4] - 1",
-					"papillon blanc [EVO 4] - 2"
+					"papillon blanc [EVO 4] - Connected",
+					"papillon blanc [EVO 4] - Interference Clear"
 				]
 			},
 			{
@@ -672,8 +672,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"papillon blanc [ULT 8] - 1",
-					"papillon blanc [ULT 8] - 2"
+					"papillon blanc [ULT 8] - Connected",
+					"papillon blanc [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -681,8 +681,8 @@
 				"diff": "fbd",
 				"level": 10,
 				"location_names": [
-					"papillon blanc [FBD 10] - 1",
-					"papillon blanc [FBD 10] - 2"
+					"papillon blanc [FBD 10] - Connected",
+					"papillon blanc [FBD 10] - Interference Clear"
 				]
 			}
 		]
@@ -697,8 +697,8 @@
 				"diff": "min",
 				"level": 5,
 				"location_names": [
-					"Hollow [MIN 5] - 1",
-					"Hollow [MIN 5] - 2"
+					"Hollow [MIN 5] - Connected",
+					"Hollow [MIN 5] - Interference Clear"
 				]
 			},
 			{
@@ -706,8 +706,8 @@
 				"diff": "evo",
 				"level": 8,
 				"location_names": [
-					"Hollow [EVO 8] - 1",
-					"Hollow [EVO 8] - 2"
+					"Hollow [EVO 8] - Connected",
+					"Hollow [EVO 8] - Interference Clear"
 				]
 			},
 			{
@@ -715,8 +715,8 @@
 				"diff": "ult",
 				"level": 12,
 				"location_names": [
-					"Hollow [ULT 12] - 1",
-					"Hollow [ULT 12] - 2"
+					"Hollow [ULT 12] - Connected",
+					"Hollow [ULT 12] - Interference Clear"
 				]
 			},
 			{
@@ -724,8 +724,8 @@
 				"diff": "fbd",
 				"level": 14,
 				"location_names": [
-					"Hollow [FBD 14] - 1",
-					"Hollow [FBD 14] - 2"
+					"Hollow [FBD 14] - Connected",
+					"Hollow [FBD 14] - Interference Clear"
 				]
 			}
 		]
@@ -740,8 +740,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"ZFC [MIN 2] - 1",
-					"ZFC [MIN 2] - 2"
+					"ZFC [MIN 2] - Connected",
+					"ZFC [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -749,8 +749,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"ZFC [EVO 6] - 1",
-					"ZFC [EVO 6] - 2"
+					"ZFC [EVO 6] - Connected",
+					"ZFC [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -758,8 +758,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"ZFC [ULT 10] - 1",
-					"ZFC [ULT 10] - 2"
+					"ZFC [ULT 10] - Connected",
+					"ZFC [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -767,8 +767,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"ZFC [FBD 12] - 1",
-					"ZFC [FBD 12] - 2"
+					"ZFC [FBD 12] - Connected",
+					"ZFC [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -783,8 +783,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Things I Treasure [MIN 2] - 1",
-					"Things I Treasure [MIN 2] - 2"
+					"Things I Treasure [MIN 2] - Connected",
+					"Things I Treasure [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -792,8 +792,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Things I Treasure [EVO 5] - 1",
-					"Things I Treasure [EVO 5] - 2"
+					"Things I Treasure [EVO 5] - Connected",
+					"Things I Treasure [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -801,8 +801,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Things I Treasure [ULT 9] - 1",
-					"Things I Treasure [ULT 9] - 2"
+					"Things I Treasure [ULT 9] - Connected",
+					"Things I Treasure [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -810,8 +810,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Things I Treasure [FBD 11] - 1",
-					"Things I Treasure [FBD 11] - 2"
+					"Things I Treasure [FBD 11] - Connected",
+					"Things I Treasure [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -826,8 +826,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"WonderRoom2.0 [MIN 3] - 1",
-					"WonderRoom2.0 [MIN 3] - 2"
+					"WonderRoom2.0 [MIN 3] - Connected",
+					"WonderRoom2.0 [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -835,8 +835,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"WonderRoom2.0 [EVO 6] - 1",
-					"WonderRoom2.0 [EVO 6] - 2"
+					"WonderRoom2.0 [EVO 6] - Connected",
+					"WonderRoom2.0 [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -844,8 +844,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"WonderRoom2.0 [ULT 9] - 1",
-					"WonderRoom2.0 [ULT 9] - 2"
+					"WonderRoom2.0 [ULT 9] - Connected",
+					"WonderRoom2.0 [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -853,8 +853,8 @@
 				"diff": "fbd",
 				"level": 10,
 				"location_names": [
-					"WonderRoom2.0 [FBD 10] - 1",
-					"WonderRoom2.0 [FBD 10] - 2"
+					"WonderRoom2.0 [FBD 10] - Connected",
+					"WonderRoom2.0 [FBD 10] - Interference Clear"
 				]
 			}
 		]
@@ -869,8 +869,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Forbidden Souls [MIN 2] - 1",
-					"Forbidden Souls [MIN 2] - 2"
+					"Forbidden Souls [MIN 2] - Connected",
+					"Forbidden Souls [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -878,8 +878,8 @@
 				"diff": "evo",
 				"level": 4,
 				"location_names": [
-					"Forbidden Souls [EVO 4] - 1",
-					"Forbidden Souls [EVO 4] - 2"
+					"Forbidden Souls [EVO 4] - Connected",
+					"Forbidden Souls [EVO 4] - Interference Clear"
 				]
 			},
 			{
@@ -887,8 +887,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Forbidden Souls [ULT 9] - 1",
-					"Forbidden Souls [ULT 9] - 2"
+					"Forbidden Souls [ULT 9] - Connected",
+					"Forbidden Souls [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -896,8 +896,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Forbidden Souls [FBD 11] - 1",
-					"Forbidden Souls [FBD 11] - 2"
+					"Forbidden Souls [FBD 11] - Connected",
+					"Forbidden Souls [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -912,8 +912,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Memories in Noise [MIN 2] - 1",
-					"Memories in Noise [MIN 2] - 2"
+					"Memories in Noise [MIN 2] - Connected",
+					"Memories in Noise [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -921,8 +921,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Memories in Noise [EVO 5] - 1",
-					"Memories in Noise [EVO 5] - 2"
+					"Memories in Noise [EVO 5] - Connected",
+					"Memories in Noise [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -930,8 +930,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Memories in Noise [ULT 9] - 1",
-					"Memories in Noise [ULT 9] - 2"
+					"Memories in Noise [ULT 9] - Connected",
+					"Memories in Noise [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -939,8 +939,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Memories in Noise [FBD 11] - 1",
-					"Memories in Noise [FBD 11] - 2"
+					"Memories in Noise [FBD 11] - Connected",
+					"Memories in Noise [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -955,8 +955,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Be There [MIN 3] - 1",
-					"Be There [MIN 3] - 2"
+					"Be There [MIN 3] - Connected",
+					"Be There [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -964,8 +964,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Be There [EVO 6] - 1",
-					"Be There [EVO 6] - 2"
+					"Be There [EVO 6] - Connected",
+					"Be There [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -973,8 +973,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Be There [ULT 10] - 1",
-					"Be There [ULT 10] - 2"
+					"Be There [ULT 10] - Connected",
+					"Be There [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -982,8 +982,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Be There [FBD 12] - 1",
-					"Be There [FBD 12] - 2"
+					"Be There [FBD 12] - Connected",
+					"Be There [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -998,8 +998,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"NEONViSION [MIN 3] - 1",
-					"NEONViSION [MIN 3] - 2"
+					"NEONViSION [MIN 3] - Connected",
+					"NEONViSION [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -1007,8 +1007,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"NEONViSION [EVO 6] - 1",
-					"NEONViSION [EVO 6] - 2"
+					"NEONViSION [EVO 6] - Connected",
+					"NEONViSION [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -1016,8 +1016,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"NEONViSION [ULT 9] - 1",
-					"NEONViSION [ULT 9] - 2"
+					"NEONViSION [ULT 9] - Connected",
+					"NEONViSION [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -1025,8 +1025,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"NEONViSION [FBD 11] - 1",
-					"NEONViSION [FBD 11] - 2"
+					"NEONViSION [FBD 11] - Connected",
+					"NEONViSION [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -1041,8 +1041,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Altered Edge [MIN 2] - 1",
-					"Altered Edge [MIN 2] - 2"
+					"Altered Edge [MIN 2] - Connected",
+					"Altered Edge [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -1050,8 +1050,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Altered Edge [EVO 5] - 1",
-					"Altered Edge [EVO 5] - 2"
+					"Altered Edge [EVO 5] - Connected",
+					"Altered Edge [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -1059,8 +1059,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Altered Edge [ULT 9] - 1",
-					"Altered Edge [ULT 9] - 2"
+					"Altered Edge [ULT 9] - Connected",
+					"Altered Edge [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -1068,8 +1068,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Altered Edge [FBD 11] - 1",
-					"Altered Edge [FBD 11] - 2"
+					"Altered Edge [FBD 11] - Connected",
+					"Altered Edge [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -1084,8 +1084,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"My Deadly Sins [MIN 2] - 1",
-					"My Deadly Sins [MIN 2] - 2"
+					"My Deadly Sins [MIN 2] - Connected",
+					"My Deadly Sins [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -1093,8 +1093,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"My Deadly Sins [EVO 6] - 1",
-					"My Deadly Sins [EVO 6] - 2"
+					"My Deadly Sins [EVO 6] - Connected",
+					"My Deadly Sins [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -1102,8 +1102,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"My Deadly Sins [ULT 9] - 1",
-					"My Deadly Sins [ULT 9] - 2"
+					"My Deadly Sins [ULT 9] - Connected",
+					"My Deadly Sins [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -1111,8 +1111,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"My Deadly Sins [FBD 12] - 1",
-					"My Deadly Sins [FBD 12] - 2"
+					"My Deadly Sins [FBD 12] - Connected",
+					"My Deadly Sins [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -1127,8 +1127,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Cyaegha [MIN 3] - 1",
-					"Cyaegha [MIN 3] - 2"
+					"Cyaegha [MIN 3] - Connected",
+					"Cyaegha [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -1136,8 +1136,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Cyaegha [EVO 6] - 1",
-					"Cyaegha [EVO 6] - 2"
+					"Cyaegha [EVO 6] - Connected",
+					"Cyaegha [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -1145,8 +1145,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Cyaegha [ULT 10] - 1",
-					"Cyaegha [ULT 10] - 2"
+					"Cyaegha [ULT 10] - Connected",
+					"Cyaegha [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -1154,8 +1154,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Cyaegha [FBD 12] - 1",
-					"Cyaegha [FBD 12] - 2"
+					"Cyaegha [FBD 12] - Connected",
+					"Cyaegha [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -1170,8 +1170,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Lights Out [MIN 4] - 1",
-					"Lights Out [MIN 4] - 2"
+					"Lights Out [MIN 4] - Connected",
+					"Lights Out [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -1179,8 +1179,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Lights Out [EVO 7] - 1",
-					"Lights Out [EVO 7] - 2"
+					"Lights Out [EVO 7] - Connected",
+					"Lights Out [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -1188,8 +1188,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Lights Out [ULT 10] - 1",
-					"Lights Out [ULT 10] - 2"
+					"Lights Out [ULT 10] - Connected",
+					"Lights Out [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -1197,8 +1197,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Lights Out [FBD 12] - 1",
-					"Lights Out [FBD 12] - 2"
+					"Lights Out [FBD 12] - Connected",
+					"Lights Out [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -1213,8 +1213,8 @@
 				"diff": "min",
 				"level": 1,
 				"location_names": [
-					"Transparency [MIN 1] - 1",
-					"Transparency [MIN 1] - 2"
+					"Transparency [MIN 1] - Connected",
+					"Transparency [MIN 1] - Interference Clear"
 				]
 			},
 			{
@@ -1222,8 +1222,8 @@
 				"diff": "evo",
 				"level": 4,
 				"location_names": [
-					"Transparency [EVO 4] - 1",
-					"Transparency [EVO 4] - 2"
+					"Transparency [EVO 4] - Connected",
+					"Transparency [EVO 4] - Interference Clear"
 				]
 			},
 			{
@@ -1231,8 +1231,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"Transparency [ULT 8] - 1",
-					"Transparency [ULT 8] - 2"
+					"Transparency [ULT 8] - Connected",
+					"Transparency [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -1240,8 +1240,8 @@
 				"diff": "fbd",
 				"level": 10,
 				"location_names": [
-					"Transparency [FBD 10] - 1",
-					"Transparency [FBD 10] - 2"
+					"Transparency [FBD 10] - Connected",
+					"Transparency [FBD 10] - Interference Clear"
 				]
 			}
 		]
@@ -1256,8 +1256,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"F0 CHA0S [MIN 2] - 1",
-					"F0 CHA0S [MIN 2] - 2"
+					"F0 CHA0S [MIN 2] - Connected",
+					"F0 CHA0S [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -1265,8 +1265,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"F0 CHA0S [EVO 5] - 1",
-					"F0 CHA0S [EVO 5] - 2"
+					"F0 CHA0S [EVO 5] - Connected",
+					"F0 CHA0S [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -1274,8 +1274,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"F0 CHA0S [ULT 9] - 1",
-					"F0 CHA0S [ULT 9] - 2"
+					"F0 CHA0S [ULT 9] - Connected",
+					"F0 CHA0S [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -1283,8 +1283,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"F0 CHA0S [FBD 11] - 1",
-					"F0 CHA0S [FBD 11] - 2"
+					"F0 CHA0S [FBD 11] - Connected",
+					"F0 CHA0S [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -1299,8 +1299,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Latent Duality [MIN 4] - 1",
-					"Latent Duality [MIN 4] - 2"
+					"Latent Duality [MIN 4] - Connected",
+					"Latent Duality [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -1308,8 +1308,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Latent Duality [EVO 7] - 1",
-					"Latent Duality [EVO 7] - 2"
+					"Latent Duality [EVO 7] - Connected",
+					"Latent Duality [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -1317,8 +1317,8 @@
 				"diff": "ult",
 				"level": 11,
 				"location_names": [
-					"Latent Duality [ULT 11] - 1",
-					"Latent Duality [ULT 11] - 2"
+					"Latent Duality [ULT 11] - Connected",
+					"Latent Duality [ULT 11] - Interference Clear"
 				]
 			},
 			{
@@ -1326,8 +1326,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Latent Duality [FBD 13] - 1",
-					"Latent Duality [FBD 13] - 2"
+					"Latent Duality [FBD 13] - Connected",
+					"Latent Duality [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -1342,8 +1342,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Greyscale City [MIN 2] - 1",
-					"Greyscale City [MIN 2] - 2"
+					"Greyscale City [MIN 2] - Connected",
+					"Greyscale City [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -1351,8 +1351,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Greyscale City [EVO 5] - 1",
-					"Greyscale City [EVO 5] - 2"
+					"Greyscale City [EVO 5] - Connected",
+					"Greyscale City [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -1360,8 +1360,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Greyscale City [ULT 10] - 1",
-					"Greyscale City [ULT 10] - 2"
+					"Greyscale City [ULT 10] - Connected",
+					"Greyscale City [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -1369,8 +1369,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Greyscale City [FBD 12] - 1",
-					"Greyscale City [FBD 12] - 2"
+					"Greyscale City [FBD 12] - Connected",
+					"Greyscale City [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -1385,8 +1385,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"init() [MIN 2] - 1",
-					"init() [MIN 2] - 2"
+					"init() [MIN 2] - Connected",
+					"init() [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -1394,8 +1394,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"init() [EVO 5] - 1",
-					"init() [EVO 5] - 2"
+					"init() [EVO 5] - Connected",
+					"init() [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -1403,8 +1403,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"init() [ULT 9] - 1",
-					"init() [ULT 9] - 2"
+					"init() [ULT 9] - Connected",
+					"init() [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -1412,8 +1412,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"init() [FBD 11] - 1",
-					"init() [FBD 11] - 2"
+					"init() [FBD 11] - Connected",
+					"init() [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -1428,8 +1428,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"FFFF (Feel Fall For False) [MIN 2] - 1",
-					"FFFF (Feel Fall For False) [MIN 2] - 2"
+					"FFFF (Feel Fall For False) [MIN 2] - Connected",
+					"FFFF (Feel Fall For False) [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -1437,8 +1437,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"FFFF (Feel Fall For False) [EVO 5] - 1",
-					"FFFF (Feel Fall For False) [EVO 5] - 2"
+					"FFFF (Feel Fall For False) [EVO 5] - Connected",
+					"FFFF (Feel Fall For False) [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -1446,8 +1446,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"FFFF (Feel Fall For False) [ULT 9] - 1",
-					"FFFF (Feel Fall For False) [ULT 9] - 2"
+					"FFFF (Feel Fall For False) [ULT 9] - Connected",
+					"FFFF (Feel Fall For False) [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -1455,8 +1455,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"FFFF (Feel Fall For False) [FBD 11] - 1",
-					"FFFF (Feel Fall For False) [FBD 11] - 2"
+					"FFFF (Feel Fall For False) [FBD 11] - Connected",
+					"FFFF (Feel Fall For False) [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -1471,8 +1471,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Hanabi [MIN 2] - 1",
-					"Hanabi [MIN 2] - 2"
+					"Hanabi [MIN 2] - Connected",
+					"Hanabi [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -1480,8 +1480,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Hanabi [EVO 6] - 1",
-					"Hanabi [EVO 6] - 2"
+					"Hanabi [EVO 6] - Connected",
+					"Hanabi [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -1489,8 +1489,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Hanabi [ULT 9] - 1",
-					"Hanabi [ULT 9] - 2"
+					"Hanabi [ULT 9] - Connected",
+					"Hanabi [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -1498,8 +1498,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Hanabi [FBD 11] - 1",
-					"Hanabi [FBD 11] - 2"
+					"Hanabi [FBD 11] - Connected",
+					"Hanabi [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -1514,8 +1514,8 @@
 				"diff": "min",
 				"level": 1,
 				"location_names": [
-					"With Truth [MIN 1] - 1",
-					"With Truth [MIN 1] - 2"
+					"With Truth [MIN 1] - Connected",
+					"With Truth [MIN 1] - Interference Clear"
 				]
 			},
 			{
@@ -1523,8 +1523,8 @@
 				"diff": "evo",
 				"level": 4,
 				"location_names": [
-					"With Truth [EVO 4] - 1",
-					"With Truth [EVO 4] - 2"
+					"With Truth [EVO 4] - Connected",
+					"With Truth [EVO 4] - Interference Clear"
 				]
 			},
 			{
@@ -1532,8 +1532,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"With Truth [ULT 8] - 1",
-					"With Truth [ULT 8] - 2"
+					"With Truth [ULT 8] - Connected",
+					"With Truth [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -1541,8 +1541,8 @@
 				"diff": "fbd",
 				"level": 10,
 				"location_names": [
-					"With Truth [FBD 10] - 1",
-					"With Truth [FBD 10] - 2"
+					"With Truth [FBD 10] - Connected",
+					"With Truth [FBD 10] - Interference Clear"
 				]
 			}
 		]
@@ -1557,8 +1557,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Enigma [MIN 4] - 1",
-					"Enigma [MIN 4] - 2"
+					"Enigma [MIN 4] - Connected",
+					"Enigma [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -1566,8 +1566,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Enigma [EVO 7] - 1",
-					"Enigma [EVO 7] - 2"
+					"Enigma [EVO 7] - Connected",
+					"Enigma [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -1575,8 +1575,8 @@
 				"diff": "ult",
 				"level": 11,
 				"location_names": [
-					"Enigma [ULT 11] - 1",
-					"Enigma [ULT 11] - 2"
+					"Enigma [ULT 11] - Connected",
+					"Enigma [ULT 11] - Interference Clear"
 				]
 			},
 			{
@@ -1584,8 +1584,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Enigma [FBD 13] - 1",
-					"Enigma [FBD 13] - 2"
+					"Enigma [FBD 13] - Connected",
+					"Enigma [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -1600,8 +1600,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"M / O / O / N / D / I / V / E / R [MIN 2] - 1",
-					"M / O / O / N / D / I / V / E / R [MIN 2] - 2"
+					"M / O / O / N / D / I / V / E / R [MIN 2] - Connected",
+					"M / O / O / N / D / I / V / E / R [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -1609,8 +1609,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"M / O / O / N / D / I / V / E / R [EVO 5] - 1",
-					"M / O / O / N / D / I / V / E / R [EVO 5] - 2"
+					"M / O / O / N / D / I / V / E / R [EVO 5] - Connected",
+					"M / O / O / N / D / I / V / E / R [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -1618,8 +1618,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"M / O / O / N / D / I / V / E / R [ULT 9] - 1",
-					"M / O / O / N / D / I / V / E / R [ULT 9] - 2"
+					"M / O / O / N / D / I / V / E / R [ULT 9] - Connected",
+					"M / O / O / N / D / I / V / E / R [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -1627,8 +1627,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"M / O / O / N / D / I / V / E / R [FBD 11] - 1",
-					"M / O / O / N / D / I / V / E / R [FBD 11] - 2"
+					"M / O / O / N / D / I / V / E / R [FBD 11] - Connected",
+					"M / O / O / N / D / I / V / E / R [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -1643,8 +1643,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Minerva [MIN 2] - 1",
-					"Minerva [MIN 2] - 2"
+					"Minerva [MIN 2] - Connected",
+					"Minerva [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -1652,8 +1652,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Minerva [EVO 5] - 1",
-					"Minerva [EVO 5] - 2"
+					"Minerva [EVO 5] - Connected",
+					"Minerva [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -1661,8 +1661,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Minerva [ULT 9] - 1",
-					"Minerva [ULT 9] - 2"
+					"Minerva [ULT 9] - Connected",
+					"Minerva [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -1670,8 +1670,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Minerva [FBD 11] - 1",
-					"Minerva [FBD 11] - 2"
+					"Minerva [FBD 11] - Connected",
+					"Minerva [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -1686,8 +1686,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Chronomia [MIN 2] - 1",
-					"Chronomia [MIN 2] - 2"
+					"Chronomia [MIN 2] - Connected",
+					"Chronomia [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -1695,8 +1695,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Chronomia [EVO 5] - 1",
-					"Chronomia [EVO 5] - 2"
+					"Chronomia [EVO 5] - Connected",
+					"Chronomia [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -1704,8 +1704,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Chronomia [ULT 10] - 1",
-					"Chronomia [ULT 10] - 2"
+					"Chronomia [ULT 10] - Connected",
+					"Chronomia [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -1713,8 +1713,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Chronomia [FBD 11] - 1",
-					"Chronomia [FBD 11] - 2"
+					"Chronomia [FBD 11] - Connected",
+					"Chronomia [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -1729,8 +1729,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Primeval Texture [MIN 2] - 1",
-					"Primeval Texture [MIN 2] - 2"
+					"Primeval Texture [MIN 2] - Connected",
+					"Primeval Texture [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -1738,8 +1738,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Primeval Texture [EVO 5] - 1",
-					"Primeval Texture [EVO 5] - 2"
+					"Primeval Texture [EVO 5] - Connected",
+					"Primeval Texture [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -1747,8 +1747,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"Primeval Texture [ULT 8] - 1",
-					"Primeval Texture [ULT 8] - 2"
+					"Primeval Texture [ULT 8] - Connected",
+					"Primeval Texture [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -1756,8 +1756,8 @@
 				"diff": "fbd",
 				"level": 10,
 				"location_names": [
-					"Primeval Texture [FBD 10] - 1",
-					"Primeval Texture [FBD 10] - 2"
+					"Primeval Texture [FBD 10] - Connected",
+					"Primeval Texture [FBD 10] - Interference Clear"
 				]
 			}
 		]
@@ -1772,8 +1772,8 @@
 				"diff": "min",
 				"level": 1,
 				"location_names": [
-					"Everything [MIN 1] - 1",
-					"Everything [MIN 1] - 2"
+					"Everything [MIN 1] - Connected",
+					"Everything [MIN 1] - Interference Clear"
 				]
 			},
 			{
@@ -1781,8 +1781,8 @@
 				"diff": "evo",
 				"level": 4,
 				"location_names": [
-					"Everything [EVO 4] - 1",
-					"Everything [EVO 4] - 2"
+					"Everything [EVO 4] - Connected",
+					"Everything [EVO 4] - Interference Clear"
 				]
 			},
 			{
@@ -1790,8 +1790,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"Everything [ULT 8] - 1",
-					"Everything [ULT 8] - 2"
+					"Everything [ULT 8] - Connected",
+					"Everything [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -1799,8 +1799,8 @@
 				"diff": "fbd",
 				"level": 10,
 				"location_names": [
-					"Everything [FBD 10] - 1",
-					"Everything [FBD 10] - 2"
+					"Everything [FBD 10] - Connected",
+					"Everything [FBD 10] - Interference Clear"
 				]
 			}
 		]
@@ -1815,8 +1815,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Mémoire [MIN 4] - 1",
-					"Mémoire [MIN 4] - 2"
+					"Mémoire [MIN 4] - Connected",
+					"Mémoire [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -1824,8 +1824,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Mémoire [EVO 7] - 1",
-					"Mémoire [EVO 7] - 2"
+					"Mémoire [EVO 7] - Connected",
+					"Mémoire [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -1833,8 +1833,8 @@
 				"diff": "ult",
 				"level": 11,
 				"location_names": [
-					"Mémoire [ULT 11] - 1",
-					"Mémoire [ULT 11] - 2"
+					"Mémoire [ULT 11] - Connected",
+					"Mémoire [ULT 11] - Interference Clear"
 				]
 			},
 			{
@@ -1842,8 +1842,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Mémoire [FBD 13] - 1",
-					"Mémoire [FBD 13] - 2"
+					"Mémoire [FBD 13] - Connected",
+					"Mémoire [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -1858,8 +1858,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"cylin [MIN 3] - 1",
-					"cylin [MIN 3] - 2"
+					"cylin [MIN 3] - Connected",
+					"cylin [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -1867,8 +1867,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"cylin [EVO 6] - 1",
-					"cylin [EVO 6] - 2"
+					"cylin [EVO 6] - Connected",
+					"cylin [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -1876,8 +1876,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"cylin [ULT 10] - 1",
-					"cylin [ULT 10] - 2"
+					"cylin [ULT 10] - Connected",
+					"cylin [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -1885,8 +1885,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"cylin [FBD 12] - 1",
-					"cylin [FBD 12] - 2"
+					"cylin [FBD 12] - Connected",
+					"cylin [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -1901,8 +1901,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Kirapico Riot: Kirapicorin [MIN 2] - 1",
-					"Kirapico Riot: Kirapicorin [MIN 2] - 2"
+					"Kirapico Riot: Kirapicorin [MIN 2] - Connected",
+					"Kirapico Riot: Kirapicorin [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -1910,8 +1910,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Kirapico Riot: Kirapicorin [EVO 5] - 1",
-					"Kirapico Riot: Kirapicorin [EVO 5] - 2"
+					"Kirapico Riot: Kirapicorin [EVO 5] - Connected",
+					"Kirapico Riot: Kirapicorin [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -1919,8 +1919,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Kirapico Riot: Kirapicorin [ULT 9] - 1",
-					"Kirapico Riot: Kirapicorin [ULT 9] - 2"
+					"Kirapico Riot: Kirapicorin [ULT 9] - Connected",
+					"Kirapico Riot: Kirapicorin [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -1928,8 +1928,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Kirapico Riot: Kirapicorin [FBD 11] - 1",
-					"Kirapico Riot: Kirapicorin [FBD 11] - 2"
+					"Kirapico Riot: Kirapicorin [FBD 11] - Connected",
+					"Kirapico Riot: Kirapicorin [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -1944,8 +1944,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Re:Flection [MIN 4] - 1",
-					"Re:Flection [MIN 4] - 2"
+					"Re:Flection [MIN 4] - Connected",
+					"Re:Flection [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -1953,8 +1953,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Re:Flection [EVO 7] - 1",
-					"Re:Flection [EVO 7] - 2"
+					"Re:Flection [EVO 7] - Connected",
+					"Re:Flection [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -1962,8 +1962,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Re:Flection [ULT 10] - 1",
-					"Re:Flection [ULT 10] - 2"
+					"Re:Flection [ULT 10] - Connected",
+					"Re:Flection [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -1971,8 +1971,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Re:Flection [FBD 13] - 1",
-					"Re:Flection [FBD 13] - 2"
+					"Re:Flection [FBD 13] - Connected",
+					"Re:Flection [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -1987,8 +1987,8 @@
 				"diff": "min",
 				"level": 1,
 				"location_names": [
-					"Falling Shadow [MIN 1] - 1",
-					"Falling Shadow [MIN 1] - 2"
+					"Falling Shadow [MIN 1] - Connected",
+					"Falling Shadow [MIN 1] - Interference Clear"
 				]
 			},
 			{
@@ -1996,8 +1996,8 @@
 				"diff": "evo",
 				"level": 4,
 				"location_names": [
-					"Falling Shadow [EVO 4] - 1",
-					"Falling Shadow [EVO 4] - 2"
+					"Falling Shadow [EVO 4] - Connected",
+					"Falling Shadow [EVO 4] - Interference Clear"
 				]
 			},
 			{
@@ -2005,8 +2005,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"Falling Shadow [ULT 8] - 1",
-					"Falling Shadow [ULT 8] - 2"
+					"Falling Shadow [ULT 8] - Connected",
+					"Falling Shadow [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -2014,8 +2014,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Falling Shadow [FBD 11] - 1",
-					"Falling Shadow [FBD 11] - 2"
+					"Falling Shadow [FBD 11] - Connected",
+					"Falling Shadow [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -2030,8 +2030,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Self-confrontatioN [MIN 3] - 1",
-					"Self-confrontatioN [MIN 3] - 2"
+					"Self-confrontatioN [MIN 3] - Connected",
+					"Self-confrontatioN [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2039,8 +2039,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Self-confrontatioN [EVO 6] - 1",
-					"Self-confrontatioN [EVO 6] - 2"
+					"Self-confrontatioN [EVO 6] - Connected",
+					"Self-confrontatioN [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2048,8 +2048,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Self-confrontatioN [ULT 10] - 1",
-					"Self-confrontatioN [ULT 10] - 2"
+					"Self-confrontatioN [ULT 10] - Connected",
+					"Self-confrontatioN [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2057,8 +2057,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Self-confrontatioN [FBD 12] - 1",
-					"Self-confrontatioN [FBD 12] - 2"
+					"Self-confrontatioN [FBD 12] - Connected",
+					"Self-confrontatioN [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -2073,8 +2073,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"yggthrasir [MIN 3] - 1",
-					"yggthrasir [MIN 3] - 2"
+					"yggthrasir [MIN 3] - Connected",
+					"yggthrasir [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2082,8 +2082,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"yggthrasir [EVO 6] - 1",
-					"yggthrasir [EVO 6] - 2"
+					"yggthrasir [EVO 6] - Connected",
+					"yggthrasir [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2091,8 +2091,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"yggthrasir [ULT 10] - 1",
-					"yggthrasir [ULT 10] - 2"
+					"yggthrasir [ULT 10] - Connected",
+					"yggthrasir [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2100,8 +2100,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"yggthrasir [FBD 12] - 1",
-					"yggthrasir [FBD 12] - 2"
+					"yggthrasir [FBD 12] - Connected",
+					"yggthrasir [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -2116,8 +2116,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Chaoticism Legacy [MIN 4] - 1",
-					"Chaoticism Legacy [MIN 4] - 2"
+					"Chaoticism Legacy [MIN 4] - Connected",
+					"Chaoticism Legacy [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -2125,8 +2125,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Chaoticism Legacy [EVO 7] - 1",
-					"Chaoticism Legacy [EVO 7] - 2"
+					"Chaoticism Legacy [EVO 7] - Connected",
+					"Chaoticism Legacy [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -2134,8 +2134,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Chaoticism Legacy [ULT 10] - 1",
-					"Chaoticism Legacy [ULT 10] - 2"
+					"Chaoticism Legacy [ULT 10] - Connected",
+					"Chaoticism Legacy [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2143,8 +2143,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Chaoticism Legacy [FBD 13] - 1",
-					"Chaoticism Legacy [FBD 13] - 2"
+					"Chaoticism Legacy [FBD 13] - Connected",
+					"Chaoticism Legacy [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -2159,8 +2159,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Vesper [MIN 3] - 1",
-					"Vesper [MIN 3] - 2"
+					"Vesper [MIN 3] - Connected",
+					"Vesper [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2168,8 +2168,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Vesper [EVO 6] - 1",
-					"Vesper [EVO 6] - 2"
+					"Vesper [EVO 6] - Connected",
+					"Vesper [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2177,8 +2177,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Vesper [ULT 10] - 1",
-					"Vesper [ULT 10] - 2"
+					"Vesper [ULT 10] - Connected",
+					"Vesper [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2186,8 +2186,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Vesper [FBD 13] - 1",
-					"Vesper [FBD 13] - 2"
+					"Vesper [FBD 13] - Connected",
+					"Vesper [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -2202,8 +2202,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"should have been [MIN 3] - 1",
-					"should have been [MIN 3] - 2"
+					"should have been [MIN 3] - Connected",
+					"should have been [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2211,8 +2211,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"should have been [EVO 6] - 1",
-					"should have been [EVO 6] - 2"
+					"should have been [EVO 6] - Connected",
+					"should have been [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2220,8 +2220,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"should have been [ULT 10] - 1",
-					"should have been [ULT 10] - 2"
+					"should have been [ULT 10] - Connected",
+					"should have been [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2229,8 +2229,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"should have been [FBD 13] - 1",
-					"should have been [FBD 13] - 2"
+					"should have been [FBD 13] - Connected",
+					"should have been [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -2245,8 +2245,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Trajectory of Hope [MIN 3] - 1",
-					"Trajectory of Hope [MIN 3] - 2"
+					"Trajectory of Hope [MIN 3] - Connected",
+					"Trajectory of Hope [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2254,8 +2254,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Trajectory of Hope [EVO 6] - 1",
-					"Trajectory of Hope [EVO 6] - 2"
+					"Trajectory of Hope [EVO 6] - Connected",
+					"Trajectory of Hope [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2263,8 +2263,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Trajectory of Hope [ULT 10] - 1",
-					"Trajectory of Hope [ULT 10] - 2"
+					"Trajectory of Hope [ULT 10] - Connected",
+					"Trajectory of Hope [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2272,8 +2272,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Trajectory of Hope [FBD 12] - 1",
-					"Trajectory of Hope [FBD 12] - 2"
+					"Trajectory of Hope [FBD 12] - Connected",
+					"Trajectory of Hope [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -2288,8 +2288,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Live Fast Die Young [MIN 2] - 1",
-					"Live Fast Die Young [MIN 2] - 2"
+					"Live Fast Die Young [MIN 2] - Connected",
+					"Live Fast Die Young [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -2297,8 +2297,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Live Fast Die Young [EVO 5] - 1",
-					"Live Fast Die Young [EVO 5] - 2"
+					"Live Fast Die Young [EVO 5] - Connected",
+					"Live Fast Die Young [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -2306,8 +2306,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Live Fast Die Young [ULT 10] - 1",
-					"Live Fast Die Young [ULT 10] - 2"
+					"Live Fast Die Young [ULT 10] - Connected",
+					"Live Fast Die Young [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2315,8 +2315,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Live Fast Die Young [FBD 12] - 1",
-					"Live Fast Die Young [FBD 12] - 2"
+					"Live Fast Die Young [FBD 12] - Connected",
+					"Live Fast Die Young [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -2331,8 +2331,8 @@
 				"diff": "min",
 				"level": 6,
 				"location_names": [
-					"▓ [MIN 6] - 1",
-					"▓ [MIN 6] - 2"
+					"▓ [MIN 6] - Connected",
+					"▓ [MIN 6] - Interference Clear"
 				]
 			},
 			{
@@ -2340,8 +2340,8 @@
 				"diff": "evo",
 				"level": 9,
 				"location_names": [
-					"▓ [EVO 9] - 1",
-					"▓ [EVO 9] - 2"
+					"▓ [EVO 9] - Connected",
+					"▓ [EVO 9] - Interference Clear"
 				]
 			},
 			{
@@ -2349,8 +2349,8 @@
 				"diff": "ult",
 				"level": 13,
 				"location_names": [
-					"▓ [ULT 13] - 1",
-					"▓ [ULT 13] - 2"
+					"▓ [ULT 13] - Connected",
+					"▓ [ULT 13] - Interference Clear"
 				]
 			},
 			{
@@ -2358,8 +2358,8 @@
 				"diff": "fbd",
 				"level": 15,
 				"location_names": [
-					"▓ [FBD 15] - 1",
-					"▓ [FBD 15] - 2"
+					"▓ [FBD 15] - Connected",
+					"▓ [FBD 15] - Interference Clear"
 				]
 			}
 		]
@@ -2374,8 +2374,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Destr0yer [MIN 3] - 1",
-					"Destr0yer [MIN 3] - 2"
+					"Destr0yer [MIN 3] - Connected",
+					"Destr0yer [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2383,8 +2383,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Destr0yer [EVO 6] - 1",
-					"Destr0yer [EVO 6] - 2"
+					"Destr0yer [EVO 6] - Connected",
+					"Destr0yer [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2392,8 +2392,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Destr0yer [ULT 9] - 1",
-					"Destr0yer [ULT 9] - 2"
+					"Destr0yer [ULT 9] - Connected",
+					"Destr0yer [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -2401,8 +2401,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Destr0yer [FBD 12] - 1",
-					"Destr0yer [FBD 12] - 2"
+					"Destr0yer [FBD 12] - Connected",
+					"Destr0yer [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -2417,8 +2417,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Scarlet Espada [MIN 3] - 1",
-					"Scarlet Espada [MIN 3] - 2"
+					"Scarlet Espada [MIN 3] - Connected",
+					"Scarlet Espada [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2426,8 +2426,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Scarlet Espada [EVO 6] - 1",
-					"Scarlet Espada [EVO 6] - 2"
+					"Scarlet Espada [EVO 6] - Connected",
+					"Scarlet Espada [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2435,8 +2435,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Scarlet Espada [ULT 9] - 1",
-					"Scarlet Espada [ULT 9] - 2"
+					"Scarlet Espada [ULT 9] - Connected",
+					"Scarlet Espada [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -2444,8 +2444,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Scarlet Espada [FBD 12] - 1",
-					"Scarlet Espada [FBD 12] - 2"
+					"Scarlet Espada [FBD 12] - Connected",
+					"Scarlet Espada [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -2460,8 +2460,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Outer Justice [MIN 3] - 1",
-					"Outer Justice [MIN 3] - 2"
+					"Outer Justice [MIN 3] - Connected",
+					"Outer Justice [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2469,8 +2469,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Outer Justice [EVO 6] - 1",
-					"Outer Justice [EVO 6] - 2"
+					"Outer Justice [EVO 6] - Connected",
+					"Outer Justice [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2478,8 +2478,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Outer Justice [ULT 9] - 1",
-					"Outer Justice [ULT 9] - 2"
+					"Outer Justice [ULT 9] - Connected",
+					"Outer Justice [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -2487,8 +2487,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Outer Justice [FBD 12] - 1",
-					"Outer Justice [FBD 12] - 2"
+					"Outer Justice [FBD 12] - Connected",
+					"Outer Justice [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -2503,8 +2503,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Noct Idea [MIN 3] - 1",
-					"Noct Idea [MIN 3] - 2"
+					"Noct Idea [MIN 3] - Connected",
+					"Noct Idea [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2512,8 +2512,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Noct Idea [EVO 6] - 1",
-					"Noct Idea [EVO 6] - 2"
+					"Noct Idea [EVO 6] - Connected",
+					"Noct Idea [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2521,8 +2521,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Noct Idea [ULT 10] - 1",
-					"Noct Idea [ULT 10] - 2"
+					"Noct Idea [ULT 10] - Connected",
+					"Noct Idea [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2530,8 +2530,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Noct Idea [FBD 12] - 1",
-					"Noct Idea [FBD 12] - 2"
+					"Noct Idea [FBD 12] - Connected",
+					"Noct Idea [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -2546,8 +2546,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Toccata Funebre [MIN 3] - 1",
-					"Toccata Funebre [MIN 3] - 2"
+					"Toccata Funebre [MIN 3] - Connected",
+					"Toccata Funebre [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2555,8 +2555,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Toccata Funebre [EVO 6] - 1",
-					"Toccata Funebre [EVO 6] - 2"
+					"Toccata Funebre [EVO 6] - Connected",
+					"Toccata Funebre [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2564,8 +2564,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Toccata Funebre [ULT 10] - 1",
-					"Toccata Funebre [ULT 10] - 2"
+					"Toccata Funebre [ULT 10] - Connected",
+					"Toccata Funebre [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2573,8 +2573,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Toccata Funebre [FBD 13] - 1",
-					"Toccata Funebre [FBD 13] - 2"
+					"Toccata Funebre [FBD 13] - Connected",
+					"Toccata Funebre [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -2589,8 +2589,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Rainshower [MIN 4] - 1",
-					"Rainshower [MIN 4] - 2"
+					"Rainshower [MIN 4] - Connected",
+					"Rainshower [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -2598,8 +2598,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Rainshower [EVO 7] - 1",
-					"Rainshower [EVO 7] - 2"
+					"Rainshower [EVO 7] - Connected",
+					"Rainshower [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -2607,8 +2607,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Rainshower [ULT 10] - 1",
-					"Rainshower [ULT 10] - 2"
+					"Rainshower [ULT 10] - Connected",
+					"Rainshower [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2616,8 +2616,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Rainshower [FBD 13] - 1",
-					"Rainshower [FBD 13] - 2"
+					"Rainshower [FBD 13] - Connected",
+					"Rainshower [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -2632,8 +2632,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Now I know [MIN 3] - 1",
-					"Now I know [MIN 3] - 2"
+					"Now I know [MIN 3] - Connected",
+					"Now I know [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2641,8 +2641,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Now I know [EVO 6] - 1",
-					"Now I know [EVO 6] - 2"
+					"Now I know [EVO 6] - Connected",
+					"Now I know [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2650,8 +2650,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Now I know [ULT 10] - 1",
-					"Now I know [ULT 10] - 2"
+					"Now I know [ULT 10] - Connected",
+					"Now I know [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2659,8 +2659,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Now I know [FBD 12] - 1",
-					"Now I know [FBD 12] - 2"
+					"Now I know [FBD 12] - Connected",
+					"Now I know [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -2675,8 +2675,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"World Ender [MIN 4] - 1",
-					"World Ender [MIN 4] - 2"
+					"World Ender [MIN 4] - Connected",
+					"World Ender [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -2684,8 +2684,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"World Ender [EVO 7] - 1",
-					"World Ender [EVO 7] - 2"
+					"World Ender [EVO 7] - Connected",
+					"World Ender [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -2693,8 +2693,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"World Ender [ULT 10] - 1",
-					"World Ender [ULT 10] - 2"
+					"World Ender [ULT 10] - Connected",
+					"World Ender [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2702,8 +2702,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"World Ender [FBD 13] - 1",
-					"World Ender [FBD 13] - 2"
+					"World Ender [FBD 13] - Connected",
+					"World Ender [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -2718,8 +2718,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Zetta [MIN 3] - 1",
-					"Zetta [MIN 3] - 2"
+					"Zetta [MIN 3] - Connected",
+					"Zetta [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2727,8 +2727,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Zetta [EVO 6] - 1",
-					"Zetta [EVO 6] - 2"
+					"Zetta [EVO 6] - Connected",
+					"Zetta [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2736,8 +2736,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Zetta [ULT 10] - 1",
-					"Zetta [ULT 10] - 2"
+					"Zetta [ULT 10] - Connected",
+					"Zetta [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2745,8 +2745,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Zetta [FBD 13] - 1",
-					"Zetta [FBD 13] - 2"
+					"Zetta [FBD 13] - Connected",
+					"Zetta [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -2761,8 +2761,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"KIRETSU [MIN 4] - 1",
-					"KIRETSU [MIN 4] - 2"
+					"KIRETSU [MIN 4] - Connected",
+					"KIRETSU [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -2770,8 +2770,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"KIRETSU [EVO 7] - 1",
-					"KIRETSU [EVO 7] - 2"
+					"KIRETSU [EVO 7] - Connected",
+					"KIRETSU [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -2779,8 +2779,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"KIRETSU [ULT 10] - 1",
-					"KIRETSU [ULT 10] - 2"
+					"KIRETSU [ULT 10] - Connected",
+					"KIRETSU [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2788,8 +2788,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"KIRETSU [FBD 13] - 1",
-					"KIRETSU [FBD 13] - 2"
+					"KIRETSU [FBD 13] - Connected",
+					"KIRETSU [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -2804,8 +2804,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"EXCEED MIND LIMIT [MIN 3] - 1",
-					"EXCEED MIND LIMIT [MIN 3] - 2"
+					"EXCEED MIND LIMIT [MIN 3] - Connected",
+					"EXCEED MIND LIMIT [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2813,8 +2813,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"EXCEED MIND LIMIT [EVO 6] - 1",
-					"EXCEED MIND LIMIT [EVO 6] - 2"
+					"EXCEED MIND LIMIT [EVO 6] - Connected",
+					"EXCEED MIND LIMIT [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2822,8 +2822,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"EXCEED MIND LIMIT [ULT 10] - 1",
-					"EXCEED MIND LIMIT [ULT 10] - 2"
+					"EXCEED MIND LIMIT [ULT 10] - Connected",
+					"EXCEED MIND LIMIT [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2831,8 +2831,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"EXCEED MIND LIMIT [FBD 12] - 1",
-					"EXCEED MIND LIMIT [FBD 12] - 2"
+					"EXCEED MIND LIMIT [FBD 12] - Connected",
+					"EXCEED MIND LIMIT [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -2847,8 +2847,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Moonsliders [MIN 3] - 1",
-					"Moonsliders [MIN 3] - 2"
+					"Moonsliders [MIN 3] - Connected",
+					"Moonsliders [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -2856,8 +2856,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Moonsliders [EVO 6] - 1",
-					"Moonsliders [EVO 6] - 2"
+					"Moonsliders [EVO 6] - Connected",
+					"Moonsliders [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -2865,8 +2865,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Moonsliders [ULT 10] - 1",
-					"Moonsliders [ULT 10] - 2"
+					"Moonsliders [ULT 10] - Connected",
+					"Moonsliders [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -2874,8 +2874,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Moonsliders [FBD 13] - 1",
-					"Moonsliders [FBD 13] - 2"
+					"Moonsliders [FBD 13] - Connected",
+					"Moonsliders [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -2890,8 +2890,8 @@
 				"diff": "min",
 				"level": 6,
 				"location_names": [
-					"Chronophobia [MIN 6] - 1",
-					"Chronophobia [MIN 6] - 2"
+					"Chronophobia [MIN 6] - Connected",
+					"Chronophobia [MIN 6] - Interference Clear"
 				]
 			},
 			{
@@ -2899,8 +2899,8 @@
 				"diff": "evo",
 				"level": 9,
 				"location_names": [
-					"Chronophobia [EVO 9] - 1",
-					"Chronophobia [EVO 9] - 2"
+					"Chronophobia [EVO 9] - Connected",
+					"Chronophobia [EVO 9] - Interference Clear"
 				]
 			},
 			{
@@ -2908,8 +2908,8 @@
 				"diff": "ult",
 				"level": 11,
 				"location_names": [
-					"Chronophobia [ULT 11] - 1",
-					"Chronophobia [ULT 11] - 2"
+					"Chronophobia [ULT 11] - Connected",
+					"Chronophobia [ULT 11] - Interference Clear"
 				]
 			},
 			{
@@ -2917,8 +2917,8 @@
 				"diff": "fbd",
 				"level": 14,
 				"location_names": [
-					"Chronophobia [FBD 14] - 1",
-					"Chronophobia [FBD 14] - 2"
+					"Chronophobia [FBD 14] - Connected",
+					"Chronophobia [FBD 14] - Interference Clear"
 				]
 			}
 		]
@@ -2933,8 +2933,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"TACTOM [MIN 4] - 1",
-					"TACTOM [MIN 4] - 2"
+					"TACTOM [MIN 4] - Connected",
+					"TACTOM [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -2942,8 +2942,8 @@
 				"diff": "evo",
 				"level": 8,
 				"location_names": [
-					"TACTOM [EVO 8] - 1",
-					"TACTOM [EVO 8] - 2"
+					"TACTOM [EVO 8] - Connected",
+					"TACTOM [EVO 8] - Interference Clear"
 				]
 			},
 			{
@@ -2951,8 +2951,8 @@
 				"diff": "ult",
 				"level": 11,
 				"location_names": [
-					"TACTOM [ULT 11] - 1",
-					"TACTOM [ULT 11] - 2"
+					"TACTOM [ULT 11] - Connected",
+					"TACTOM [ULT 11] - Interference Clear"
 				]
 			},
 			{
@@ -2960,8 +2960,8 @@
 				"diff": "fbd",
 				"level": 14,
 				"location_names": [
-					"TACTOM [FBD 14] - 1",
-					"TACTOM [FBD 14] - 2"
+					"TACTOM [FBD 14] - Connected",
+					"TACTOM [FBD 14] - Interference Clear"
 				]
 			}
 		]
@@ -2976,8 +2976,8 @@
 				"diff": "min",
 				"level": 6,
 				"location_names": [
-					"PhylaXron [MIN 6] - 1",
-					"PhylaXron [MIN 6] - 2"
+					"PhylaXron [MIN 6] - Connected",
+					"PhylaXron [MIN 6] - Interference Clear"
 				]
 			},
 			{
@@ -2985,8 +2985,8 @@
 				"diff": "evo",
 				"level": 9,
 				"location_names": [
-					"PhylaXron [EVO 9] - 1",
-					"PhylaXron [EVO 9] - 2"
+					"PhylaXron [EVO 9] - Connected",
+					"PhylaXron [EVO 9] - Interference Clear"
 				]
 			},
 			{
@@ -2994,8 +2994,8 @@
 				"diff": "ult",
 				"level": 12,
 				"location_names": [
-					"PhylaXron [ULT 12] - 1",
-					"PhylaXron [ULT 12] - 2"
+					"PhylaXron [ULT 12] - Connected",
+					"PhylaXron [ULT 12] - Interference Clear"
 				]
 			},
 			{
@@ -3003,8 +3003,8 @@
 				"diff": "fbd",
 				"level": 14,
 				"location_names": [
-					"PhylaXron [FBD 14] - 1",
-					"PhylaXron [FBD 14] - 2"
+					"PhylaXron [FBD 14] - Connected",
+					"PhylaXron [FBD 14] - Interference Clear"
 				]
 			}
 		]
@@ -3019,8 +3019,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Apparently there's a cheat code to happiness [MIN 4] - 1",
-					"Apparently there's a cheat code to happiness [MIN 4] - 2"
+					"Apparently there's a cheat code to happiness [MIN 4] - Connected",
+					"Apparently there's a cheat code to happiness [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -3028,8 +3028,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Apparently there's a cheat code to happiness [EVO 7] - 1",
-					"Apparently there's a cheat code to happiness [EVO 7] - 2"
+					"Apparently there's a cheat code to happiness [EVO 7] - Connected",
+					"Apparently there's a cheat code to happiness [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -3037,8 +3037,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Apparently there's a cheat code to happiness [ULT 10] - 1",
-					"Apparently there's a cheat code to happiness [ULT 10] - 2"
+					"Apparently there's a cheat code to happiness [ULT 10] - Connected",
+					"Apparently there's a cheat code to happiness [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -3046,8 +3046,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Apparently there's a cheat code to happiness [FBD 12] - 1",
-					"Apparently there's a cheat code to happiness [FBD 12] - 2"
+					"Apparently there's a cheat code to happiness [FBD 12] - Connected",
+					"Apparently there's a cheat code to happiness [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -3062,8 +3062,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Lost One's Weeping [MIN 2] - 1",
-					"Lost One's Weeping [MIN 2] - 2"
+					"Lost One's Weeping [MIN 2] - Connected",
+					"Lost One's Weeping [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -3071,8 +3071,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Lost One's Weeping [EVO 5] - 1",
-					"Lost One's Weeping [EVO 5] - 2"
+					"Lost One's Weeping [EVO 5] - Connected",
+					"Lost One's Weeping [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -3080,8 +3080,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"Lost One's Weeping [ULT 8] - 1",
-					"Lost One's Weeping [ULT 8] - 2"
+					"Lost One's Weeping [ULT 8] - Connected",
+					"Lost One's Weeping [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -3089,8 +3089,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Lost One's Weeping [FBD 11] - 1",
-					"Lost One's Weeping [FBD 11] - 2"
+					"Lost One's Weeping [FBD 11] - Connected",
+					"Lost One's Weeping [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -3105,8 +3105,8 @@
 				"diff": "min",
 				"level": 1,
 				"location_names": [
-					"Monitoring [MIN 1] - 1",
-					"Monitoring [MIN 1] - 2"
+					"Monitoring [MIN 1] - Connected",
+					"Monitoring [MIN 1] - Interference Clear"
 				]
 			},
 			{
@@ -3114,8 +3114,8 @@
 				"diff": "evo",
 				"level": 4,
 				"location_names": [
-					"Monitoring [EVO 4] - 1",
-					"Monitoring [EVO 4] - 2"
+					"Monitoring [EVO 4] - Connected",
+					"Monitoring [EVO 4] - Interference Clear"
 				]
 			},
 			{
@@ -3123,8 +3123,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"Monitoring [ULT 8] - 1",
-					"Monitoring [ULT 8] - 2"
+					"Monitoring [ULT 8] - Connected",
+					"Monitoring [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -3132,8 +3132,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Monitoring [FBD 11] - 1",
-					"Monitoring [FBD 11] - 2"
+					"Monitoring [FBD 11] - Connected",
+					"Monitoring [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -3148,8 +3148,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Non-breath oblige [MIN 3] - 1",
-					"Non-breath oblige [MIN 3] - 2"
+					"Non-breath oblige [MIN 3] - Connected",
+					"Non-breath oblige [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -3157,8 +3157,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Non-breath oblige [EVO 6] - 1",
-					"Non-breath oblige [EVO 6] - 2"
+					"Non-breath oblige [EVO 6] - Connected",
+					"Non-breath oblige [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -3166,8 +3166,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Non-breath oblige [ULT 9] - 1",
-					"Non-breath oblige [ULT 9] - 2"
+					"Non-breath oblige [ULT 9] - Connected",
+					"Non-breath oblige [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -3175,8 +3175,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Non-breath oblige [FBD 12] - 1",
-					"Non-breath oblige [FBD 12] - 2"
+					"Non-breath oblige [FBD 12] - Connected",
+					"Non-breath oblige [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -3191,8 +3191,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Roki [MIN 4] - 1",
-					"Roki [MIN 4] - 2"
+					"Roki [MIN 4] - Connected",
+					"Roki [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -3200,8 +3200,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Roki [EVO 7] - 1",
-					"Roki [EVO 7] - 2"
+					"Roki [EVO 7] - Connected",
+					"Roki [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -3209,8 +3209,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Roki [ULT 10] - 1",
-					"Roki [ULT 10] - 2"
+					"Roki [ULT 10] - Connected",
+					"Roki [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -3218,8 +3218,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Roki [FBD 13] - 1",
-					"Roki [FBD 13] - 2"
+					"Roki [FBD 13] - Connected",
+					"Roki [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -3234,8 +3234,8 @@
 				"diff": "min",
 				"level": 5,
 				"location_names": [
-					"Disruptor Array [MIN 5] - 1",
-					"Disruptor Array [MIN 5] - 2"
+					"Disruptor Array [MIN 5] - Connected",
+					"Disruptor Array [MIN 5] - Interference Clear"
 				]
 			},
 			{
@@ -3243,8 +3243,8 @@
 				"diff": "evo",
 				"level": 8,
 				"location_names": [
-					"Disruptor Array [EVO 8] - 1",
-					"Disruptor Array [EVO 8] - 2"
+					"Disruptor Array [EVO 8] - Connected",
+					"Disruptor Array [EVO 8] - Interference Clear"
 				]
 			},
 			{
@@ -3252,8 +3252,8 @@
 				"diff": "ult",
 				"level": 11,
 				"location_names": [
-					"Disruptor Array [ULT 11] - 1",
-					"Disruptor Array [ULT 11] - 2"
+					"Disruptor Array [ULT 11] - Connected",
+					"Disruptor Array [ULT 11] - Interference Clear"
 				]
 			},
 			{
@@ -3261,8 +3261,8 @@
 				"diff": "fbd",
 				"level": 14,
 				"location_names": [
-					"Disruptor Array [FBD 14] - 1",
-					"Disruptor Array [FBD 14] - 2"
+					"Disruptor Array [FBD 14] - Connected",
+					"Disruptor Array [FBD 14] - Interference Clear"
 				]
 			}
 		]
@@ -3277,8 +3277,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Megameteor [MIN 4] - 1",
-					"Megameteor [MIN 4] - 2"
+					"Megameteor [MIN 4] - Connected",
+					"Megameteor [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -3286,8 +3286,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Megameteor [EVO 7] - 1",
-					"Megameteor [EVO 7] - 2"
+					"Megameteor [EVO 7] - Connected",
+					"Megameteor [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -3295,8 +3295,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Megameteor [ULT 10] - 1",
-					"Megameteor [ULT 10] - 2"
+					"Megameteor [ULT 10] - Connected",
+					"Megameteor [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -3304,8 +3304,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Megameteor [FBD 13] - 1",
-					"Megameteor [FBD 13] - 2"
+					"Megameteor [FBD 13] - Connected",
+					"Megameteor [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -3320,8 +3320,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"TECHNOPOLIS 2085 [MIN 2] - 1",
-					"TECHNOPOLIS 2085 [MIN 2] - 2"
+					"TECHNOPOLIS 2085 [MIN 2] - Connected",
+					"TECHNOPOLIS 2085 [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -3329,8 +3329,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"TECHNOPOLIS 2085 [EVO 5] - 1",
-					"TECHNOPOLIS 2085 [EVO 5] - 2"
+					"TECHNOPOLIS 2085 [EVO 5] - Connected",
+					"TECHNOPOLIS 2085 [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -3338,8 +3338,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"TECHNOPOLIS 2085 [ULT 9] - 1",
-					"TECHNOPOLIS 2085 [ULT 9] - 2"
+					"TECHNOPOLIS 2085 [ULT 9] - Connected",
+					"TECHNOPOLIS 2085 [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -3347,8 +3347,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"TECHNOPOLIS 2085 [FBD 13] - 1",
-					"TECHNOPOLIS 2085 [FBD 13] - 2"
+					"TECHNOPOLIS 2085 [FBD 13] - Connected",
+					"TECHNOPOLIS 2085 [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -3363,8 +3363,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Yume no hajimari [MIN 2] - 1",
-					"Yume no hajimari [MIN 2] - 2"
+					"Yume no hajimari [MIN 2] - Connected",
+					"Yume no hajimari [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -3372,8 +3372,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Yume no hajimari [EVO 5] - 1",
-					"Yume no hajimari [EVO 5] - 2"
+					"Yume no hajimari [EVO 5] - Connected",
+					"Yume no hajimari [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -3381,8 +3381,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"Yume no hajimari [ULT 8] - 1",
-					"Yume no hajimari [ULT 8] - 2"
+					"Yume no hajimari [ULT 8] - Connected",
+					"Yume no hajimari [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -3390,8 +3390,8 @@
 				"diff": "fbd",
 				"level": 10,
 				"location_names": [
-					"Yume no hajimari [FBD 10] - 1",
-					"Yume no hajimari [FBD 10] - 2"
+					"Yume no hajimari [FBD 10] - Connected",
+					"Yume no hajimari [FBD 10] - Interference Clear"
 				]
 			}
 		]
@@ -3406,8 +3406,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Space Creation Theory [MIN 3] - 1",
-					"Space Creation Theory [MIN 3] - 2"
+					"Space Creation Theory [MIN 3] - Connected",
+					"Space Creation Theory [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -3415,8 +3415,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Space Creation Theory [EVO 6] - 1",
-					"Space Creation Theory [EVO 6] - 2"
+					"Space Creation Theory [EVO 6] - Connected",
+					"Space Creation Theory [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -3424,8 +3424,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Space Creation Theory [ULT 10] - 1",
-					"Space Creation Theory [ULT 10] - 2"
+					"Space Creation Theory [ULT 10] - Connected",
+					"Space Creation Theory [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -3433,8 +3433,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Space Creation Theory [FBD 12] - 1",
-					"Space Creation Theory [FBD 12] - 2"
+					"Space Creation Theory [FBD 12] - Connected",
+					"Space Creation Theory [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -3449,8 +3449,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"See the Lights! [MIN 3] - 1",
-					"See the Lights! [MIN 3] - 2"
+					"See the Lights! [MIN 3] - Connected",
+					"See the Lights! [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -3458,8 +3458,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"See the Lights! [EVO 6] - 1",
-					"See the Lights! [EVO 6] - 2"
+					"See the Lights! [EVO 6] - Connected",
+					"See the Lights! [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -3467,8 +3467,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"See the Lights! [ULT 9] - 1",
-					"See the Lights! [ULT 9] - 2"
+					"See the Lights! [ULT 9] - Connected",
+					"See the Lights! [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -3476,8 +3476,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"See the Lights! [FBD 12] - 1",
-					"See the Lights! [FBD 12] - 2"
+					"See the Lights! [FBD 12] - Connected",
+					"See the Lights! [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -3492,8 +3492,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Elysium [MIN 3] - 1",
-					"Elysium [MIN 3] - 2"
+					"Elysium [MIN 3] - Connected",
+					"Elysium [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -3501,8 +3501,8 @@
 				"diff": "evo",
 				"level": 6,
 				"location_names": [
-					"Elysium [EVO 6] - 1",
-					"Elysium [EVO 6] - 2"
+					"Elysium [EVO 6] - Connected",
+					"Elysium [EVO 6] - Interference Clear"
 				]
 			},
 			{
@@ -3510,8 +3510,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Elysium [ULT 9] - 1",
-					"Elysium [ULT 9] - 2"
+					"Elysium [ULT 9] - Connected",
+					"Elysium [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -3519,8 +3519,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Elysium [FBD 12] - 1",
-					"Elysium [FBD 12] - 2"
+					"Elysium [FBD 12] - Connected",
+					"Elysium [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -3535,8 +3535,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Reverie For The Another Sphere [MIN 2] - 1",
-					"Reverie For The Another Sphere [MIN 2] - 2"
+					"Reverie For The Another Sphere [MIN 2] - Connected",
+					"Reverie For The Another Sphere [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -3544,8 +3544,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Reverie For The Another Sphere [EVO 5] - 1",
-					"Reverie For The Another Sphere [EVO 5] - 2"
+					"Reverie For The Another Sphere [EVO 5] - Connected",
+					"Reverie For The Another Sphere [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -3553,8 +3553,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"Reverie For The Another Sphere [ULT 8] - 1",
-					"Reverie For The Another Sphere [ULT 8] - 2"
+					"Reverie For The Another Sphere [ULT 8] - Connected",
+					"Reverie For The Another Sphere [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -3562,8 +3562,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Reverie For The Another Sphere [FBD 11] - 1",
-					"Reverie For The Another Sphere [FBD 11] - 2"
+					"Reverie For The Another Sphere [FBD 11] - Connected",
+					"Reverie For The Another Sphere [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -3578,8 +3578,8 @@
 				"diff": "min",
 				"level": 1,
 				"location_names": [
-					"Graces of Heaven [MIN 1] - 1",
-					"Graces of Heaven [MIN 1] - 2"
+					"Graces of Heaven [MIN 1] - Connected",
+					"Graces of Heaven [MIN 1] - Interference Clear"
 				]
 			},
 			{
@@ -3587,8 +3587,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Graces of Heaven [EVO 5] - 1",
-					"Graces of Heaven [EVO 5] - 2"
+					"Graces of Heaven [EVO 5] - Connected",
+					"Graces of Heaven [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -3596,8 +3596,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"Graces of Heaven [ULT 8] - 1",
-					"Graces of Heaven [ULT 8] - 2"
+					"Graces of Heaven [ULT 8] - Connected",
+					"Graces of Heaven [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -3605,8 +3605,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Graces of Heaven [FBD 11] - 1",
-					"Graces of Heaven [FBD 11] - 2"
+					"Graces of Heaven [FBD 11] - Connected",
+					"Graces of Heaven [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -3621,8 +3621,8 @@
 				"diff": "min",
 				"level": 2,
 				"location_names": [
-					"Wind Again [MIN 2] - 1",
-					"Wind Again [MIN 2] - 2"
+					"Wind Again [MIN 2] - Connected",
+					"Wind Again [MIN 2] - Interference Clear"
 				]
 			},
 			{
@@ -3630,8 +3630,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Wind Again [EVO 5] - 1",
-					"Wind Again [EVO 5] - 2"
+					"Wind Again [EVO 5] - Connected",
+					"Wind Again [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -3639,8 +3639,8 @@
 				"diff": "ult",
 				"level": 8,
 				"location_names": [
-					"Wind Again [ULT 8] - 1",
-					"Wind Again [ULT 8] - 2"
+					"Wind Again [ULT 8] - Connected",
+					"Wind Again [ULT 8] - Interference Clear"
 				]
 			},
 			{
@@ -3648,8 +3648,8 @@
 				"diff": "fbd",
 				"level": 11,
 				"location_names": [
-					"Wind Again [FBD 11] - 1",
-					"Wind Again [FBD 11] - 2"
+					"Wind Again [FBD 11] - Connected",
+					"Wind Again [FBD 11] - Interference Clear"
 				]
 			}
 		]
@@ -3664,8 +3664,8 @@
 				"diff": "min",
 				"level": 3,
 				"location_names": [
-					"Hercules [MIN 3] - 1",
-					"Hercules [MIN 3] - 2"
+					"Hercules [MIN 3] - Connected",
+					"Hercules [MIN 3] - Interference Clear"
 				]
 			},
 			{
@@ -3673,8 +3673,8 @@
 				"diff": "evo",
 				"level": 5,
 				"location_names": [
-					"Hercules [EVO 5] - 1",
-					"Hercules [EVO 5] - 2"
+					"Hercules [EVO 5] - Connected",
+					"Hercules [EVO 5] - Interference Clear"
 				]
 			},
 			{
@@ -3682,8 +3682,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Hercules [ULT 9] - 1",
-					"Hercules [ULT 9] - 2"
+					"Hercules [ULT 9] - Connected",
+					"Hercules [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -3691,8 +3691,8 @@
 				"diff": "fbd",
 				"level": 12,
 				"location_names": [
-					"Hercules [FBD 12] - 1",
-					"Hercules [FBD 12] - 2"
+					"Hercules [FBD 12] - Connected",
+					"Hercules [FBD 12] - Interference Clear"
 				]
 			}
 		]
@@ -3707,8 +3707,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Hope Rewrites [MIN 4] - 1",
-					"Hope Rewrites [MIN 4] - 2"
+					"Hope Rewrites [MIN 4] - Connected",
+					"Hope Rewrites [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -3716,8 +3716,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Hope Rewrites [EVO 7] - 1",
-					"Hope Rewrites [EVO 7] - 2"
+					"Hope Rewrites [EVO 7] - Connected",
+					"Hope Rewrites [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -3725,8 +3725,8 @@
 				"diff": "ult",
 				"level": 10,
 				"location_names": [
-					"Hope Rewrites [ULT 10] - 1",
-					"Hope Rewrites [ULT 10] - 2"
+					"Hope Rewrites [ULT 10] - Connected",
+					"Hope Rewrites [ULT 10] - Interference Clear"
 				]
 			},
 			{
@@ -3734,8 +3734,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Hope Rewrites [FBD 13] - 1",
-					"Hope Rewrites [FBD 13] - 2"
+					"Hope Rewrites [FBD 13] - Connected",
+					"Hope Rewrites [FBD 13] - Interference Clear"
 				]
 			}
 		]
@@ -3750,8 +3750,8 @@
 				"diff": "min",
 				"level": 4,
 				"location_names": [
-					"Twisted Drop Party [MIN 4] - 1",
-					"Twisted Drop Party [MIN 4] - 2"
+					"Twisted Drop Party [MIN 4] - Connected",
+					"Twisted Drop Party [MIN 4] - Interference Clear"
 				]
 			},
 			{
@@ -3759,8 +3759,8 @@
 				"diff": "evo",
 				"level": 7,
 				"location_names": [
-					"Twisted Drop Party [EVO 7] - 1",
-					"Twisted Drop Party [EVO 7] - 2"
+					"Twisted Drop Party [EVO 7] - Connected",
+					"Twisted Drop Party [EVO 7] - Interference Clear"
 				]
 			},
 			{
@@ -3768,8 +3768,8 @@
 				"diff": "ult",
 				"level": 9,
 				"location_names": [
-					"Twisted Drop Party [ULT 9] - 1",
-					"Twisted Drop Party [ULT 9] - 2"
+					"Twisted Drop Party [ULT 9] - Connected",
+					"Twisted Drop Party [ULT 9] - Interference Clear"
 				]
 			},
 			{
@@ -3777,8 +3777,8 @@
 				"diff": "fbd",
 				"level": 13,
 				"location_names": [
-					"Twisted Drop Party [FBD 13] - 1",
-					"Twisted Drop Party [FBD 13] - 2"
+					"Twisted Drop Party [FBD 13] - Connected",
+					"Twisted Drop Party [FBD 13] - Interference Clear"
 				]
 			}
 		]

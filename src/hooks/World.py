@@ -225,7 +225,9 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     song_count = len(chart_pools_by_player[player])
     goal_chart = goal_charts_by_player[player]
 
-    item_config["Remnant"] = song_count
+    # minus however many other items there are
+    # TODO: make this a constant or something
+    item_config["Remnant"] = song_count - 12
     item_config["Completed Goal Song"] = len(goal_chart["location_names"])
 
     return item_config

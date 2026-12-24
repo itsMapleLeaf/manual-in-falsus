@@ -24,6 +24,7 @@ class WorldData:
     game: "GameData"
     items: list["ItemData"]
     locations: list["LocationData"]
+    events: list["EventData"]
     options: "OptionsData"
 
 
@@ -73,6 +74,26 @@ class LocationData(WithSortKey):
     place_item_category: NotRequired[list[str]]
     dont_place_item: NotRequired[list[str]]
     dont_place_item_category: NotRequired[list[str]]
+
+
+class EventData(TypedDict):
+    name: str
+    """The name of the event. Event names do not need to be unique."""
+
+    category: NotRequired[list[str]]
+    """A list of categories to be applied to this event."""
+
+    copy_location: NotRequired[str]
+    """Copies all information from the named location."""
+
+    requires: NotRequired[str]
+    """A boolean logic string that describes the required items, counts, etc. needed to trigger this event."""
+
+    region: NotRequired[str]
+    """The name of the region this event is part of."""
+
+    visible: NotRequired[bool]
+    """Should this event be visible in the client?"""
 
 
 class OptionsData(TypedDict):

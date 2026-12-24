@@ -1,0 +1,50 @@
+[
+	{
+		"name": "Extreme (EX+ Rank)",
+		"category": [
+			"(Interference)"
+		],
+		"requires": "|Lower Interference:0|",
+		"visible": true
+	},
+	{
+		"name": "Heavy (EX Rank)",
+		"category": [
+			"(Interference)"
+		],
+		"requires": "|Lower Interference:1|",
+		"visible": true
+	},
+	{
+		"name": "Medium (AA Rank)",
+		"category": [
+			"(Interference)"
+		],
+		"requires": "|Lower Interference:2|",
+		"visible": true
+	},
+	{
+		"name": "Light (A Rank)",
+		"category": [
+			"(Interference)"
+		],
+		"requires": "|Lower Interference:3|",
+		"visible": true
+	},
+	{
+		"name": "Minor (B Rank)",
+		"category": [
+			"(Interference)"
+		],
+		"requires": "|Lower Interference:4|",
+		"visible": true
+	},
+	{
+		"name": "None (C Rank)",
+		"category": [
+			"(Interference)"
+		],
+		"requires": "|Lower Interference:5|",
+		"visible": true
+	}
+]

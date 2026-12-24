@@ -23,6 +23,7 @@ def __main():
         },
         "data/game.json": world_data.game,
         "data/items.json": world_data.items,
+        "data/events.json": world_data.events,
         "data/locations.json": world_data.locations,
         "data/options.json": world_data.options,
         "data/song_info.json": {
