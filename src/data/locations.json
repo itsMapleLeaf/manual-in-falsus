@@ -16,7 +16,7 @@
 		"requires": "|Completed Goal Song|"
 	},
 	{
-		"name": "Reconnect [MIN 2] - Connected",
+		"name": "Reconnect [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -34,7 +34,7 @@
 		"sort-key": "reconnect:2:1"
 	},
 	{
-		"name": "Reconnect [EVO 5] - Connected",
+		"name": "Reconnect [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -52,7 +52,7 @@
 		"sort-key": "reconnect:5:1"
 	},
 	{
-		"name": "Reconnect [ULT 9] - Connected",
+		"name": "Reconnect [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -70,7 +70,7 @@
 		"sort-key": "reconnect:9:1"
 	},
 	{
-		"name": "Reconnect [FBD 11] - Connected",
+		"name": "Reconnect [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -88,7 +88,7 @@
 		"sort-key": "reconnect:11:1"
 	},
 	{
-		"name": "code:Leviathan [MIN 5] - Connected",
+		"name": "code:Leviathan [MIN 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -106,7 +106,7 @@
 		"sort-key": "code:leviathan:5:1"
 	},
 	{
-		"name": "code:Leviathan [EVO 8] - Connected",
+		"name": "code:Leviathan [EVO 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -124,7 +124,7 @@
 		"sort-key": "code:leviathan:8:1"
 	},
 	{
-		"name": "code:Leviathan [ULT 11] - Connected",
+		"name": "code:Leviathan [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -142,7 +142,7 @@
 		"sort-key": "code:leviathan:11:1"
 	},
 	{
-		"name": "code:Leviathan [FBD 14] - Connected",
+		"name": "code:Leviathan [FBD 14] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -160,7 +160,7 @@
 		"sort-key": "code:leviathan:14:1"
 	},
 	{
-		"name": "Falsequre [MIN 2] - Connected",
+		"name": "Falsequre [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -178,7 +178,7 @@
 		"sort-key": "falsequre:2:1"
 	},
 	{
-		"name": "Falsequre [EVO 6] - Connected",
+		"name": "Falsequre [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -196,7 +196,7 @@
 		"sort-key": "falsequre:6:1"
 	},
 	{
-		"name": "Falsequre [ULT 10] - Connected",
+		"name": "Falsequre [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -214,7 +214,7 @@
 		"sort-key": "falsequre:10:1"
 	},
 	{
-		"name": "Falsequre [FBD 12] - Connected",
+		"name": "Falsequre [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -232,7 +232,7 @@
 		"sort-key": "falsequre:12:1"
 	},
 	{
-		"name": "Shadows of Unknown [MIN 4] - Connected",
+		"name": "Shadows of Unknown [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -250,7 +250,7 @@
 		"sort-key": "shadows of unknown:4:1"
 	},
 	{
-		"name": "Shadows of Unknown [EVO 7] - Connected",
+		"name": "Shadows of Unknown [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -268,7 +268,7 @@
 		"sort-key": "shadows of unknown:7:1"
 	},
 	{
-		"name": "Shadows of Unknown [ULT 10] - Connected",
+		"name": "Shadows of Unknown [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -286,7 +286,7 @@
 		"sort-key": "shadows of unknown:10:1"
 	},
 	{
-		"name": "Shadows of Unknown [FBD 12] - Connected",
+		"name": "Shadows of Unknown [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -304,7 +304,7 @@
 		"sort-key": "shadows of unknown:12:1"
 	},
 	{
-		"name": "Hyaloüyne [MIN 3] - Connected",
+		"name": "Hyaloüyne [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -322,7 +322,7 @@
 		"sort-key": "hyaloüyne:3:1"
 	},
 	{
-		"name": "Hyaloüyne [EVO 6] - Connected",
+		"name": "Hyaloüyne [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -340,7 +340,7 @@
 		"sort-key": "hyaloüyne:6:1"
 	},
 	{
-		"name": "Hyaloüyne [ULT 10] - Connected",
+		"name": "Hyaloüyne [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -358,7 +358,7 @@
 		"sort-key": "hyaloüyne:10:1"
 	},
 	{
-		"name": "Hyaloüyne [FBD 12] - Connected",
+		"name": "Hyaloüyne [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -376,7 +376,7 @@
 		"sort-key": "hyaloüyne:12:1"
 	},
 	{
-		"name": "Cold Sea [MIN 4] - Connected",
+		"name": "Cold Sea [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -394,7 +394,7 @@
 		"sort-key": "cold sea:4:1"
 	},
 	{
-		"name": "Cold Sea [EVO 7] - Connected",
+		"name": "Cold Sea [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -412,7 +412,7 @@
 		"sort-key": "cold sea:7:1"
 	},
 	{
-		"name": "Cold Sea [ULT 11] - Connected",
+		"name": "Cold Sea [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -430,7 +430,7 @@
 		"sort-key": "cold sea:11:1"
 	},
 	{
-		"name": "Cold Sea [FBD 13] - Connected",
+		"name": "Cold Sea [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -448,7 +448,7 @@
 		"sort-key": "cold sea:13:1"
 	},
 	{
-		"name": "Cryogenic [MIN 2] - Connected",
+		"name": "Cryogenic [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -466,7 +466,7 @@
 		"sort-key": "cryogenic:2:1"
 	},
 	{
-		"name": "Cryogenic [EVO 5] - Connected",
+		"name": "Cryogenic [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -484,7 +484,7 @@
 		"sort-key": "cryogenic:5:1"
 	},
 	{
-		"name": "Cryogenic [ULT 9] - Connected",
+		"name": "Cryogenic [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -502,7 +502,7 @@
 		"sort-key": "cryogenic:9:1"
 	},
 	{
-		"name": "Cryogenic [FBD 12] - Connected",
+		"name": "Cryogenic [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -520,7 +520,7 @@
 		"sort-key": "cryogenic:12:1"
 	},
 	{
-		"name": "à la mode [MIN 1] - Connected",
+		"name": "à la mode [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -538,7 +538,7 @@
 		"sort-key": "à la mode:1:1"
 	},
 	{
-		"name": "à la mode [EVO 5] - Connected",
+		"name": "à la mode [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -556,7 +556,7 @@
 		"sort-key": "à la mode:5:1"
 	},
 	{
-		"name": "à la mode [ULT 9] - Connected",
+		"name": "à la mode [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -574,7 +574,7 @@
 		"sort-key": "à la mode:9:1"
 	},
 	{
-		"name": "à la mode [FBD 11] - Connected",
+		"name": "à la mode [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -592,7 +592,7 @@
 		"sort-key": "à la mode:11:1"
 	},
 	{
-		"name": "New Vision [MIN 1] - Connected",
+		"name": "New Vision [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -610,7 +610,7 @@
 		"sort-key": "new vision:1:1"
 	},
 	{
-		"name": "New Vision [EVO 4] - Connected",
+		"name": "New Vision [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -628,7 +628,7 @@
 		"sort-key": "new vision:4:1"
 	},
 	{
-		"name": "New Vision [ULT 9] - Connected",
+		"name": "New Vision [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -646,7 +646,7 @@
 		"sort-key": "new vision:9:1"
 	},
 	{
-		"name": "New Vision [FBD 11] - Connected",
+		"name": "New Vision [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -664,7 +664,7 @@
 		"sort-key": "new vision:11:1"
 	},
 	{
-		"name": "Sin Utopia [MIN 3] - Connected",
+		"name": "Sin Utopia [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -682,7 +682,7 @@
 		"sort-key": "sin utopia:3:1"
 	},
 	{
-		"name": "Sin Utopia [EVO 7] - Connected",
+		"name": "Sin Utopia [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -700,7 +700,7 @@
 		"sort-key": "sin utopia:7:1"
 	},
 	{
-		"name": "Sin Utopia [ULT 10] - Connected",
+		"name": "Sin Utopia [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -718,7 +718,7 @@
 		"sort-key": "sin utopia:10:1"
 	},
 	{
-		"name": "Sin Utopia [FBD 12] - Connected",
+		"name": "Sin Utopia [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -736,7 +736,7 @@
 		"sort-key": "sin utopia:12:1"
 	},
 	{
-		"name": "MIRINAE [MIN 2] - Connected",
+		"name": "MIRINAE [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -754,7 +754,7 @@
 		"sort-key": "mirinae:2:1"
 	},
 	{
-		"name": "MIRINAE [EVO 6] - Connected",
+		"name": "MIRINAE [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -772,7 +772,7 @@
 		"sort-key": "mirinae:6:1"
 	},
 	{
-		"name": "MIRINAE [ULT 9] - Connected",
+		"name": "MIRINAE [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -790,7 +790,7 @@
 		"sort-key": "mirinae:9:1"
 	},
 	{
-		"name": "MIRINAE [FBD 12] - Connected",
+		"name": "MIRINAE [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -808,7 +808,7 @@
 		"sort-key": "mirinae:12:1"
 	},
 	{
-		"name": "Ordirehv [MIN 1] - Connected",
+		"name": "Ordirehv [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -826,7 +826,7 @@
 		"sort-key": "ordirehv:1:1"
 	},
 	{
-		"name": "Ordirehv [EVO 4] - Connected",
+		"name": "Ordirehv [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -844,7 +844,7 @@
 		"sort-key": "ordirehv:4:1"
 	},
 	{
-		"name": "Ordirehv [ULT 8] - Connected",
+		"name": "Ordirehv [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -862,7 +862,7 @@
 		"sort-key": "ordirehv:8:1"
 	},
 	{
-		"name": "Ordirehv [FBD 10] - Connected",
+		"name": "Ordirehv [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -880,7 +880,7 @@
 		"sort-key": "ordirehv:10:1"
 	},
 	{
-		"name": "Ghost Ray [MIN 1] - Connected",
+		"name": "Ghost Ray [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -898,7 +898,7 @@
 		"sort-key": "ghost ray:1:1"
 	},
 	{
-		"name": "Ghost Ray [EVO 4] - Connected",
+		"name": "Ghost Ray [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -916,7 +916,7 @@
 		"sort-key": "ghost ray:4:1"
 	},
 	{
-		"name": "Ghost Ray [ULT 8] - Connected",
+		"name": "Ghost Ray [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -934,7 +934,7 @@
 		"sort-key": "ghost ray:8:1"
 	},
 	{
-		"name": "Ghost Ray [FBD 10] - Connected",
+		"name": "Ghost Ray [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -952,7 +952,7 @@
 		"sort-key": "ghost ray:10:1"
 	},
 	{
-		"name": "Albedo [MIN 3] - Connected",
+		"name": "Albedo [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -970,7 +970,7 @@
 		"sort-key": "albedo:3:1"
 	},
 	{
-		"name": "Albedo [EVO 6] - Connected",
+		"name": "Albedo [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -988,7 +988,7 @@
 		"sort-key": "albedo:6:1"
 	},
 	{
-		"name": "Albedo [ULT 10] - Connected",
+		"name": "Albedo [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -1006,7 +1006,7 @@
 		"sort-key": "albedo:10:1"
 	},
 	{
-		"name": "Albedo [FBD 13] - Connected",
+		"name": "Albedo [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -1024,7 +1024,7 @@
 		"sort-key": "albedo:13:1"
 	},
 	{
-		"name": "Deep Into The Vibe [MIN 3] - Connected",
+		"name": "Deep Into The Vibe [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1042,7 +1042,7 @@
 		"sort-key": "deep into the vibe:3:1"
 	},
 	{
-		"name": "Deep Into The Vibe [EVO 6] - Connected",
+		"name": "Deep Into The Vibe [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1060,7 +1060,7 @@
 		"sort-key": "deep into the vibe:6:1"
 	},
 	{
-		"name": "Deep Into The Vibe [ULT 10] - Connected",
+		"name": "Deep Into The Vibe [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1078,7 +1078,7 @@
 		"sort-key": "deep into the vibe:10:1"
 	},
 	{
-		"name": "Deep Into The Vibe [FBD 12] - Connected",
+		"name": "Deep Into The Vibe [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1096,7 +1096,7 @@
 		"sort-key": "deep into the vibe:12:1"
 	},
 	{
-		"name": "papillon blanc [MIN 1] - Connected",
+		"name": "papillon blanc [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1114,7 +1114,7 @@
 		"sort-key": "papillon blanc:1:1"
 	},
 	{
-		"name": "papillon blanc [EVO 4] - Connected",
+		"name": "papillon blanc [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1132,7 +1132,7 @@
 		"sort-key": "papillon blanc:4:1"
 	},
 	{
-		"name": "papillon blanc [ULT 8] - Connected",
+		"name": "papillon blanc [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1150,7 +1150,7 @@
 		"sort-key": "papillon blanc:8:1"
 	},
 	{
-		"name": "papillon blanc [FBD 10] - Connected",
+		"name": "papillon blanc [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1168,7 +1168,7 @@
 		"sort-key": "papillon blanc:10:1"
 	},
 	{
-		"name": "Hollow [MIN 5] - Connected",
+		"name": "Hollow [MIN 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -1186,7 +1186,7 @@
 		"sort-key": "hollow:5:1"
 	},
 	{
-		"name": "Hollow [EVO 8] - Connected",
+		"name": "Hollow [EVO 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -1204,7 +1204,7 @@
 		"sort-key": "hollow:8:1"
 	},
 	{
-		"name": "Hollow [ULT 12] - Connected",
+		"name": "Hollow [ULT 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -1222,7 +1222,7 @@
 		"sort-key": "hollow:12:1"
 	},
 	{
-		"name": "Hollow [FBD 14] - Connected",
+		"name": "Hollow [FBD 14] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -1240,7 +1240,7 @@
 		"sort-key": "hollow:14:1"
 	},
 	{
-		"name": "ZFC [MIN 2] - Connected",
+		"name": "ZFC [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1258,7 +1258,7 @@
 		"sort-key": "zfc:2:1"
 	},
 	{
-		"name": "ZFC [EVO 6] - Connected",
+		"name": "ZFC [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1276,7 +1276,7 @@
 		"sort-key": "zfc:6:1"
 	},
 	{
-		"name": "ZFC [ULT 10] - Connected",
+		"name": "ZFC [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1294,7 +1294,7 @@
 		"sort-key": "zfc:10:1"
 	},
 	{
-		"name": "ZFC [FBD 12] - Connected",
+		"name": "ZFC [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1312,7 +1312,7 @@
 		"sort-key": "zfc:12:1"
 	},
 	{
-		"name": "Things I Treasure [MIN 2] - Connected",
+		"name": "Things I Treasure [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1330,7 +1330,7 @@
 		"sort-key": "things i treasure:2:1"
 	},
 	{
-		"name": "Things I Treasure [EVO 5] - Connected",
+		"name": "Things I Treasure [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1348,7 +1348,7 @@
 		"sort-key": "things i treasure:5:1"
 	},
 	{
-		"name": "Things I Treasure [ULT 9] - Connected",
+		"name": "Things I Treasure [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1366,7 +1366,7 @@
 		"sort-key": "things i treasure:9:1"
 	},
 	{
-		"name": "Things I Treasure [FBD 11] - Connected",
+		"name": "Things I Treasure [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1384,7 +1384,7 @@
 		"sort-key": "things i treasure:11:1"
 	},
 	{
-		"name": "WonderRoom2.0 [MIN 3] - Connected",
+		"name": "WonderRoom2.0 [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1402,7 +1402,7 @@
 		"sort-key": "wonderroom2.0:3:1"
 	},
 	{
-		"name": "WonderRoom2.0 [EVO 6] - Connected",
+		"name": "WonderRoom2.0 [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1420,7 +1420,7 @@
 		"sort-key": "wonderroom2.0:6:1"
 	},
 	{
-		"name": "WonderRoom2.0 [ULT 9] - Connected",
+		"name": "WonderRoom2.0 [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1438,7 +1438,7 @@
 		"sort-key": "wonderroom2.0:9:1"
 	},
 	{
-		"name": "WonderRoom2.0 [FBD 10] - Connected",
+		"name": "WonderRoom2.0 [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1456,7 +1456,7 @@
 		"sort-key": "wonderroom2.0:10:1"
 	},
 	{
-		"name": "Forbidden Souls [MIN 2] - Connected",
+		"name": "Forbidden Souls [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -1474,7 +1474,7 @@
 		"sort-key": "forbidden souls:2:1"
 	},
 	{
-		"name": "Forbidden Souls [EVO 4] - Connected",
+		"name": "Forbidden Souls [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -1492,7 +1492,7 @@
 		"sort-key": "forbidden souls:4:1"
 	},
 	{
-		"name": "Forbidden Souls [ULT 9] - Connected",
+		"name": "Forbidden Souls [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -1510,7 +1510,7 @@
 		"sort-key": "forbidden souls:9:1"
 	},
 	{
-		"name": "Forbidden Souls [FBD 11] - Connected",
+		"name": "Forbidden Souls [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -1528,7 +1528,7 @@
 		"sort-key": "forbidden souls:11:1"
 	},
 	{
-		"name": "Memories in Noise [MIN 2] - Connected",
+		"name": "Memories in Noise [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1546,7 +1546,7 @@
 		"sort-key": "memories in noise:2:1"
 	},
 	{
-		"name": "Memories in Noise [EVO 5] - Connected",
+		"name": "Memories in Noise [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1564,7 +1564,7 @@
 		"sort-key": "memories in noise:5:1"
 	},
 	{
-		"name": "Memories in Noise [ULT 9] - Connected",
+		"name": "Memories in Noise [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1582,7 +1582,7 @@
 		"sort-key": "memories in noise:9:1"
 	},
 	{
-		"name": "Memories in Noise [FBD 11] - Connected",
+		"name": "Memories in Noise [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1600,7 +1600,7 @@
 		"sort-key": "memories in noise:11:1"
 	},
 	{
-		"name": "Be There [MIN 3] - Connected",
+		"name": "Be There [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -1618,7 +1618,7 @@
 		"sort-key": "be there:3:1"
 	},
 	{
-		"name": "Be There [EVO 6] - Connected",
+		"name": "Be There [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -1636,7 +1636,7 @@
 		"sort-key": "be there:6:1"
 	},
 	{
-		"name": "Be There [ULT 10] - Connected",
+		"name": "Be There [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -1654,7 +1654,7 @@
 		"sort-key": "be there:10:1"
 	},
 	{
-		"name": "Be There [FBD 12] - Connected",
+		"name": "Be There [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -1672,7 +1672,7 @@
 		"sort-key": "be there:12:1"
 	},
 	{
-		"name": "NEONViSION [MIN 3] - Connected",
+		"name": "NEONViSION [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1690,7 +1690,7 @@
 		"sort-key": "neonvision:3:1"
 	},
 	{
-		"name": "NEONViSION [EVO 6] - Connected",
+		"name": "NEONViSION [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1708,7 +1708,7 @@
 		"sort-key": "neonvision:6:1"
 	},
 	{
-		"name": "NEONViSION [ULT 9] - Connected",
+		"name": "NEONViSION [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1726,7 +1726,7 @@
 		"sort-key": "neonvision:9:1"
 	},
 	{
-		"name": "NEONViSION [FBD 11] - Connected",
+		"name": "NEONViSION [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1744,7 +1744,7 @@
 		"sort-key": "neonvision:11:1"
 	},
 	{
-		"name": "Altered Edge [MIN 2] - Connected",
+		"name": "Altered Edge [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1762,7 +1762,7 @@
 		"sort-key": "altered edge:2:1"
 	},
 	{
-		"name": "Altered Edge [EVO 5] - Connected",
+		"name": "Altered Edge [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1780,7 +1780,7 @@
 		"sort-key": "altered edge:5:1"
 	},
 	{
-		"name": "Altered Edge [ULT 9] - Connected",
+		"name": "Altered Edge [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1798,7 +1798,7 @@
 		"sort-key": "altered edge:9:1"
 	},
 	{
-		"name": "Altered Edge [FBD 11] - Connected",
+		"name": "Altered Edge [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -1816,7 +1816,7 @@
 		"sort-key": "altered edge:11:1"
 	},
 	{
-		"name": "My Deadly Sins [MIN 2] - Connected",
+		"name": "My Deadly Sins [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -1834,7 +1834,7 @@
 		"sort-key": "my deadly sins:2:1"
 	},
 	{
-		"name": "My Deadly Sins [EVO 6] - Connected",
+		"name": "My Deadly Sins [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -1852,7 +1852,7 @@
 		"sort-key": "my deadly sins:6:1"
 	},
 	{
-		"name": "My Deadly Sins [ULT 9] - Connected",
+		"name": "My Deadly Sins [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -1870,7 +1870,7 @@
 		"sort-key": "my deadly sins:9:1"
 	},
 	{
-		"name": "My Deadly Sins [FBD 12] - Connected",
+		"name": "My Deadly Sins [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -1888,7 +1888,7 @@
 		"sort-key": "my deadly sins:12:1"
 	},
 	{
-		"name": "Cyaegha [MIN 3] - Connected",
+		"name": "Cyaegha [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -1906,7 +1906,7 @@
 		"sort-key": "cyaegha:3:1"
 	},
 	{
-		"name": "Cyaegha [EVO 6] - Connected",
+		"name": "Cyaegha [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -1924,7 +1924,7 @@
 		"sort-key": "cyaegha:6:1"
 	},
 	{
-		"name": "Cyaegha [ULT 10] - Connected",
+		"name": "Cyaegha [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -1942,7 +1942,7 @@
 		"sort-key": "cyaegha:10:1"
 	},
 	{
-		"name": "Cyaegha [FBD 12] - Connected",
+		"name": "Cyaegha [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -1960,7 +1960,7 @@
 		"sort-key": "cyaegha:12:1"
 	},
 	{
-		"name": "Lights Out [MIN 4] - Connected",
+		"name": "Lights Out [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1978,7 +1978,7 @@
 		"sort-key": "lights out:4:1"
 	},
 	{
-		"name": "Lights Out [EVO 7] - Connected",
+		"name": "Lights Out [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -1996,7 +1996,7 @@
 		"sort-key": "lights out:7:1"
 	},
 	{
-		"name": "Lights Out [ULT 10] - Connected",
+		"name": "Lights Out [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -2014,7 +2014,7 @@
 		"sort-key": "lights out:10:1"
 	},
 	{
-		"name": "Lights Out [FBD 12] - Connected",
+		"name": "Lights Out [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -2032,7 +2032,7 @@
 		"sort-key": "lights out:12:1"
 	},
 	{
-		"name": "Transparency [MIN 1] - Connected",
+		"name": "Transparency [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -2050,7 +2050,7 @@
 		"sort-key": "transparency:1:1"
 	},
 	{
-		"name": "Transparency [EVO 4] - Connected",
+		"name": "Transparency [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -2068,7 +2068,7 @@
 		"sort-key": "transparency:4:1"
 	},
 	{
-		"name": "Transparency [ULT 8] - Connected",
+		"name": "Transparency [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -2086,7 +2086,7 @@
 		"sort-key": "transparency:8:1"
 	},
 	{
-		"name": "Transparency [FBD 10] - Connected",
+		"name": "Transparency [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -2104,7 +2104,7 @@
 		"sort-key": "transparency:10:1"
 	},
 	{
-		"name": "F0 CHA0S [MIN 2] - Connected",
+		"name": "F0 CHA0S [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -2122,7 +2122,7 @@
 		"sort-key": "f0 cha0s:2:1"
 	},
 	{
-		"name": "F0 CHA0S [EVO 5] - Connected",
+		"name": "F0 CHA0S [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -2140,7 +2140,7 @@
 		"sort-key": "f0 cha0s:5:1"
 	},
 	{
-		"name": "F0 CHA0S [ULT 9] - Connected",
+		"name": "F0 CHA0S [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -2158,7 +2158,7 @@
 		"sort-key": "f0 cha0s:9:1"
 	},
 	{
-		"name": "F0 CHA0S [FBD 11] - Connected",
+		"name": "F0 CHA0S [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -2176,7 +2176,7 @@
 		"sort-key": "f0 cha0s:11:1"
 	},
 	{
-		"name": "Latent Duality [MIN 4] - Connected",
+		"name": "Latent Duality [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -2194,7 +2194,7 @@
 		"sort-key": "latent duality:4:1"
 	},
 	{
-		"name": "Latent Duality [EVO 7] - Connected",
+		"name": "Latent Duality [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -2212,7 +2212,7 @@
 		"sort-key": "latent duality:7:1"
 	},
 	{
-		"name": "Latent Duality [ULT 11] - Connected",
+		"name": "Latent Duality [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -2230,7 +2230,7 @@
 		"sort-key": "latent duality:11:1"
 	},
 	{
-		"name": "Latent Duality [FBD 13] - Connected",
+		"name": "Latent Duality [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 1: The First Lie"
@@ -2248,7 +2248,7 @@
 		"sort-key": "latent duality:13:1"
 	},
 	{
-		"name": "Greyscale City [MIN 2] - Connected",
+		"name": "Greyscale City [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2266,7 +2266,7 @@
 		"sort-key": "greyscale city:2:1"
 	},
 	{
-		"name": "Greyscale City [EVO 5] - Connected",
+		"name": "Greyscale City [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2284,7 +2284,7 @@
 		"sort-key": "greyscale city:5:1"
 	},
 	{
-		"name": "Greyscale City [ULT 10] - Connected",
+		"name": "Greyscale City [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2302,7 +2302,7 @@
 		"sort-key": "greyscale city:10:1"
 	},
 	{
-		"name": "Greyscale City [FBD 12] - Connected",
+		"name": "Greyscale City [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2320,7 +2320,7 @@
 		"sort-key": "greyscale city:12:1"
 	},
 	{
-		"name": "init() [MIN 2] - Connected",
+		"name": "init() [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2338,7 +2338,7 @@
 		"sort-key": "init():2:1"
 	},
 	{
-		"name": "init() [EVO 5] - Connected",
+		"name": "init() [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2356,7 +2356,7 @@
 		"sort-key": "init():5:1"
 	},
 	{
-		"name": "init() [ULT 9] - Connected",
+		"name": "init() [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2374,7 +2374,7 @@
 		"sort-key": "init():9:1"
 	},
 	{
-		"name": "init() [FBD 11] - Connected",
+		"name": "init() [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2392,7 +2392,7 @@
 		"sort-key": "init():11:1"
 	},
 	{
-		"name": "FFFF (Feel Fall For False) [MIN 2] - Connected",
+		"name": "FFFF (Feel Fall For False) [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2410,7 +2410,7 @@
 		"sort-key": "ffff (feel fall for false):2:1"
 	},
 	{
-		"name": "FFFF (Feel Fall For False) [EVO 5] - Connected",
+		"name": "FFFF (Feel Fall For False) [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2428,7 +2428,7 @@
 		"sort-key": "ffff (feel fall for false):5:1"
 	},
 	{
-		"name": "FFFF (Feel Fall For False) [ULT 9] - Connected",
+		"name": "FFFF (Feel Fall For False) [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2446,7 +2446,7 @@
 		"sort-key": "ffff (feel fall for false):9:1"
 	},
 	{
-		"name": "FFFF (Feel Fall For False) [FBD 11] - Connected",
+		"name": "FFFF (Feel Fall For False) [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2464,7 +2464,7 @@
 		"sort-key": "ffff (feel fall for false):11:1"
 	},
 	{
-		"name": "Hanabi [MIN 2] - Connected",
+		"name": "Hanabi [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2482,7 +2482,7 @@
 		"sort-key": "hanabi:2:1"
 	},
 	{
-		"name": "Hanabi [EVO 6] - Connected",
+		"name": "Hanabi [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2500,7 +2500,7 @@
 		"sort-key": "hanabi:6:1"
 	},
 	{
-		"name": "Hanabi [ULT 9] - Connected",
+		"name": "Hanabi [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2518,7 +2518,7 @@
 		"sort-key": "hanabi:9:1"
 	},
 	{
-		"name": "Hanabi [FBD 11] - Connected",
+		"name": "Hanabi [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2536,7 +2536,7 @@
 		"sort-key": "hanabi:11:1"
 	},
 	{
-		"name": "With Truth [MIN 1] - Connected",
+		"name": "With Truth [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2554,7 +2554,7 @@
 		"sort-key": "with truth:1:1"
 	},
 	{
-		"name": "With Truth [EVO 4] - Connected",
+		"name": "With Truth [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2572,7 +2572,7 @@
 		"sort-key": "with truth:4:1"
 	},
 	{
-		"name": "With Truth [ULT 8] - Connected",
+		"name": "With Truth [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2590,7 +2590,7 @@
 		"sort-key": "with truth:8:1"
 	},
 	{
-		"name": "With Truth [FBD 10] - Connected",
+		"name": "With Truth [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2608,7 +2608,7 @@
 		"sort-key": "with truth:10:1"
 	},
 	{
-		"name": "Enigma [MIN 4] - Connected",
+		"name": "Enigma [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2626,7 +2626,7 @@
 		"sort-key": "enigma:4:1"
 	},
 	{
-		"name": "Enigma [EVO 7] - Connected",
+		"name": "Enigma [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2644,7 +2644,7 @@
 		"sort-key": "enigma:7:1"
 	},
 	{
-		"name": "Enigma [ULT 11] - Connected",
+		"name": "Enigma [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2662,7 +2662,7 @@
 		"sort-key": "enigma:11:1"
 	},
 	{
-		"name": "Enigma [FBD 13] - Connected",
+		"name": "Enigma [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2680,7 +2680,7 @@
 		"sort-key": "enigma:13:1"
 	},
 	{
-		"name": "M / O / O / N / D / I / V / E / R [MIN 2] - Connected",
+		"name": "M / O / O / N / D / I / V / E / R [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2698,7 +2698,7 @@
 		"sort-key": "m / o / o / n / d / i / v / e / r:2:1"
 	},
 	{
-		"name": "M / O / O / N / D / I / V / E / R [EVO 5] - Connected",
+		"name": "M / O / O / N / D / I / V / E / R [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2716,7 +2716,7 @@
 		"sort-key": "m / o / o / n / d / i / v / e / r:5:1"
 	},
 	{
-		"name": "M / O / O / N / D / I / V / E / R [ULT 9] - Connected",
+		"name": "M / O / O / N / D / I / V / E / R [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2734,7 +2734,7 @@
 		"sort-key": "m / o / o / n / d / i / v / e / r:9:1"
 	},
 	{
-		"name": "M / O / O / N / D / I / V / E / R [FBD 11] - Connected",
+		"name": "M / O / O / N / D / I / V / E / R [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2752,7 +2752,7 @@
 		"sort-key": "m / o / o / n / d / i / v / e / r:11:1"
 	},
 	{
-		"name": "Minerva [MIN 2] - Connected",
+		"name": "Minerva [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2770,7 +2770,7 @@
 		"sort-key": "minerva:2:1"
 	},
 	{
-		"name": "Minerva [EVO 5] - Connected",
+		"name": "Minerva [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2788,7 +2788,7 @@
 		"sort-key": "minerva:5:1"
 	},
 	{
-		"name": "Minerva [ULT 9] - Connected",
+		"name": "Minerva [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2806,7 +2806,7 @@
 		"sort-key": "minerva:9:1"
 	},
 	{
-		"name": "Minerva [FBD 11] - Connected",
+		"name": "Minerva [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2824,7 +2824,7 @@
 		"sort-key": "minerva:11:1"
 	},
 	{
-		"name": "Chronomia [MIN 2] - Connected",
+		"name": "Chronomia [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2842,7 +2842,7 @@
 		"sort-key": "chronomia:2:1"
 	},
 	{
-		"name": "Chronomia [EVO 5] - Connected",
+		"name": "Chronomia [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2860,7 +2860,7 @@
 		"sort-key": "chronomia:5:1"
 	},
 	{
-		"name": "Chronomia [ULT 10] - Connected",
+		"name": "Chronomia [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2878,7 +2878,7 @@
 		"sort-key": "chronomia:10:1"
 	},
 	{
-		"name": "Chronomia [FBD 11] - Connected",
+		"name": "Chronomia [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2: A Past Best Untold"
@@ -2896,7 +2896,7 @@
 		"sort-key": "chronomia:11:1"
 	},
 	{
-		"name": "Primeval Texture [MIN 2] - Connected",
+		"name": "Primeval Texture [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -2914,7 +2914,7 @@
 		"sort-key": "primeval texture:2:1"
 	},
 	{
-		"name": "Primeval Texture [EVO 5] - Connected",
+		"name": "Primeval Texture [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -2932,7 +2932,7 @@
 		"sort-key": "primeval texture:5:1"
 	},
 	{
-		"name": "Primeval Texture [ULT 8] - Connected",
+		"name": "Primeval Texture [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -2950,7 +2950,7 @@
 		"sort-key": "primeval texture:8:1"
 	},
 	{
-		"name": "Primeval Texture [FBD 10] - Connected",
+		"name": "Primeval Texture [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -2968,7 +2968,7 @@
 		"sort-key": "primeval texture:10:1"
 	},
 	{
-		"name": "Everything [MIN 1] - Connected",
+		"name": "Everything [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -2986,7 +2986,7 @@
 		"sort-key": "everything:1:1"
 	},
 	{
-		"name": "Everything [EVO 4] - Connected",
+		"name": "Everything [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3004,7 +3004,7 @@
 		"sort-key": "everything:4:1"
 	},
 	{
-		"name": "Everything [ULT 8] - Connected",
+		"name": "Everything [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3022,7 +3022,7 @@
 		"sort-key": "everything:8:1"
 	},
 	{
-		"name": "Everything [FBD 10] - Connected",
+		"name": "Everything [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3040,7 +3040,7 @@
 		"sort-key": "everything:10:1"
 	},
 	{
-		"name": "Mémoire [MIN 4] - Connected",
+		"name": "Mémoire [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3058,7 +3058,7 @@
 		"sort-key": "mémoire:4:1"
 	},
 	{
-		"name": "Mémoire [EVO 7] - Connected",
+		"name": "Mémoire [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3076,7 +3076,7 @@
 		"sort-key": "mémoire:7:1"
 	},
 	{
-		"name": "Mémoire [ULT 11] - Connected",
+		"name": "Mémoire [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3094,7 +3094,7 @@
 		"sort-key": "mémoire:11:1"
 	},
 	{
-		"name": "Mémoire [FBD 13] - Connected",
+		"name": "Mémoire [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3112,7 +3112,7 @@
 		"sort-key": "mémoire:13:1"
 	},
 	{
-		"name": "cylin [MIN 3] - Connected",
+		"name": "cylin [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3130,7 +3130,7 @@
 		"sort-key": "cylin:3:1"
 	},
 	{
-		"name": "cylin [EVO 6] - Connected",
+		"name": "cylin [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3148,7 +3148,7 @@
 		"sort-key": "cylin:6:1"
 	},
 	{
-		"name": "cylin [ULT 10] - Connected",
+		"name": "cylin [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3166,7 +3166,7 @@
 		"sort-key": "cylin:10:1"
 	},
 	{
-		"name": "cylin [FBD 12] - Connected",
+		"name": "cylin [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3184,7 +3184,7 @@
 		"sort-key": "cylin:12:1"
 	},
 	{
-		"name": "Kirapico Riot: Kirapicorin [MIN 2] - Connected",
+		"name": "Kirapico Riot: Kirapicorin [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3202,7 +3202,7 @@
 		"sort-key": "kirapico riot: kirapicorin:2:1"
 	},
 	{
-		"name": "Kirapico Riot: Kirapicorin [EVO 5] - Connected",
+		"name": "Kirapico Riot: Kirapicorin [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3220,7 +3220,7 @@
 		"sort-key": "kirapico riot: kirapicorin:5:1"
 	},
 	{
-		"name": "Kirapico Riot: Kirapicorin [ULT 9] - Connected",
+		"name": "Kirapico Riot: Kirapicorin [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3238,7 +3238,7 @@
 		"sort-key": "kirapico riot: kirapicorin:9:1"
 	},
 	{
-		"name": "Kirapico Riot: Kirapicorin [FBD 11] - Connected",
+		"name": "Kirapico Riot: Kirapicorin [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 2.5: Every Moment"
@@ -3256,7 +3256,7 @@
 		"sort-key": "kirapico riot: kirapicorin:11:1"
 	},
 	{
-		"name": "Re:Flection [MIN 4] - Connected",
+		"name": "Re:Flection [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3274,7 +3274,7 @@
 		"sort-key": "re:flection:4:1"
 	},
 	{
-		"name": "Re:Flection [EVO 7] - Connected",
+		"name": "Re:Flection [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3292,7 +3292,7 @@
 		"sort-key": "re:flection:7:1"
 	},
 	{
-		"name": "Re:Flection [ULT 10] - Connected",
+		"name": "Re:Flection [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3310,7 +3310,7 @@
 		"sort-key": "re:flection:10:1"
 	},
 	{
-		"name": "Re:Flection [FBD 13] - Connected",
+		"name": "Re:Flection [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3328,7 +3328,7 @@
 		"sort-key": "re:flection:13:1"
 	},
 	{
-		"name": "Falling Shadow [MIN 1] - Connected",
+		"name": "Falling Shadow [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3346,7 +3346,7 @@
 		"sort-key": "falling shadow:1:1"
 	},
 	{
-		"name": "Falling Shadow [EVO 4] - Connected",
+		"name": "Falling Shadow [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3364,7 +3364,7 @@
 		"sort-key": "falling shadow:4:1"
 	},
 	{
-		"name": "Falling Shadow [ULT 8] - Connected",
+		"name": "Falling Shadow [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3382,7 +3382,7 @@
 		"sort-key": "falling shadow:8:1"
 	},
 	{
-		"name": "Falling Shadow [FBD 11] - Connected",
+		"name": "Falling Shadow [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3400,7 +3400,7 @@
 		"sort-key": "falling shadow:11:1"
 	},
 	{
-		"name": "Self-confrontatioN [MIN 3] - Connected",
+		"name": "Self-confrontatioN [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3418,7 +3418,7 @@
 		"sort-key": "self-confrontation:3:1"
 	},
 	{
-		"name": "Self-confrontatioN [EVO 6] - Connected",
+		"name": "Self-confrontatioN [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3436,7 +3436,7 @@
 		"sort-key": "self-confrontation:6:1"
 	},
 	{
-		"name": "Self-confrontatioN [ULT 10] - Connected",
+		"name": "Self-confrontatioN [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3454,7 +3454,7 @@
 		"sort-key": "self-confrontation:10:1"
 	},
 	{
-		"name": "Self-confrontatioN [FBD 12] - Connected",
+		"name": "Self-confrontatioN [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3472,7 +3472,7 @@
 		"sort-key": "self-confrontation:12:1"
 	},
 	{
-		"name": "yggthrasir [MIN 3] - Connected",
+		"name": "yggthrasir [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3490,7 +3490,7 @@
 		"sort-key": "yggthrasir:3:1"
 	},
 	{
-		"name": "yggthrasir [EVO 6] - Connected",
+		"name": "yggthrasir [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3508,7 +3508,7 @@
 		"sort-key": "yggthrasir:6:1"
 	},
 	{
-		"name": "yggthrasir [ULT 10] - Connected",
+		"name": "yggthrasir [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3526,7 +3526,7 @@
 		"sort-key": "yggthrasir:10:1"
 	},
 	{
-		"name": "yggthrasir [FBD 12] - Connected",
+		"name": "yggthrasir [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3544,7 +3544,7 @@
 		"sort-key": "yggthrasir:12:1"
 	},
 	{
-		"name": "Chaoticism Legacy [MIN 4] - Connected",
+		"name": "Chaoticism Legacy [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3562,7 +3562,7 @@
 		"sort-key": "chaoticism legacy:4:1"
 	},
 	{
-		"name": "Chaoticism Legacy [EVO 7] - Connected",
+		"name": "Chaoticism Legacy [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3580,7 +3580,7 @@
 		"sort-key": "chaoticism legacy:7:1"
 	},
 	{
-		"name": "Chaoticism Legacy [ULT 10] - Connected",
+		"name": "Chaoticism Legacy [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3598,7 +3598,7 @@
 		"sort-key": "chaoticism legacy:10:1"
 	},
 	{
-		"name": "Chaoticism Legacy [FBD 13] - Connected",
+		"name": "Chaoticism Legacy [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3616,7 +3616,7 @@
 		"sort-key": "chaoticism legacy:13:1"
 	},
 	{
-		"name": "Vesper [MIN 3] - Connected",
+		"name": "Vesper [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3634,7 +3634,7 @@
 		"sort-key": "vesper:3:1"
 	},
 	{
-		"name": "Vesper [EVO 6] - Connected",
+		"name": "Vesper [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3652,7 +3652,7 @@
 		"sort-key": "vesper:6:1"
 	},
 	{
-		"name": "Vesper [ULT 10] - Connected",
+		"name": "Vesper [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3670,7 +3670,7 @@
 		"sort-key": "vesper:10:1"
 	},
 	{
-		"name": "Vesper [FBD 13] - Connected",
+		"name": "Vesper [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3688,7 +3688,7 @@
 		"sort-key": "vesper:13:1"
 	},
 	{
-		"name": "should have been [MIN 3] - Connected",
+		"name": "should have been [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3706,7 +3706,7 @@
 		"sort-key": "should have been:3:1"
 	},
 	{
-		"name": "should have been [EVO 6] - Connected",
+		"name": "should have been [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3724,7 +3724,7 @@
 		"sort-key": "should have been:6:1"
 	},
 	{
-		"name": "should have been [ULT 10] - Connected",
+		"name": "should have been [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3742,7 +3742,7 @@
 		"sort-key": "should have been:10:1"
 	},
 	{
-		"name": "should have been [FBD 13] - Connected",
+		"name": "should have been [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3760,7 +3760,7 @@
 		"sort-key": "should have been:13:1"
 	},
 	{
-		"name": "Trajectory of Hope [MIN 3] - Connected",
+		"name": "Trajectory of Hope [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3778,7 +3778,7 @@
 		"sort-key": "trajectory of hope:3:1"
 	},
 	{
-		"name": "Trajectory of Hope [EVO 6] - Connected",
+		"name": "Trajectory of Hope [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3796,7 +3796,7 @@
 		"sort-key": "trajectory of hope:6:1"
 	},
 	{
-		"name": "Trajectory of Hope [ULT 10] - Connected",
+		"name": "Trajectory of Hope [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3814,7 +3814,7 @@
 		"sort-key": "trajectory of hope:10:1"
 	},
 	{
-		"name": "Trajectory of Hope [FBD 12] - Connected",
+		"name": "Trajectory of Hope [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3832,7 +3832,7 @@
 		"sort-key": "trajectory of hope:12:1"
 	},
 	{
-		"name": "Live Fast Die Young [MIN 2] - Connected",
+		"name": "Live Fast Die Young [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3850,7 +3850,7 @@
 		"sort-key": "live fast die young:2:1"
 	},
 	{
-		"name": "Live Fast Die Young [EVO 5] - Connected",
+		"name": "Live Fast Die Young [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3868,7 +3868,7 @@
 		"sort-key": "live fast die young:5:1"
 	},
 	{
-		"name": "Live Fast Die Young [ULT 10] - Connected",
+		"name": "Live Fast Die Young [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3886,7 +3886,7 @@
 		"sort-key": "live fast die young:10:1"
 	},
 	{
-		"name": "Live Fast Die Young [FBD 12] - Connected",
+		"name": "Live Fast Die Young [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 3: Heaven's Chains"
@@ -3904,7 +3904,7 @@
 		"sort-key": "live fast die young:12:1"
 	},
 	{
-		"name": "▓ [MIN 6] - Connected",
+		"name": "▓ [MIN 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -3922,7 +3922,7 @@
 		"sort-key": "▓:6:1"
 	},
 	{
-		"name": "▓ [EVO 9] - Connected",
+		"name": "▓ [EVO 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -3940,7 +3940,7 @@
 		"sort-key": "▓:9:1"
 	},
 	{
-		"name": "▓ [ULT 13] - Connected",
+		"name": "▓ [ULT 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -3958,7 +3958,7 @@
 		"sort-key": "▓:13:1"
 	},
 	{
-		"name": "▓ [FBD 15] - Connected",
+		"name": "▓ [FBD 15] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -3976,7 +3976,7 @@
 		"sort-key": "▓:15:1"
 	},
 	{
-		"name": "Destr0yer [MIN 3] - Connected",
+		"name": "Destr0yer [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -3994,7 +3994,7 @@
 		"sort-key": "destr0yer:3:1"
 	},
 	{
-		"name": "Destr0yer [EVO 6] - Connected",
+		"name": "Destr0yer [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4012,7 +4012,7 @@
 		"sort-key": "destr0yer:6:1"
 	},
 	{
-		"name": "Destr0yer [ULT 9] - Connected",
+		"name": "Destr0yer [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4030,7 +4030,7 @@
 		"sort-key": "destr0yer:9:1"
 	},
 	{
-		"name": "Destr0yer [FBD 12] - Connected",
+		"name": "Destr0yer [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4048,7 +4048,7 @@
 		"sort-key": "destr0yer:12:1"
 	},
 	{
-		"name": "Scarlet Espada [MIN 3] - Connected",
+		"name": "Scarlet Espada [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4066,7 +4066,7 @@
 		"sort-key": "scarlet espada:3:1"
 	},
 	{
-		"name": "Scarlet Espada [EVO 6] - Connected",
+		"name": "Scarlet Espada [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4084,7 +4084,7 @@
 		"sort-key": "scarlet espada:6:1"
 	},
 	{
-		"name": "Scarlet Espada [ULT 9] - Connected",
+		"name": "Scarlet Espada [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4102,7 +4102,7 @@
 		"sort-key": "scarlet espada:9:1"
 	},
 	{
-		"name": "Scarlet Espada [FBD 12] - Connected",
+		"name": "Scarlet Espada [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4120,7 +4120,7 @@
 		"sort-key": "scarlet espada:12:1"
 	},
 	{
-		"name": "Outer Justice [MIN 3] - Connected",
+		"name": "Outer Justice [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4138,7 +4138,7 @@
 		"sort-key": "outer justice:3:1"
 	},
 	{
-		"name": "Outer Justice [EVO 6] - Connected",
+		"name": "Outer Justice [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4156,7 +4156,7 @@
 		"sort-key": "outer justice:6:1"
 	},
 	{
-		"name": "Outer Justice [ULT 9] - Connected",
+		"name": "Outer Justice [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4174,7 +4174,7 @@
 		"sort-key": "outer justice:9:1"
 	},
 	{
-		"name": "Outer Justice [FBD 12] - Connected",
+		"name": "Outer Justice [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4192,7 +4192,7 @@
 		"sort-key": "outer justice:12:1"
 	},
 	{
-		"name": "Noct Idea [MIN 3] - Connected",
+		"name": "Noct Idea [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4210,7 +4210,7 @@
 		"sort-key": "noct idea:3:1"
 	},
 	{
-		"name": "Noct Idea [EVO 6] - Connected",
+		"name": "Noct Idea [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4228,7 +4228,7 @@
 		"sort-key": "noct idea:6:1"
 	},
 	{
-		"name": "Noct Idea [ULT 10] - Connected",
+		"name": "Noct Idea [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4246,7 +4246,7 @@
 		"sort-key": "noct idea:10:1"
 	},
 	{
-		"name": "Noct Idea [FBD 12] - Connected",
+		"name": "Noct Idea [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4264,7 +4264,7 @@
 		"sort-key": "noct idea:12:1"
 	},
 	{
-		"name": "Toccata Funebre [MIN 3] - Connected",
+		"name": "Toccata Funebre [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4282,7 +4282,7 @@
 		"sort-key": "toccata funebre:3:1"
 	},
 	{
-		"name": "Toccata Funebre [EVO 6] - Connected",
+		"name": "Toccata Funebre [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4300,7 +4300,7 @@
 		"sort-key": "toccata funebre:6:1"
 	},
 	{
-		"name": "Toccata Funebre [ULT 10] - Connected",
+		"name": "Toccata Funebre [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4318,7 +4318,7 @@
 		"sort-key": "toccata funebre:10:1"
 	},
 	{
-		"name": "Toccata Funebre [FBD 13] - Connected",
+		"name": "Toccata Funebre [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4336,7 +4336,7 @@
 		"sort-key": "toccata funebre:13:1"
 	},
 	{
-		"name": "Rainshower [MIN 4] - Connected",
+		"name": "Rainshower [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4354,7 +4354,7 @@
 		"sort-key": "rainshower:4:1"
 	},
 	{
-		"name": "Rainshower [EVO 7] - Connected",
+		"name": "Rainshower [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4372,7 +4372,7 @@
 		"sort-key": "rainshower:7:1"
 	},
 	{
-		"name": "Rainshower [ULT 10] - Connected",
+		"name": "Rainshower [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4390,7 +4390,7 @@
 		"sort-key": "rainshower:10:1"
 	},
 	{
-		"name": "Rainshower [FBD 13] - Connected",
+		"name": "Rainshower [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4408,7 +4408,7 @@
 		"sort-key": "rainshower:13:1"
 	},
 	{
-		"name": "Now I know [MIN 3] - Connected",
+		"name": "Now I know [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4426,7 +4426,7 @@
 		"sort-key": "now i know:3:1"
 	},
 	{
-		"name": "Now I know [EVO 6] - Connected",
+		"name": "Now I know [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4444,7 +4444,7 @@
 		"sort-key": "now i know:6:1"
 	},
 	{
-		"name": "Now I know [ULT 10] - Connected",
+		"name": "Now I know [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4462,7 +4462,7 @@
 		"sort-key": "now i know:10:1"
 	},
 	{
-		"name": "Now I know [FBD 12] - Connected",
+		"name": "Now I know [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4480,7 +4480,7 @@
 		"sort-key": "now i know:12:1"
 	},
 	{
-		"name": "World Ender [MIN 4] - Connected",
+		"name": "World Ender [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4498,7 +4498,7 @@
 		"sort-key": "world ender:4:1"
 	},
 	{
-		"name": "World Ender [EVO 7] - Connected",
+		"name": "World Ender [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4516,7 +4516,7 @@
 		"sort-key": "world ender:7:1"
 	},
 	{
-		"name": "World Ender [ULT 10] - Connected",
+		"name": "World Ender [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4534,7 +4534,7 @@
 		"sort-key": "world ender:10:1"
 	},
 	{
-		"name": "World Ender [FBD 13] - Connected",
+		"name": "World Ender [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4552,7 +4552,7 @@
 		"sort-key": "world ender:13:1"
 	},
 	{
-		"name": "Zetta [MIN 3] - Connected",
+		"name": "Zetta [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4570,7 +4570,7 @@
 		"sort-key": "zetta:3:1"
 	},
 	{
-		"name": "Zetta [EVO 6] - Connected",
+		"name": "Zetta [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4588,7 +4588,7 @@
 		"sort-key": "zetta:6:1"
 	},
 	{
-		"name": "Zetta [ULT 10] - Connected",
+		"name": "Zetta [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4606,7 +4606,7 @@
 		"sort-key": "zetta:10:1"
 	},
 	{
-		"name": "Zetta [FBD 13] - Connected",
+		"name": "Zetta [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4624,7 +4624,7 @@
 		"sort-key": "zetta:13:1"
 	},
 	{
-		"name": "KIRETSU [MIN 4] - Connected",
+		"name": "KIRETSU [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4642,7 +4642,7 @@
 		"sort-key": "kiretsu:4:1"
 	},
 	{
-		"name": "KIRETSU [EVO 7] - Connected",
+		"name": "KIRETSU [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4660,7 +4660,7 @@
 		"sort-key": "kiretsu:7:1"
 	},
 	{
-		"name": "KIRETSU [ULT 10] - Connected",
+		"name": "KIRETSU [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4678,7 +4678,7 @@
 		"sort-key": "kiretsu:10:1"
 	},
 	{
-		"name": "KIRETSU [FBD 13] - Connected",
+		"name": "KIRETSU [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4696,7 +4696,7 @@
 		"sort-key": "kiretsu:13:1"
 	},
 	{
-		"name": "EXCEED MIND LIMIT [MIN 3] - Connected",
+		"name": "EXCEED MIND LIMIT [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4714,7 +4714,7 @@
 		"sort-key": "exceed mind limit:3:1"
 	},
 	{
-		"name": "EXCEED MIND LIMIT [EVO 6] - Connected",
+		"name": "EXCEED MIND LIMIT [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4732,7 +4732,7 @@
 		"sort-key": "exceed mind limit:6:1"
 	},
 	{
-		"name": "EXCEED MIND LIMIT [ULT 10] - Connected",
+		"name": "EXCEED MIND LIMIT [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4750,7 +4750,7 @@
 		"sort-key": "exceed mind limit:10:1"
 	},
 	{
-		"name": "EXCEED MIND LIMIT [FBD 12] - Connected",
+		"name": "EXCEED MIND LIMIT [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4768,7 +4768,7 @@
 		"sort-key": "exceed mind limit:12:1"
 	},
 	{
-		"name": "Moonsliders [MIN 3] - Connected",
+		"name": "Moonsliders [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4786,7 +4786,7 @@
 		"sort-key": "moonsliders:3:1"
 	},
 	{
-		"name": "Moonsliders [EVO 6] - Connected",
+		"name": "Moonsliders [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4804,7 +4804,7 @@
 		"sort-key": "moonsliders:6:1"
 	},
 	{
-		"name": "Moonsliders [ULT 10] - Connected",
+		"name": "Moonsliders [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4822,7 +4822,7 @@
 		"sort-key": "moonsliders:10:1"
 	},
 	{
-		"name": "Moonsliders [FBD 13] - Connected",
+		"name": "Moonsliders [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4840,7 +4840,7 @@
 		"sort-key": "moonsliders:13:1"
 	},
 	{
-		"name": "Chronophobia [MIN 6] - Connected",
+		"name": "Chronophobia [MIN 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4858,7 +4858,7 @@
 		"sort-key": "chronophobia:6:1"
 	},
 	{
-		"name": "Chronophobia [EVO 9] - Connected",
+		"name": "Chronophobia [EVO 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4876,7 +4876,7 @@
 		"sort-key": "chronophobia:9:1"
 	},
 	{
-		"name": "Chronophobia [ULT 11] - Connected",
+		"name": "Chronophobia [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4894,7 +4894,7 @@
 		"sort-key": "chronophobia:11:1"
 	},
 	{
-		"name": "Chronophobia [FBD 14] - Connected",
+		"name": "Chronophobia [FBD 14] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4912,7 +4912,7 @@
 		"sort-key": "chronophobia:14:1"
 	},
 	{
-		"name": "TACTOM [MIN 4] - Connected",
+		"name": "TACTOM [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4930,7 +4930,7 @@
 		"sort-key": "tactom:4:1"
 	},
 	{
-		"name": "TACTOM [EVO 8] - Connected",
+		"name": "TACTOM [EVO 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4948,7 +4948,7 @@
 		"sort-key": "tactom:8:1"
 	},
 	{
-		"name": "TACTOM [ULT 11] - Connected",
+		"name": "TACTOM [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4966,7 +4966,7 @@
 		"sort-key": "tactom:11:1"
 	},
 	{
-		"name": "TACTOM [FBD 14] - Connected",
+		"name": "TACTOM [FBD 14] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -4984,7 +4984,7 @@
 		"sort-key": "tactom:14:1"
 	},
 	{
-		"name": "PhylaXron [MIN 6] - Connected",
+		"name": "PhylaXron [MIN 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -5002,7 +5002,7 @@
 		"sort-key": "phylaxron:6:1"
 	},
 	{
-		"name": "PhylaXron [EVO 9] - Connected",
+		"name": "PhylaXron [EVO 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -5020,7 +5020,7 @@
 		"sort-key": "phylaxron:9:1"
 	},
 	{
-		"name": "PhylaXron [ULT 12] - Connected",
+		"name": "PhylaXron [ULT 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -5038,7 +5038,7 @@
 		"sort-key": "phylaxron:12:1"
 	},
 	{
-		"name": "PhylaXron [FBD 14] - Connected",
+		"name": "PhylaXron [FBD 14] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Arc 4: The Hand of Calamity"
@@ -5056,7 +5056,7 @@
 		"sort-key": "phylaxron:14:1"
 	},
 	{
-		"name": "Apparently there's a cheat code to happiness [MIN 4] - Connected",
+		"name": "Apparently there's a cheat code to happiness [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5074,7 +5074,7 @@
 		"sort-key": "apparently there's a cheat code to happiness:4:1"
 	},
 	{
-		"name": "Apparently there's a cheat code to happiness [EVO 7] - Connected",
+		"name": "Apparently there's a cheat code to happiness [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5092,7 +5092,7 @@
 		"sort-key": "apparently there's a cheat code to happiness:7:1"
 	},
 	{
-		"name": "Apparently there's a cheat code to happiness [ULT 10] - Connected",
+		"name": "Apparently there's a cheat code to happiness [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5110,7 +5110,7 @@
 		"sort-key": "apparently there's a cheat code to happiness:10:1"
 	},
 	{
-		"name": "Apparently there's a cheat code to happiness [FBD 12] - Connected",
+		"name": "Apparently there's a cheat code to happiness [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5128,7 +5128,7 @@
 		"sort-key": "apparently there's a cheat code to happiness:12:1"
 	},
 	{
-		"name": "Lost One's Weeping [MIN 2] - Connected",
+		"name": "Lost One's Weeping [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5146,7 +5146,7 @@
 		"sort-key": "lost one's weeping:2:1"
 	},
 	{
-		"name": "Lost One's Weeping [EVO 5] - Connected",
+		"name": "Lost One's Weeping [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5164,7 +5164,7 @@
 		"sort-key": "lost one's weeping:5:1"
 	},
 	{
-		"name": "Lost One's Weeping [ULT 8] - Connected",
+		"name": "Lost One's Weeping [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5182,7 +5182,7 @@
 		"sort-key": "lost one's weeping:8:1"
 	},
 	{
-		"name": "Lost One's Weeping [FBD 11] - Connected",
+		"name": "Lost One's Weeping [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5200,7 +5200,7 @@
 		"sort-key": "lost one's weeping:11:1"
 	},
 	{
-		"name": "Monitoring [MIN 1] - Connected",
+		"name": "Monitoring [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5218,7 +5218,7 @@
 		"sort-key": "monitoring:1:1"
 	},
 	{
-		"name": "Monitoring [EVO 4] - Connected",
+		"name": "Monitoring [EVO 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5236,7 +5236,7 @@
 		"sort-key": "monitoring:4:1"
 	},
 	{
-		"name": "Monitoring [ULT 8] - Connected",
+		"name": "Monitoring [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5254,7 +5254,7 @@
 		"sort-key": "monitoring:8:1"
 	},
 	{
-		"name": "Monitoring [FBD 11] - Connected",
+		"name": "Monitoring [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5272,7 +5272,7 @@
 		"sort-key": "monitoring:11:1"
 	},
 	{
-		"name": "Non-breath oblige [MIN 3] - Connected",
+		"name": "Non-breath oblige [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5290,7 +5290,7 @@
 		"sort-key": "non-breath oblige:3:1"
 	},
 	{
-		"name": "Non-breath oblige [EVO 6] - Connected",
+		"name": "Non-breath oblige [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5308,7 +5308,7 @@
 		"sort-key": "non-breath oblige:6:1"
 	},
 	{
-		"name": "Non-breath oblige [ULT 9] - Connected",
+		"name": "Non-breath oblige [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5326,7 +5326,7 @@
 		"sort-key": "non-breath oblige:9:1"
 	},
 	{
-		"name": "Non-breath oblige [FBD 12] - Connected",
+		"name": "Non-breath oblige [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5344,7 +5344,7 @@
 		"sort-key": "non-breath oblige:12:1"
 	},
 	{
-		"name": "Roki [MIN 4] - Connected",
+		"name": "Roki [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5362,7 +5362,7 @@
 		"sort-key": "roki:4:1"
 	},
 	{
-		"name": "Roki [EVO 7] - Connected",
+		"name": "Roki [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5380,7 +5380,7 @@
 		"sort-key": "roki:7:1"
 	},
 	{
-		"name": "Roki [ULT 10] - Connected",
+		"name": "Roki [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5398,7 +5398,7 @@
 		"sort-key": "roki:10:1"
 	},
 	{
-		"name": "Roki [FBD 13] - Connected",
+		"name": "Roki [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"Virtual Singers"
@@ -5416,7 +5416,7 @@
 		"sort-key": "roki:13:1"
 	},
 	{
-		"name": "Disruptor Array [MIN 5] - Connected",
+		"name": "Disruptor Array [MIN 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5434,7 +5434,7 @@
 		"sort-key": "disruptor array:5:1"
 	},
 	{
-		"name": "Disruptor Array [EVO 8] - Connected",
+		"name": "Disruptor Array [EVO 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5452,7 +5452,7 @@
 		"sort-key": "disruptor array:8:1"
 	},
 	{
-		"name": "Disruptor Array [ULT 11] - Connected",
+		"name": "Disruptor Array [ULT 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5470,7 +5470,7 @@
 		"sort-key": "disruptor array:11:1"
 	},
 	{
-		"name": "Disruptor Array [FBD 14] - Connected",
+		"name": "Disruptor Array [FBD 14] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5488,7 +5488,7 @@
 		"sort-key": "disruptor array:14:1"
 	},
 	{
-		"name": "Megameteor [MIN 4] - Connected",
+		"name": "Megameteor [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5506,7 +5506,7 @@
 		"sort-key": "megameteor:4:1"
 	},
 	{
-		"name": "Megameteor [EVO 7] - Connected",
+		"name": "Megameteor [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5524,7 +5524,7 @@
 		"sort-key": "megameteor:7:1"
 	},
 	{
-		"name": "Megameteor [ULT 10] - Connected",
+		"name": "Megameteor [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5542,7 +5542,7 @@
 		"sort-key": "megameteor:10:1"
 	},
 	{
-		"name": "Megameteor [FBD 13] - Connected",
+		"name": "Megameteor [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5560,7 +5560,7 @@
 		"sort-key": "megameteor:13:1"
 	},
 	{
-		"name": "TECHNOPOLIS 2085 [MIN 2] - Connected",
+		"name": "TECHNOPOLIS 2085 [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5578,7 +5578,7 @@
 		"sort-key": "technopolis 2085:2:1"
 	},
 	{
-		"name": "TECHNOPOLIS 2085 [EVO 5] - Connected",
+		"name": "TECHNOPOLIS 2085 [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5596,7 +5596,7 @@
 		"sort-key": "technopolis 2085:5:1"
 	},
 	{
-		"name": "TECHNOPOLIS 2085 [ULT 9] - Connected",
+		"name": "TECHNOPOLIS 2085 [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5614,7 +5614,7 @@
 		"sort-key": "technopolis 2085:9:1"
 	},
 	{
-		"name": "TECHNOPOLIS 2085 [FBD 13] - Connected",
+		"name": "TECHNOPOLIS 2085 [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5632,7 +5632,7 @@
 		"sort-key": "technopolis 2085:13:1"
 	},
 	{
-		"name": "Yume no hajimari [MIN 2] - Connected",
+		"name": "Yume no hajimari [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5650,7 +5650,7 @@
 		"sort-key": "yume no hajimari:2:1"
 	},
 	{
-		"name": "Yume no hajimari [EVO 5] - Connected",
+		"name": "Yume no hajimari [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5668,7 +5668,7 @@
 		"sort-key": "yume no hajimari:5:1"
 	},
 	{
-		"name": "Yume no hajimari [ULT 8] - Connected",
+		"name": "Yume no hajimari [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5686,7 +5686,7 @@
 		"sort-key": "yume no hajimari:8:1"
 	},
 	{
-		"name": "Yume no hajimari [FBD 10] - Connected",
+		"name": "Yume no hajimari [FBD 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5704,7 +5704,7 @@
 		"sort-key": "yume no hajimari:10:1"
 	},
 	{
-		"name": "Space Creation Theory [MIN 3] - Connected",
+		"name": "Space Creation Theory [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5722,7 +5722,7 @@
 		"sort-key": "space creation theory:3:1"
 	},
 	{
-		"name": "Space Creation Theory [EVO 6] - Connected",
+		"name": "Space Creation Theory [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5740,7 +5740,7 @@
 		"sort-key": "space creation theory:6:1"
 	},
 	{
-		"name": "Space Creation Theory [ULT 10] - Connected",
+		"name": "Space Creation Theory [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5758,7 +5758,7 @@
 		"sort-key": "space creation theory:10:1"
 	},
 	{
-		"name": "Space Creation Theory [FBD 12] - Connected",
+		"name": "Space Creation Theory [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"CHUNITHM Collaboration"
@@ -5776,7 +5776,7 @@
 		"sort-key": "space creation theory:12:1"
 	},
 	{
-		"name": "See the Lights! [MIN 3] - Connected",
+		"name": "See the Lights! [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -5794,7 +5794,7 @@
 		"sort-key": "see the lights!:3:1"
 	},
 	{
-		"name": "See the Lights! [EVO 6] - Connected",
+		"name": "See the Lights! [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -5812,7 +5812,7 @@
 		"sort-key": "see the lights!:6:1"
 	},
 	{
-		"name": "See the Lights! [ULT 9] - Connected",
+		"name": "See the Lights! [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -5830,7 +5830,7 @@
 		"sort-key": "see the lights!:9:1"
 	},
 	{
-		"name": "See the Lights! [FBD 12] - Connected",
+		"name": "See the Lights! [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -5848,7 +5848,7 @@
 		"sort-key": "see the lights!:12:1"
 	},
 	{
-		"name": "Elysium [MIN 3] - Connected",
+		"name": "Elysium [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -5866,7 +5866,7 @@
 		"sort-key": "elysium:3:1"
 	},
 	{
-		"name": "Elysium [EVO 6] - Connected",
+		"name": "Elysium [EVO 6] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -5884,7 +5884,7 @@
 		"sort-key": "elysium:6:1"
 	},
 	{
-		"name": "Elysium [ULT 9] - Connected",
+		"name": "Elysium [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -5902,7 +5902,7 @@
 		"sort-key": "elysium:9:1"
 	},
 	{
-		"name": "Elysium [FBD 12] - Connected",
+		"name": "Elysium [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -5920,7 +5920,7 @@
 		"sort-key": "elysium:12:1"
 	},
 	{
-		"name": "Reverie For The Another Sphere [MIN 2] - Connected",
+		"name": "Reverie For The Another Sphere [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -5938,7 +5938,7 @@
 		"sort-key": "reverie for the another sphere:2:1"
 	},
 	{
-		"name": "Reverie For The Another Sphere [EVO 5] - Connected",
+		"name": "Reverie For The Another Sphere [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -5956,7 +5956,7 @@
 		"sort-key": "reverie for the another sphere:5:1"
 	},
 	{
-		"name": "Reverie For The Another Sphere [ULT 8] - Connected",
+		"name": "Reverie For The Another Sphere [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -5974,7 +5974,7 @@
 		"sort-key": "reverie for the another sphere:8:1"
 	},
 	{
-		"name": "Reverie For The Another Sphere [FBD 11] - Connected",
+		"name": "Reverie For The Another Sphere [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"In Falsus"
@@ -5992,7 +5992,7 @@
 		"sort-key": "reverie for the another sphere:11:1"
 	},
 	{
-		"name": "Graces of Heaven [MIN 1] - Connected",
+		"name": "Graces of Heaven [MIN 1] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6010,7 +6010,7 @@
 		"sort-key": "graces of heaven:1:1"
 	},
 	{
-		"name": "Graces of Heaven [EVO 5] - Connected",
+		"name": "Graces of Heaven [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6028,7 +6028,7 @@
 		"sort-key": "graces of heaven:5:1"
 	},
 	{
-		"name": "Graces of Heaven [ULT 8] - Connected",
+		"name": "Graces of Heaven [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6046,7 +6046,7 @@
 		"sort-key": "graces of heaven:8:1"
 	},
 	{
-		"name": "Graces of Heaven [FBD 11] - Connected",
+		"name": "Graces of Heaven [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6064,7 +6064,7 @@
 		"sort-key": "graces of heaven:11:1"
 	},
 	{
-		"name": "Wind Again [MIN 2] - Connected",
+		"name": "Wind Again [MIN 2] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6082,7 +6082,7 @@
 		"sort-key": "wind again:2:1"
 	},
 	{
-		"name": "Wind Again [EVO 5] - Connected",
+		"name": "Wind Again [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6100,7 +6100,7 @@
 		"sort-key": "wind again:5:1"
 	},
 	{
-		"name": "Wind Again [ULT 8] - Connected",
+		"name": "Wind Again [ULT 8] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6118,7 +6118,7 @@
 		"sort-key": "wind again:8:1"
 	},
 	{
-		"name": "Wind Again [FBD 11] - Connected",
+		"name": "Wind Again [FBD 11] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6136,7 +6136,7 @@
 		"sort-key": "wind again:11:1"
 	},
 	{
-		"name": "Hercules [MIN 3] - Connected",
+		"name": "Hercules [MIN 3] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6154,7 +6154,7 @@
 		"sort-key": "hercules:3:1"
 	},
 	{
-		"name": "Hercules [EVO 5] - Connected",
+		"name": "Hercules [EVO 5] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6172,7 +6172,7 @@
 		"sort-key": "hercules:5:1"
 	},
 	{
-		"name": "Hercules [ULT 9] - Connected",
+		"name": "Hercules [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6190,7 +6190,7 @@
 		"sort-key": "hercules:9:1"
 	},
 	{
-		"name": "Hercules [FBD 12] - Connected",
+		"name": "Hercules [FBD 12] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6208,7 +6208,7 @@
 		"sort-key": "hercules:12:1"
 	},
 	{
-		"name": "Hope Rewrites [MIN 4] - Connected",
+		"name": "Hope Rewrites [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6226,7 +6226,7 @@
 		"sort-key": "hope rewrites:4:1"
 	},
 	{
-		"name": "Hope Rewrites [EVO 7] - Connected",
+		"name": "Hope Rewrites [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6244,7 +6244,7 @@
 		"sort-key": "hope rewrites:7:1"
 	},
 	{
-		"name": "Hope Rewrites [ULT 10] - Connected",
+		"name": "Hope Rewrites [ULT 10] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6262,7 +6262,7 @@
 		"sort-key": "hope rewrites:10:1"
 	},
 	{
-		"name": "Hope Rewrites [FBD 13] - Connected",
+		"name": "Hope Rewrites [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6280,7 +6280,7 @@
 		"sort-key": "hope rewrites:13:1"
 	},
 	{
-		"name": "Twisted Drop Party [MIN 4] - Connected",
+		"name": "Twisted Drop Party [MIN 4] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6298,7 +6298,7 @@
 		"sort-key": "twisted drop party:4:1"
 	},
 	{
-		"name": "Twisted Drop Party [EVO 7] - Connected",
+		"name": "Twisted Drop Party [EVO 7] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6316,7 +6316,7 @@
 		"sort-key": "twisted drop party:7:1"
 	},
 	{
-		"name": "Twisted Drop Party [ULT 9] - Connected",
+		"name": "Twisted Drop Party [ULT 9] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"
@@ -6334,7 +6334,7 @@
 		"sort-key": "twisted drop party:9:1"
 	},
 	{
-		"name": "Twisted Drop Party [FBD 13] - Connected",
+		"name": "Twisted Drop Party [FBD 13] - Dive Cleared",
 		"category": [
 			"(Songs)",
 			"HARDCORE TANO*C Collaboration"

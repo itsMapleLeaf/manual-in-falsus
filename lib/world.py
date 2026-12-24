@@ -47,7 +47,7 @@ class SongChartData:
         self.location_names = [
             f"{self.song_title} [{self.diff.upper()} {self.level}] - {goal}"
             for goal in [
-                "Connected",
+                "Dive Cleared",
                 "Interference Clear",
             ]
         ]
