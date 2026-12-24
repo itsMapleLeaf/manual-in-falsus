@@ -44,7 +44,7 @@ class SongChartData:
 
     def __post_init__(self):
         self.location_names = [
-            f"{self.song_title} ({self.diff.upper()} {self.level}) - {number}"
+            f"{self.song_title} [{self.diff.upper()} {self.level}] - {number}"
             for number in range(1, SongChartData.location_count + 1)
         ]
 
