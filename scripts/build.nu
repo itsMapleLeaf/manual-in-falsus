@@ -5,8 +5,9 @@ def main [--gen, --release, --skip_templates] {
 
     print "Building..."
     if $release {
-        RELEASE=1 uv run -m scripts.build
+        $env.RELEASE = 1
     }
+    uv run -m scripts.build
 
     do {
         cd C:\ProgramData\Archipelago\
