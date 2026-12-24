@@ -1,6 +1,6 @@
 # Object classes from AP core, to represent an entire MultiWorld and this individual World that's part of it
-from itertools import chain
-from typing import Any, cast
+from itertools import chain, count
+from typing import Any, cast, TypedDict, Literal
 from worlds.AutoWorld import World
 from BaseClasses import MultiWorld, CollectionState, Item
 
@@ -30,10 +30,12 @@ import re
 
 # Local world state
 from .State import (
-    song_pools_by_player,
+    chart_pools_by_player,
     disabled_items_by_player,
     disabled_locations_by_player,
-    goal_songs_by_player,
+    goal_charts_by_player,
+    Song,
+    Chart,
 )
 
 ########################################################################################
@@ -49,6 +51,8 @@ from .State import (
 ########################################################################################
 
 
+song_map: dict[str, Song]
+
 def resolve_set_option_value(
     multiworld: MultiWorld, player: int, name: str
 ) -> set[str]:
@@ -59,6 +63,12 @@ def resolve_set_option_value(
         value, set
     ), f'Fatal: expected option "{name}" to be a set, was "{type(value)}"\nOption value: {value}'
     return value
+
+
+def get_song_location_names(song: Song):
+    return [
+        location for chart in song["charts"] for location in chart["location_names"]
+    ]
 
 
 # Use this function to change the valid filler items to be created to replace item links or starting items.
@@ -75,6 +85,9 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
 
+    global song_map
+    song_map = load_data_file("song_info.json")
+
 
 def before_create_regions(world: World, multiworld: MultiWorld, player: int):
     """
@@ -84,45 +97,103 @@ def before_create_regions(world: World, multiworld: MultiWorld, player: int):
 
     include_songs = resolve_set_option_value(multiworld, player, "include_songs")
     exclude_songs = resolve_set_option_value(multiworld, player, "exclude_songs")
-    total_song_count: int = get_option_value(multiworld, player, "song_count")
+    total_chart_count: int = get_option_value(multiworld, player, "song_count")
+    min_level: int = get_option_value(multiworld, player, "min_level")
+    max_level: int = get_option_value(multiworld, player, "max_level")
 
     logging.debug(
-        f"Player {player}:\n\t{include_songs=}\n\t{exclude_songs=}\n\t{total_song_count=}"
+        f"Player {player}:\n\t{include_songs=}\n\t{exclude_songs=}\n\t{total_chart_count=}"
     )
 
-    song_data = load_data_file("songs.json")
-    song_names = set(
-        str(entry["title"] if "title" in entry else key)
-        for (key, entry) in song_data["songs"].items()
+    player_charts = list[Chart]()
+
+    remaining_charts = list(
+        chart
+        for song in song_map.values()
+        if song["title"] not in exclude_songs
+        for chart in song["charts"]
+        if chart["level"] >= min_level and chart["level"] <= max_level
     )
 
-    player_songs = set(include_songs)
+    for included_song_name in include_songs:
+        included_chart = multiworld.random.choice(
+            [
+                chart
+                for chart in remaining_charts
+                if chart["song_title"] == included_song_name
+            ]
+        )
+        player_charts.append(included_chart)
+        remaining_charts.remove(included_chart)
 
-    if len(player_songs) < total_song_count:
-        remaining_song_count = total_song_count - len(player_songs)
+    if len(player_charts) < total_chart_count:
+        remaining_chart_count = total_chart_count - len(player_charts)
+
         logging.debug(
-            f"Player {player}: including {remaining_song_count} additional songs"
-        )
-        player_songs.update(
-            multiworld.random.sample(
-                list(song_names - player_songs - exclude_songs),
-                k=remaining_song_count,
-            )
+            f"Player {player}: including {remaining_chart_count} additional charts"
         )
 
-    song_pools_by_player[player] = set(player_songs)
-    logging.debug(f"Player {player} song pool: {song_pools_by_player[player]}")
+        player_charts += multiworld.random.sample(
+            list(remaining_charts),
+            k=remaining_chart_count,
+        )
+
+    chart_pools_by_player[player] = list(player_charts)
+    logging.debug(
+        f"Player {player} song pool: {[chart['song_title'] for chart in chart_pools_by_player[player]]}"
+    )
+
+    goal_chart_choices = list(player_charts)
+
+    # TODO: support goal song option
+    # goal_song_choices = resolve_set_option_value(multiworld, player, "goal_songs")
+    # if not goal_song_choices:
+    #     goal_song_choices = player_charts
+    #     logging.debug(
+    #         f"Player {player}: No goal song choices given, using entire song pool"
+    #     )
+    # else:
+    #     goal_song_choices = player_charts + [
+    #         chart
+    #         for chart in player_charts
+    #     ]
+    #     logging.debug(f"Player {player}: {goal_song_choices=}")
+
+    goal_chart = multiworld.random.choice(list(goal_chart_choices))
+    goal_charts_by_player[player] = goal_chart
+
+    disabled_charts = [
+        chart
+        for song in song_map.values()
+        for chart in song["charts"]
+        if chart not in player_charts
+    ]
+
+    total_available_chart_count = len(
+        [chart for song in song_map.values() for chart in song["charts"]]
+    )
+    logging.debug(
+        f"{len(disabled_charts)}/{total_available_chart_count} charts disabled"
+    )
+
+    included_song_titles = set(chart["song_title"] for chart in player_charts)
 
     disabled_items_by_player[player] = set(
-        re.sub(r"\s*:\s*", " ", song) for song in song_names if song not in player_songs
+        song_map[chart["song_title"]]["item_name"]
+        for chart in disabled_charts
+        if chart["song_title"] not in included_song_titles
     )
 
     disabled_locations_by_player[player] = set(
-        location
-        for song in song_names
-        if song not in player_songs
-        for location in (f"{song} - 1", f"{song} - 2")
+        location_name
+        for chart in disabled_charts
+        for location_name in chart["location_names"]
     )
+
+    logging.debug(f"{disabled_items_by_player[player]=}")
+    logging.debug(f"{disabled_locations_by_player[player]=}")
+
+    logging.debug(f"Player {player}: {goal_chart=}")
 
 
 def after_create_regions(world: World, multiworld: MultiWorld, player: int):
@@ -151,8 +222,12 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 #       will create 5 items that are the "useful trap" class
 # {"Item Name": {ItemClassification.useful: 5}} <- You can also use the classification directly
 def before_create_items_all(item_config: dict[str, int|dict], world: World, multiworld: MultiWorld, player: int) -> dict[str, int|dict]:
-    song_count = len(song_pools_by_player[player])
+    song_count = len(chart_pools_by_player[player])
+    goal_chart = goal_charts_by_player[player]
+
     item_config["Remnant"] = song_count
+    item_config["Completed Goal Song"] = len(goal_chart["location_names"])
+
     return item_config
 
 # The item pool before place_item(_category) are processed, in case you want to see the raw item pool at that stage
@@ -178,7 +253,13 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
             if i.name == name:
                 return i
 
-        list_text = "\n".join(f"- {item.name}" for item in item_pool)
+        counts: dict[str, int] = {}
+        for item in item_pool:
+            counts[item.name] = counts.setdefault(item.name, 0) + 1
+
+        list_text = "\n".join(
+            f"- {item} (x{count})" for (item, count) in counts.items()
+        )
         raise Exception(
             f'Failed to find unplaced item by name "{name}"; Item pool:\n{list_text}'
         )
@@ -189,31 +270,18 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         location.place_locked_item(item)
         remove_specific_item(item_pool, item)
 
-    goal_song_choices = resolve_set_option_value(multiworld, player, "goal_songs")
+    goal_chart = goal_charts_by_player[player]
 
-    if goal_song_choices == set():
-        goal_song_choices = set(song_pools_by_player[player])
-        logging.debug(
-            f"Player {player}: No goal song choices given, using entire song pool"
-        )
-    else:
-        goal_song_choices.intersection_update(song_pools_by_player[player])
-        logging.debug(f"Player {player}: {goal_song_choices=}")
-
-    goal_song = multiworld.random.choice(list(goal_song_choices))
-    goal_songs_by_player[player] = goal_song
-    logging.debug(f"Player {player}: {goal_song=}")
-
-    place_item_at_location(re.sub(r"\s*:\s*", " ", goal_song), "Unlock Goal Song")
-    place_item_at_location("Completed Goal Song", f"{goal_song} - 1")
-    place_item_at_location("Completed Goal Song", f"{goal_song} - 2")
-
-    world.options.start_location_hints.value.update(
-        {
-            f"{goal_song} - 1",
-            f"{goal_song} - 2",
-        }
+    place_item_at_location(
+        song_map[goal_chart["song_title"]]["item_name"], "Unlock Goal Song"
     )
+
+    goal_song_location_names = goal_chart["location_names"]
+
+    for location_name in goal_song_location_names:
+        place_item_at_location("Completed Goal Song", location_name)
+
+    world.options.start_location_hints.value.update(goal_song_location_names)
 
     return item_pool
 

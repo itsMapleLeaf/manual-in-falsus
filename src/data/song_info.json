@@ -1,0 +1,3786 @@
+{
+	"Reconnect": {
+		"title": "Reconnect",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "Reconnect",
+		"charts": [
+			{
+				"song_title": "Reconnect",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Reconnect (MIN 2) - 1",
+					"Reconnect (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Reconnect",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Reconnect (EVO 5) - 1",
+					"Reconnect (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Reconnect",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Reconnect (ULT 9) - 1",
+					"Reconnect (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Reconnect",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Reconnect (FBD 11) - 1",
+					"Reconnect (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"code:Leviathan": {
+		"title": "code:Leviathan",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "code Leviathan",
+		"charts": [
+			{
+				"song_title": "code:Leviathan",
+				"diff": "min",
+				"level": 5,
+				"location_names": [
+					"code:Leviathan (MIN 5) - 1",
+					"code:Leviathan (MIN 5) - 2"
+				]
+			},
+			{
+				"song_title": "code:Leviathan",
+				"diff": "evo",
+				"level": 8,
+				"location_names": [
+					"code:Leviathan (EVO 8) - 1",
+					"code:Leviathan (EVO 8) - 2"
+				]
+			},
+			{
+				"song_title": "code:Leviathan",
+				"diff": "ult",
+				"level": 11,
+				"location_names": [
+					"code:Leviathan (ULT 11) - 1",
+					"code:Leviathan (ULT 11) - 2"
+				]
+			},
+			{
+				"song_title": "code:Leviathan",
+				"diff": "fbd",
+				"level": 14,
+				"location_names": [
+					"code:Leviathan (FBD 14) - 1",
+					"code:Leviathan (FBD 14) - 2"
+				]
+			}
+		]
+	},
+	"Falsequre": {
+		"title": "Falsequre",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Falsequre",
+		"charts": [
+			{
+				"song_title": "Falsequre",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Falsequre (MIN 2) - 1",
+					"Falsequre (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Falsequre",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Falsequre (EVO 6) - 1",
+					"Falsequre (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Falsequre",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Falsequre (ULT 10) - 1",
+					"Falsequre (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Falsequre",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Falsequre (FBD 12) - 1",
+					"Falsequre (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Shadows of Unknown": {
+		"title": "Shadows of Unknown",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Shadows of Unknown",
+		"charts": [
+			{
+				"song_title": "Shadows of Unknown",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Shadows of Unknown (MIN 4) - 1",
+					"Shadows of Unknown (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Shadows of Unknown",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Shadows of Unknown (EVO 7) - 1",
+					"Shadows of Unknown (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Shadows of Unknown",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Shadows of Unknown (ULT 10) - 1",
+					"Shadows of Unknown (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Shadows of Unknown",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Shadows of Unknown (FBD 12) - 1",
+					"Shadows of Unknown (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Hyaloüyne": {
+		"title": "Hyaloüyne",
+		"group": "In Falsus",
+		"item_name": "Hyaloüyne",
+		"charts": [
+			{
+				"song_title": "Hyaloüyne",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Hyaloüyne (MIN 3) - 1",
+					"Hyaloüyne (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Hyaloüyne",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Hyaloüyne (EVO 6) - 1",
+					"Hyaloüyne (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Hyaloüyne",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Hyaloüyne (ULT 10) - 1",
+					"Hyaloüyne (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Hyaloüyne",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Hyaloüyne (FBD 12) - 1",
+					"Hyaloüyne (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Cold Sea": {
+		"title": "Cold Sea",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "Cold Sea",
+		"charts": [
+			{
+				"song_title": "Cold Sea",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Cold Sea (MIN 4) - 1",
+					"Cold Sea (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Cold Sea",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Cold Sea (EVO 7) - 1",
+					"Cold Sea (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Cold Sea",
+				"diff": "ult",
+				"level": 11,
+				"location_names": [
+					"Cold Sea (ULT 11) - 1",
+					"Cold Sea (ULT 11) - 2"
+				]
+			},
+			{
+				"song_title": "Cold Sea",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Cold Sea (FBD 13) - 1",
+					"Cold Sea (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Cryogenic": {
+		"title": "Cryogenic",
+		"group": "In Falsus",
+		"item_name": "Cryogenic",
+		"charts": [
+			{
+				"song_title": "Cryogenic",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Cryogenic (MIN 2) - 1",
+					"Cryogenic (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Cryogenic",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Cryogenic (EVO 5) - 1",
+					"Cryogenic (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Cryogenic",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Cryogenic (ULT 9) - 1",
+					"Cryogenic (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Cryogenic",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Cryogenic (FBD 12) - 1",
+					"Cryogenic (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"à la mode": {
+		"title": "à la mode",
+		"group": "In Falsus",
+		"item_name": "à la mode",
+		"charts": [
+			{
+				"song_title": "à la mode",
+				"diff": "min",
+				"level": 1,
+				"location_names": [
+					"à la mode (MIN 1) - 1",
+					"à la mode (MIN 1) - 2"
+				]
+			},
+			{
+				"song_title": "à la mode",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"à la mode (EVO 5) - 1",
+					"à la mode (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "à la mode",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"à la mode (ULT 9) - 1",
+					"à la mode (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "à la mode",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"à la mode (FBD 11) - 1",
+					"à la mode (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"New Vision": {
+		"title": "New Vision",
+		"group": "Arc 1: The First Lie",
+		"item_name": "New Vision",
+		"charts": [
+			{
+				"song_title": "New Vision",
+				"diff": "min",
+				"level": 1,
+				"location_names": [
+					"New Vision (MIN 1) - 1",
+					"New Vision (MIN 1) - 2"
+				]
+			},
+			{
+				"song_title": "New Vision",
+				"diff": "evo",
+				"level": 4,
+				"location_names": [
+					"New Vision (EVO 4) - 1",
+					"New Vision (EVO 4) - 2"
+				]
+			},
+			{
+				"song_title": "New Vision",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"New Vision (ULT 9) - 1",
+					"New Vision (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "New Vision",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"New Vision (FBD 11) - 1",
+					"New Vision (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Sin Utopia": {
+		"title": "Sin Utopia",
+		"group": "Arc 2: A Past Best Untold",
+		"item_name": "Sin Utopia",
+		"charts": [
+			{
+				"song_title": "Sin Utopia",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Sin Utopia (MIN 3) - 1",
+					"Sin Utopia (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Sin Utopia",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Sin Utopia (EVO 7) - 1",
+					"Sin Utopia (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Sin Utopia",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Sin Utopia (ULT 10) - 1",
+					"Sin Utopia (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Sin Utopia",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Sin Utopia (FBD 12) - 1",
+					"Sin Utopia (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"MIRINAE": {
+		"title": "MIRINAE",
+		"group": "In Falsus",
+		"item_name": "MIRINAE",
+		"charts": [
+			{
+				"song_title": "MIRINAE",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"MIRINAE (MIN 2) - 1",
+					"MIRINAE (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "MIRINAE",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"MIRINAE (EVO 6) - 1",
+					"MIRINAE (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "MIRINAE",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"MIRINAE (ULT 9) - 1",
+					"MIRINAE (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "MIRINAE",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"MIRINAE (FBD 12) - 1",
+					"MIRINAE (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Ordirehv": {
+		"title": "Ordirehv",
+		"group": "In Falsus",
+		"item_name": "Ordirehv",
+		"charts": [
+			{
+				"song_title": "Ordirehv",
+				"diff": "min",
+				"level": 1,
+				"location_names": [
+					"Ordirehv (MIN 1) - 1",
+					"Ordirehv (MIN 1) - 2"
+				]
+			},
+			{
+				"song_title": "Ordirehv",
+				"diff": "evo",
+				"level": 4,
+				"location_names": [
+					"Ordirehv (EVO 4) - 1",
+					"Ordirehv (EVO 4) - 2"
+				]
+			},
+			{
+				"song_title": "Ordirehv",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"Ordirehv (ULT 8) - 1",
+					"Ordirehv (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "Ordirehv",
+				"diff": "fbd",
+				"level": 10,
+				"location_names": [
+					"Ordirehv (FBD 10) - 1",
+					"Ordirehv (FBD 10) - 2"
+				]
+			}
+		]
+	},
+	"Ghost Ray": {
+		"title": "Ghost Ray",
+		"group": "In Falsus",
+		"item_name": "Ghost Ray",
+		"charts": [
+			{
+				"song_title": "Ghost Ray",
+				"diff": "min",
+				"level": 1,
+				"location_names": [
+					"Ghost Ray (MIN 1) - 1",
+					"Ghost Ray (MIN 1) - 2"
+				]
+			},
+			{
+				"song_title": "Ghost Ray",
+				"diff": "evo",
+				"level": 4,
+				"location_names": [
+					"Ghost Ray (EVO 4) - 1",
+					"Ghost Ray (EVO 4) - 2"
+				]
+			},
+			{
+				"song_title": "Ghost Ray",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"Ghost Ray (ULT 8) - 1",
+					"Ghost Ray (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "Ghost Ray",
+				"diff": "fbd",
+				"level": 10,
+				"location_names": [
+					"Ghost Ray (FBD 10) - 1",
+					"Ghost Ray (FBD 10) - 2"
+				]
+			}
+		]
+	},
+	"Albedo": {
+		"title": "Albedo",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Albedo",
+		"charts": [
+			{
+				"song_title": "Albedo",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Albedo (MIN 3) - 1",
+					"Albedo (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Albedo",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Albedo (EVO 6) - 1",
+					"Albedo (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Albedo",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Albedo (ULT 10) - 1",
+					"Albedo (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Albedo",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Albedo (FBD 13) - 1",
+					"Albedo (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Deep Into The Vibe": {
+		"title": "Deep Into The Vibe",
+		"group": "Arc 1: The First Lie",
+		"item_name": "Deep Into The Vibe",
+		"charts": [
+			{
+				"song_title": "Deep Into The Vibe",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Deep Into The Vibe (MIN 3) - 1",
+					"Deep Into The Vibe (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Deep Into The Vibe",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Deep Into The Vibe (EVO 6) - 1",
+					"Deep Into The Vibe (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Deep Into The Vibe",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Deep Into The Vibe (ULT 10) - 1",
+					"Deep Into The Vibe (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Deep Into The Vibe",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Deep Into The Vibe (FBD 12) - 1",
+					"Deep Into The Vibe (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"papillon blanc": {
+		"title": "papillon blanc",
+		"group": "Arc 2.5: Every Moment",
+		"item_name": "papillon blanc",
+		"charts": [
+			{
+				"song_title": "papillon blanc",
+				"diff": "min",
+				"level": 1,
+				"location_names": [
+					"papillon blanc (MIN 1) - 1",
+					"papillon blanc (MIN 1) - 2"
+				]
+			},
+			{
+				"song_title": "papillon blanc",
+				"diff": "evo",
+				"level": 4,
+				"location_names": [
+					"papillon blanc (EVO 4) - 1",
+					"papillon blanc (EVO 4) - 2"
+				]
+			},
+			{
+				"song_title": "papillon blanc",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"papillon blanc (ULT 8) - 1",
+					"papillon blanc (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "papillon blanc",
+				"diff": "fbd",
+				"level": 10,
+				"location_names": [
+					"papillon blanc (FBD 10) - 1",
+					"papillon blanc (FBD 10) - 2"
+				]
+			}
+		]
+	},
+	"Hollow": {
+		"title": "Hollow",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Hollow",
+		"charts": [
+			{
+				"song_title": "Hollow",
+				"diff": "min",
+				"level": 5,
+				"location_names": [
+					"Hollow (MIN 5) - 1",
+					"Hollow (MIN 5) - 2"
+				]
+			},
+			{
+				"song_title": "Hollow",
+				"diff": "evo",
+				"level": 8,
+				"location_names": [
+					"Hollow (EVO 8) - 1",
+					"Hollow (EVO 8) - 2"
+				]
+			},
+			{
+				"song_title": "Hollow",
+				"diff": "ult",
+				"level": 12,
+				"location_names": [
+					"Hollow (ULT 12) - 1",
+					"Hollow (ULT 12) - 2"
+				]
+			},
+			{
+				"song_title": "Hollow",
+				"diff": "fbd",
+				"level": 14,
+				"location_names": [
+					"Hollow (FBD 14) - 1",
+					"Hollow (FBD 14) - 2"
+				]
+			}
+		]
+	},
+	"ZFC": {
+		"title": "ZFC",
+		"group": "Arc 1: The First Lie",
+		"item_name": "ZFC",
+		"charts": [
+			{
+				"song_title": "ZFC",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"ZFC (MIN 2) - 1",
+					"ZFC (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "ZFC",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"ZFC (EVO 6) - 1",
+					"ZFC (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "ZFC",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"ZFC (ULT 10) - 1",
+					"ZFC (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "ZFC",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"ZFC (FBD 12) - 1",
+					"ZFC (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Things I Treasure": {
+		"title": "Things I Treasure",
+		"group": "Arc 2.5: Every Moment",
+		"item_name": "Things I Treasure",
+		"charts": [
+			{
+				"song_title": "Things I Treasure",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Things I Treasure (MIN 2) - 1",
+					"Things I Treasure (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Things I Treasure",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Things I Treasure (EVO 5) - 1",
+					"Things I Treasure (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Things I Treasure",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Things I Treasure (ULT 9) - 1",
+					"Things I Treasure (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Things I Treasure",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Things I Treasure (FBD 11) - 1",
+					"Things I Treasure (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"WonderRoom2.0": {
+		"title": "WonderRoom2.0",
+		"group": "Arc 1: The First Lie",
+		"item_name": "WonderRoom2.0",
+		"charts": [
+			{
+				"song_title": "WonderRoom2.0",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"WonderRoom2.0 (MIN 3) - 1",
+					"WonderRoom2.0 (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "WonderRoom2.0",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"WonderRoom2.0 (EVO 6) - 1",
+					"WonderRoom2.0 (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "WonderRoom2.0",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"WonderRoom2.0 (ULT 9) - 1",
+					"WonderRoom2.0 (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "WonderRoom2.0",
+				"diff": "fbd",
+				"level": 10,
+				"location_names": [
+					"WonderRoom2.0 (FBD 10) - 1",
+					"WonderRoom2.0 (FBD 10) - 2"
+				]
+			}
+		]
+	},
+	"Forbidden Souls": {
+		"title": "Forbidden Souls",
+		"group": "In Falsus",
+		"item_name": "Forbidden Souls",
+		"charts": [
+			{
+				"song_title": "Forbidden Souls",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Forbidden Souls (MIN 2) - 1",
+					"Forbidden Souls (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Forbidden Souls",
+				"diff": "evo",
+				"level": 4,
+				"location_names": [
+					"Forbidden Souls (EVO 4) - 1",
+					"Forbidden Souls (EVO 4) - 2"
+				]
+			},
+			{
+				"song_title": "Forbidden Souls",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Forbidden Souls (ULT 9) - 1",
+					"Forbidden Souls (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Forbidden Souls",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Forbidden Souls (FBD 11) - 1",
+					"Forbidden Souls (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Memories in Noise": {
+		"title": "Memories in Noise",
+		"group": "Arc 1: The First Lie",
+		"item_name": "Memories in Noise",
+		"charts": [
+			{
+				"song_title": "Memories in Noise",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Memories in Noise (MIN 2) - 1",
+					"Memories in Noise (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Memories in Noise",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Memories in Noise (EVO 5) - 1",
+					"Memories in Noise (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Memories in Noise",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Memories in Noise (ULT 9) - 1",
+					"Memories in Noise (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Memories in Noise",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Memories in Noise (FBD 11) - 1",
+					"Memories in Noise (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Be There": {
+		"title": "Be There",
+		"group": "In Falsus",
+		"item_name": "Be There",
+		"charts": [
+			{
+				"song_title": "Be There",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Be There (MIN 3) - 1",
+					"Be There (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Be There",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Be There (EVO 6) - 1",
+					"Be There (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Be There",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Be There (ULT 10) - 1",
+					"Be There (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Be There",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Be There (FBD 12) - 1",
+					"Be There (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"NEONViSION": {
+		"title": "NEONViSION",
+		"group": "Arc 2.5: Every Moment",
+		"item_name": "NEONViSION",
+		"charts": [
+			{
+				"song_title": "NEONViSION",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"NEONViSION (MIN 3) - 1",
+					"NEONViSION (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "NEONViSION",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"NEONViSION (EVO 6) - 1",
+					"NEONViSION (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "NEONViSION",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"NEONViSION (ULT 9) - 1",
+					"NEONViSION (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "NEONViSION",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"NEONViSION (FBD 11) - 1",
+					"NEONViSION (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Altered Edge": {
+		"title": "Altered Edge",
+		"group": "Arc 1: The First Lie",
+		"item_name": "Altered Edge",
+		"charts": [
+			{
+				"song_title": "Altered Edge",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Altered Edge (MIN 2) - 1",
+					"Altered Edge (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Altered Edge",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Altered Edge (EVO 5) - 1",
+					"Altered Edge (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Altered Edge",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Altered Edge (ULT 9) - 1",
+					"Altered Edge (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Altered Edge",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Altered Edge (FBD 11) - 1",
+					"Altered Edge (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"My Deadly Sins": {
+		"title": "My Deadly Sins",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "My Deadly Sins",
+		"charts": [
+			{
+				"song_title": "My Deadly Sins",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"My Deadly Sins (MIN 2) - 1",
+					"My Deadly Sins (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "My Deadly Sins",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"My Deadly Sins (EVO 6) - 1",
+					"My Deadly Sins (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "My Deadly Sins",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"My Deadly Sins (ULT 9) - 1",
+					"My Deadly Sins (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "My Deadly Sins",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"My Deadly Sins (FBD 12) - 1",
+					"My Deadly Sins (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Cyaegha": {
+		"title": "Cyaegha",
+		"group": "In Falsus",
+		"item_name": "Cyaegha",
+		"charts": [
+			{
+				"song_title": "Cyaegha",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Cyaegha (MIN 3) - 1",
+					"Cyaegha (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Cyaegha",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Cyaegha (EVO 6) - 1",
+					"Cyaegha (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Cyaegha",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Cyaegha (ULT 10) - 1",
+					"Cyaegha (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Cyaegha",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Cyaegha (FBD 12) - 1",
+					"Cyaegha (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Lights Out": {
+		"title": "Lights Out",
+		"group": "Arc 2.5: Every Moment",
+		"item_name": "Lights Out",
+		"charts": [
+			{
+				"song_title": "Lights Out",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Lights Out (MIN 4) - 1",
+					"Lights Out (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Lights Out",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Lights Out (EVO 7) - 1",
+					"Lights Out (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Lights Out",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Lights Out (ULT 10) - 1",
+					"Lights Out (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Lights Out",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Lights Out (FBD 12) - 1",
+					"Lights Out (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Transparency": {
+		"title": "Transparency",
+		"group": "Arc 1: The First Lie",
+		"item_name": "Transparency",
+		"charts": [
+			{
+				"song_title": "Transparency",
+				"diff": "min",
+				"level": 1,
+				"location_names": [
+					"Transparency (MIN 1) - 1",
+					"Transparency (MIN 1) - 2"
+				]
+			},
+			{
+				"song_title": "Transparency",
+				"diff": "evo",
+				"level": 4,
+				"location_names": [
+					"Transparency (EVO 4) - 1",
+					"Transparency (EVO 4) - 2"
+				]
+			},
+			{
+				"song_title": "Transparency",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"Transparency (ULT 8) - 1",
+					"Transparency (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "Transparency",
+				"diff": "fbd",
+				"level": 10,
+				"location_names": [
+					"Transparency (FBD 10) - 1",
+					"Transparency (FBD 10) - 2"
+				]
+			}
+		]
+	},
+	"F0 CHA0S": {
+		"title": "F0 CHA0S",
+		"group": "Arc 1: The First Lie",
+		"item_name": "F0 CHA0S",
+		"charts": [
+			{
+				"song_title": "F0 CHA0S",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"F0 CHA0S (MIN 2) - 1",
+					"F0 CHA0S (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "F0 CHA0S",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"F0 CHA0S (EVO 5) - 1",
+					"F0 CHA0S (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "F0 CHA0S",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"F0 CHA0S (ULT 9) - 1",
+					"F0 CHA0S (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "F0 CHA0S",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"F0 CHA0S (FBD 11) - 1",
+					"F0 CHA0S (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Latent Duality": {
+		"title": "Latent Duality",
+		"group": "Arc 1: The First Lie",
+		"item_name": "Latent Duality",
+		"charts": [
+			{
+				"song_title": "Latent Duality",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Latent Duality (MIN 4) - 1",
+					"Latent Duality (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Latent Duality",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Latent Duality (EVO 7) - 1",
+					"Latent Duality (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Latent Duality",
+				"diff": "ult",
+				"level": 11,
+				"location_names": [
+					"Latent Duality (ULT 11) - 1",
+					"Latent Duality (ULT 11) - 2"
+				]
+			},
+			{
+				"song_title": "Latent Duality",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Latent Duality (FBD 13) - 1",
+					"Latent Duality (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Greyscale City": {
+		"title": "Greyscale City",
+		"group": "Arc 2: A Past Best Untold",
+		"item_name": "Greyscale City",
+		"charts": [
+			{
+				"song_title": "Greyscale City",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Greyscale City (MIN 2) - 1",
+					"Greyscale City (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Greyscale City",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Greyscale City (EVO 5) - 1",
+					"Greyscale City (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Greyscale City",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Greyscale City (ULT 10) - 1",
+					"Greyscale City (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Greyscale City",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Greyscale City (FBD 12) - 1",
+					"Greyscale City (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"init()": {
+		"title": "init()",
+		"group": "Arc 2: A Past Best Untold",
+		"item_name": "init()",
+		"charts": [
+			{
+				"song_title": "init()",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"init() (MIN 2) - 1",
+					"init() (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "init()",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"init() (EVO 5) - 1",
+					"init() (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "init()",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"init() (ULT 9) - 1",
+					"init() (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "init()",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"init() (FBD 11) - 1",
+					"init() (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"FFFF (Feel Fall For False)": {
+		"title": "FFFF (Feel Fall For False)",
+		"group": "Arc 2: A Past Best Untold",
+		"item_name": "FFFF (Feel Fall For False)",
+		"charts": [
+			{
+				"song_title": "FFFF (Feel Fall For False)",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"FFFF (Feel Fall For False) (MIN 2) - 1",
+					"FFFF (Feel Fall For False) (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "FFFF (Feel Fall For False)",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"FFFF (Feel Fall For False) (EVO 5) - 1",
+					"FFFF (Feel Fall For False) (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "FFFF (Feel Fall For False)",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"FFFF (Feel Fall For False) (ULT 9) - 1",
+					"FFFF (Feel Fall For False) (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "FFFF (Feel Fall For False)",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"FFFF (Feel Fall For False) (FBD 11) - 1",
+					"FFFF (Feel Fall For False) (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Hanabi": {
+		"title": "Hanabi",
+		"group": "Arc 2: A Past Best Untold",
+		"item_name": "Hanabi",
+		"charts": [
+			{
+				"song_title": "Hanabi",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Hanabi (MIN 2) - 1",
+					"Hanabi (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Hanabi",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Hanabi (EVO 6) - 1",
+					"Hanabi (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Hanabi",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Hanabi (ULT 9) - 1",
+					"Hanabi (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Hanabi",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Hanabi (FBD 11) - 1",
+					"Hanabi (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"With Truth": {
+		"title": "With Truth",
+		"group": "Arc 2: A Past Best Untold",
+		"item_name": "With Truth",
+		"charts": [
+			{
+				"song_title": "With Truth",
+				"diff": "min",
+				"level": 1,
+				"location_names": [
+					"With Truth (MIN 1) - 1",
+					"With Truth (MIN 1) - 2"
+				]
+			},
+			{
+				"song_title": "With Truth",
+				"diff": "evo",
+				"level": 4,
+				"location_names": [
+					"With Truth (EVO 4) - 1",
+					"With Truth (EVO 4) - 2"
+				]
+			},
+			{
+				"song_title": "With Truth",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"With Truth (ULT 8) - 1",
+					"With Truth (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "With Truth",
+				"diff": "fbd",
+				"level": 10,
+				"location_names": [
+					"With Truth (FBD 10) - 1",
+					"With Truth (FBD 10) - 2"
+				]
+			}
+		]
+	},
+	"Enigma": {
+		"title": "Enigma",
+		"group": "Arc 2: A Past Best Untold",
+		"item_name": "Enigma",
+		"charts": [
+			{
+				"song_title": "Enigma",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Enigma (MIN 4) - 1",
+					"Enigma (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Enigma",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Enigma (EVO 7) - 1",
+					"Enigma (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Enigma",
+				"diff": "ult",
+				"level": 11,
+				"location_names": [
+					"Enigma (ULT 11) - 1",
+					"Enigma (ULT 11) - 2"
+				]
+			},
+			{
+				"song_title": "Enigma",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Enigma (FBD 13) - 1",
+					"Enigma (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"M / O / O / N / D / I / V / E / R": {
+		"title": "M / O / O / N / D / I / V / E / R",
+		"group": "Arc 2: A Past Best Untold",
+		"item_name": "M / O / O / N / D / I / V / E / R",
+		"charts": [
+			{
+				"song_title": "M / O / O / N / D / I / V / E / R",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"M / O / O / N / D / I / V / E / R (MIN 2) - 1",
+					"M / O / O / N / D / I / V / E / R (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "M / O / O / N / D / I / V / E / R",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"M / O / O / N / D / I / V / E / R (EVO 5) - 1",
+					"M / O / O / N / D / I / V / E / R (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "M / O / O / N / D / I / V / E / R",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"M / O / O / N / D / I / V / E / R (ULT 9) - 1",
+					"M / O / O / N / D / I / V / E / R (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "M / O / O / N / D / I / V / E / R",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"M / O / O / N / D / I / V / E / R (FBD 11) - 1",
+					"M / O / O / N / D / I / V / E / R (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Minerva": {
+		"title": "Minerva",
+		"group": "Arc 2: A Past Best Untold",
+		"item_name": "Minerva",
+		"charts": [
+			{
+				"song_title": "Minerva",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Minerva (MIN 2) - 1",
+					"Minerva (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Minerva",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Minerva (EVO 5) - 1",
+					"Minerva (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Minerva",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Minerva (ULT 9) - 1",
+					"Minerva (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Minerva",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Minerva (FBD 11) - 1",
+					"Minerva (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Chronomia": {
+		"title": "Chronomia",
+		"group": "Arc 2: A Past Best Untold",
+		"item_name": "Chronomia",
+		"charts": [
+			{
+				"song_title": "Chronomia",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Chronomia (MIN 2) - 1",
+					"Chronomia (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Chronomia",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Chronomia (EVO 5) - 1",
+					"Chronomia (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Chronomia",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Chronomia (ULT 10) - 1",
+					"Chronomia (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Chronomia",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Chronomia (FBD 11) - 1",
+					"Chronomia (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Primeval Texture": {
+		"title": "Primeval Texture",
+		"group": "Arc 2.5: Every Moment",
+		"item_name": "Primeval Texture",
+		"charts": [
+			{
+				"song_title": "Primeval Texture",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Primeval Texture (MIN 2) - 1",
+					"Primeval Texture (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Primeval Texture",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Primeval Texture (EVO 5) - 1",
+					"Primeval Texture (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Primeval Texture",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"Primeval Texture (ULT 8) - 1",
+					"Primeval Texture (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "Primeval Texture",
+				"diff": "fbd",
+				"level": 10,
+				"location_names": [
+					"Primeval Texture (FBD 10) - 1",
+					"Primeval Texture (FBD 10) - 2"
+				]
+			}
+		]
+	},
+	"Everything": {
+		"title": "Everything",
+		"group": "Arc 2.5: Every Moment",
+		"item_name": "Everything",
+		"charts": [
+			{
+				"song_title": "Everything",
+				"diff": "min",
+				"level": 1,
+				"location_names": [
+					"Everything (MIN 1) - 1",
+					"Everything (MIN 1) - 2"
+				]
+			},
+			{
+				"song_title": "Everything",
+				"diff": "evo",
+				"level": 4,
+				"location_names": [
+					"Everything (EVO 4) - 1",
+					"Everything (EVO 4) - 2"
+				]
+			},
+			{
+				"song_title": "Everything",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"Everything (ULT 8) - 1",
+					"Everything (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "Everything",
+				"diff": "fbd",
+				"level": 10,
+				"location_names": [
+					"Everything (FBD 10) - 1",
+					"Everything (FBD 10) - 2"
+				]
+			}
+		]
+	},
+	"Mémoire": {
+		"title": "Mémoire",
+		"group": "Arc 2.5: Every Moment",
+		"item_name": "Mémoire",
+		"charts": [
+			{
+				"song_title": "Mémoire",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Mémoire (MIN 4) - 1",
+					"Mémoire (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Mémoire",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Mémoire (EVO 7) - 1",
+					"Mémoire (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Mémoire",
+				"diff": "ult",
+				"level": 11,
+				"location_names": [
+					"Mémoire (ULT 11) - 1",
+					"Mémoire (ULT 11) - 2"
+				]
+			},
+			{
+				"song_title": "Mémoire",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Mémoire (FBD 13) - 1",
+					"Mémoire (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"cylin": {
+		"title": "cylin",
+		"group": "Arc 2.5: Every Moment",
+		"item_name": "cylin",
+		"charts": [
+			{
+				"song_title": "cylin",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"cylin (MIN 3) - 1",
+					"cylin (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "cylin",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"cylin (EVO 6) - 1",
+					"cylin (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "cylin",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"cylin (ULT 10) - 1",
+					"cylin (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "cylin",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"cylin (FBD 12) - 1",
+					"cylin (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Kirapico Riot: Kirapicorin": {
+		"title": "Kirapico Riot: Kirapicorin",
+		"group": "Arc 2.5: Every Moment",
+		"item_name": "Kirapico Riot Kirapicorin",
+		"charts": [
+			{
+				"song_title": "Kirapico Riot: Kirapicorin",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Kirapico Riot: Kirapicorin (MIN 2) - 1",
+					"Kirapico Riot: Kirapicorin (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Kirapico Riot: Kirapicorin",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Kirapico Riot: Kirapicorin (EVO 5) - 1",
+					"Kirapico Riot: Kirapicorin (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Kirapico Riot: Kirapicorin",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Kirapico Riot: Kirapicorin (ULT 9) - 1",
+					"Kirapico Riot: Kirapicorin (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Kirapico Riot: Kirapicorin",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Kirapico Riot: Kirapicorin (FBD 11) - 1",
+					"Kirapico Riot: Kirapicorin (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Re:Flection": {
+		"title": "Re:Flection",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "Re Flection",
+		"charts": [
+			{
+				"song_title": "Re:Flection",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Re:Flection (MIN 4) - 1",
+					"Re:Flection (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Re:Flection",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Re:Flection (EVO 7) - 1",
+					"Re:Flection (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Re:Flection",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Re:Flection (ULT 10) - 1",
+					"Re:Flection (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Re:Flection",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Re:Flection (FBD 13) - 1",
+					"Re:Flection (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Falling Shadow": {
+		"title": "Falling Shadow",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "Falling Shadow",
+		"charts": [
+			{
+				"song_title": "Falling Shadow",
+				"diff": "min",
+				"level": 1,
+				"location_names": [
+					"Falling Shadow (MIN 1) - 1",
+					"Falling Shadow (MIN 1) - 2"
+				]
+			},
+			{
+				"song_title": "Falling Shadow",
+				"diff": "evo",
+				"level": 4,
+				"location_names": [
+					"Falling Shadow (EVO 4) - 1",
+					"Falling Shadow (EVO 4) - 2"
+				]
+			},
+			{
+				"song_title": "Falling Shadow",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"Falling Shadow (ULT 8) - 1",
+					"Falling Shadow (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "Falling Shadow",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Falling Shadow (FBD 11) - 1",
+					"Falling Shadow (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Self-confrontatioN": {
+		"title": "Self-confrontatioN",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "Self-confrontatioN",
+		"charts": [
+			{
+				"song_title": "Self-confrontatioN",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Self-confrontatioN (MIN 3) - 1",
+					"Self-confrontatioN (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Self-confrontatioN",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Self-confrontatioN (EVO 6) - 1",
+					"Self-confrontatioN (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Self-confrontatioN",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Self-confrontatioN (ULT 10) - 1",
+					"Self-confrontatioN (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Self-confrontatioN",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Self-confrontatioN (FBD 12) - 1",
+					"Self-confrontatioN (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"yggthrasir": {
+		"title": "yggthrasir",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "yggthrasir",
+		"charts": [
+			{
+				"song_title": "yggthrasir",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"yggthrasir (MIN 3) - 1",
+					"yggthrasir (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "yggthrasir",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"yggthrasir (EVO 6) - 1",
+					"yggthrasir (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "yggthrasir",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"yggthrasir (ULT 10) - 1",
+					"yggthrasir (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "yggthrasir",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"yggthrasir (FBD 12) - 1",
+					"yggthrasir (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Chaoticism Legacy": {
+		"title": "Chaoticism Legacy",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "Chaoticism Legacy",
+		"charts": [
+			{
+				"song_title": "Chaoticism Legacy",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Chaoticism Legacy (MIN 4) - 1",
+					"Chaoticism Legacy (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Chaoticism Legacy",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Chaoticism Legacy (EVO 7) - 1",
+					"Chaoticism Legacy (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Chaoticism Legacy",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Chaoticism Legacy (ULT 10) - 1",
+					"Chaoticism Legacy (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Chaoticism Legacy",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Chaoticism Legacy (FBD 13) - 1",
+					"Chaoticism Legacy (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Vesper": {
+		"title": "Vesper",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "Vesper",
+		"charts": [
+			{
+				"song_title": "Vesper",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Vesper (MIN 3) - 1",
+					"Vesper (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Vesper",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Vesper (EVO 6) - 1",
+					"Vesper (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Vesper",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Vesper (ULT 10) - 1",
+					"Vesper (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Vesper",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Vesper (FBD 13) - 1",
+					"Vesper (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"should have been": {
+		"title": "should have been",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "should have been",
+		"charts": [
+			{
+				"song_title": "should have been",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"should have been (MIN 3) - 1",
+					"should have been (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "should have been",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"should have been (EVO 6) - 1",
+					"should have been (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "should have been",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"should have been (ULT 10) - 1",
+					"should have been (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "should have been",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"should have been (FBD 13) - 1",
+					"should have been (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Trajectory of Hope": {
+		"title": "Trajectory of Hope",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "Trajectory of Hope",
+		"charts": [
+			{
+				"song_title": "Trajectory of Hope",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Trajectory of Hope (MIN 3) - 1",
+					"Trajectory of Hope (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Trajectory of Hope",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Trajectory of Hope (EVO 6) - 1",
+					"Trajectory of Hope (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Trajectory of Hope",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Trajectory of Hope (ULT 10) - 1",
+					"Trajectory of Hope (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Trajectory of Hope",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Trajectory of Hope (FBD 12) - 1",
+					"Trajectory of Hope (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Live Fast Die Young": {
+		"title": "Live Fast Die Young",
+		"group": "Arc 3: Heaven's Chains",
+		"item_name": "Live Fast Die Young",
+		"charts": [
+			{
+				"song_title": "Live Fast Die Young",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Live Fast Die Young (MIN 2) - 1",
+					"Live Fast Die Young (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Live Fast Die Young",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Live Fast Die Young (EVO 5) - 1",
+					"Live Fast Die Young (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Live Fast Die Young",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Live Fast Die Young (ULT 10) - 1",
+					"Live Fast Die Young (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Live Fast Die Young",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Live Fast Die Young (FBD 12) - 1",
+					"Live Fast Die Young (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"▓": {
+		"title": "▓",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "▓",
+		"charts": [
+			{
+				"song_title": "▓",
+				"diff": "min",
+				"level": 6,
+				"location_names": [
+					"▓ (MIN 6) - 1",
+					"▓ (MIN 6) - 2"
+				]
+			},
+			{
+				"song_title": "▓",
+				"diff": "evo",
+				"level": 9,
+				"location_names": [
+					"▓ (EVO 9) - 1",
+					"▓ (EVO 9) - 2"
+				]
+			},
+			{
+				"song_title": "▓",
+				"diff": "ult",
+				"level": 13,
+				"location_names": [
+					"▓ (ULT 13) - 1",
+					"▓ (ULT 13) - 2"
+				]
+			},
+			{
+				"song_title": "▓",
+				"diff": "fbd",
+				"level": 15,
+				"location_names": [
+					"▓ (FBD 15) - 1",
+					"▓ (FBD 15) - 2"
+				]
+			}
+		]
+	},
+	"Destr0yer": {
+		"title": "Destr0yer",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Destr0yer",
+		"charts": [
+			{
+				"song_title": "Destr0yer",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Destr0yer (MIN 3) - 1",
+					"Destr0yer (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Destr0yer",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Destr0yer (EVO 6) - 1",
+					"Destr0yer (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Destr0yer",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Destr0yer (ULT 9) - 1",
+					"Destr0yer (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Destr0yer",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Destr0yer (FBD 12) - 1",
+					"Destr0yer (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Scarlet Espada": {
+		"title": "Scarlet Espada",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Scarlet Espada",
+		"charts": [
+			{
+				"song_title": "Scarlet Espada",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Scarlet Espada (MIN 3) - 1",
+					"Scarlet Espada (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Scarlet Espada",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Scarlet Espada (EVO 6) - 1",
+					"Scarlet Espada (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Scarlet Espada",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Scarlet Espada (ULT 9) - 1",
+					"Scarlet Espada (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Scarlet Espada",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Scarlet Espada (FBD 12) - 1",
+					"Scarlet Espada (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Outer Justice": {
+		"title": "Outer Justice",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Outer Justice",
+		"charts": [
+			{
+				"song_title": "Outer Justice",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Outer Justice (MIN 3) - 1",
+					"Outer Justice (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Outer Justice",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Outer Justice (EVO 6) - 1",
+					"Outer Justice (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Outer Justice",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Outer Justice (ULT 9) - 1",
+					"Outer Justice (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Outer Justice",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Outer Justice (FBD 12) - 1",
+					"Outer Justice (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Noct Idea": {
+		"title": "Noct Idea",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Noct Idea",
+		"charts": [
+			{
+				"song_title": "Noct Idea",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Noct Idea (MIN 3) - 1",
+					"Noct Idea (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Noct Idea",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Noct Idea (EVO 6) - 1",
+					"Noct Idea (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Noct Idea",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Noct Idea (ULT 10) - 1",
+					"Noct Idea (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Noct Idea",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Noct Idea (FBD 12) - 1",
+					"Noct Idea (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Toccata Funebre": {
+		"title": "Toccata Funebre",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Toccata Funebre",
+		"charts": [
+			{
+				"song_title": "Toccata Funebre",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Toccata Funebre (MIN 3) - 1",
+					"Toccata Funebre (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Toccata Funebre",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Toccata Funebre (EVO 6) - 1",
+					"Toccata Funebre (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Toccata Funebre",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Toccata Funebre (ULT 10) - 1",
+					"Toccata Funebre (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Toccata Funebre",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Toccata Funebre (FBD 13) - 1",
+					"Toccata Funebre (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Rainshower": {
+		"title": "Rainshower",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Rainshower",
+		"charts": [
+			{
+				"song_title": "Rainshower",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Rainshower (MIN 4) - 1",
+					"Rainshower (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Rainshower",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Rainshower (EVO 7) - 1",
+					"Rainshower (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Rainshower",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Rainshower (ULT 10) - 1",
+					"Rainshower (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Rainshower",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Rainshower (FBD 13) - 1",
+					"Rainshower (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Now I know": {
+		"title": "Now I know",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Now I know",
+		"charts": [
+			{
+				"song_title": "Now I know",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Now I know (MIN 3) - 1",
+					"Now I know (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Now I know",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Now I know (EVO 6) - 1",
+					"Now I know (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Now I know",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Now I know (ULT 10) - 1",
+					"Now I know (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Now I know",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Now I know (FBD 12) - 1",
+					"Now I know (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"World Ender": {
+		"title": "World Ender",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "World Ender",
+		"charts": [
+			{
+				"song_title": "World Ender",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"World Ender (MIN 4) - 1",
+					"World Ender (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "World Ender",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"World Ender (EVO 7) - 1",
+					"World Ender (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "World Ender",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"World Ender (ULT 10) - 1",
+					"World Ender (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "World Ender",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"World Ender (FBD 13) - 1",
+					"World Ender (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Zetta": {
+		"title": "Zetta",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Zetta",
+		"charts": [
+			{
+				"song_title": "Zetta",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Zetta (MIN 3) - 1",
+					"Zetta (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Zetta",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Zetta (EVO 6) - 1",
+					"Zetta (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Zetta",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Zetta (ULT 10) - 1",
+					"Zetta (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Zetta",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Zetta (FBD 13) - 1",
+					"Zetta (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"KIRETSU": {
+		"title": "KIRETSU",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "KIRETSU",
+		"charts": [
+			{
+				"song_title": "KIRETSU",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"KIRETSU (MIN 4) - 1",
+					"KIRETSU (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "KIRETSU",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"KIRETSU (EVO 7) - 1",
+					"KIRETSU (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "KIRETSU",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"KIRETSU (ULT 10) - 1",
+					"KIRETSU (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "KIRETSU",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"KIRETSU (FBD 13) - 1",
+					"KIRETSU (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"EXCEED MIND LIMIT": {
+		"title": "EXCEED MIND LIMIT",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "EXCEED MIND LIMIT",
+		"charts": [
+			{
+				"song_title": "EXCEED MIND LIMIT",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"EXCEED MIND LIMIT (MIN 3) - 1",
+					"EXCEED MIND LIMIT (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "EXCEED MIND LIMIT",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"EXCEED MIND LIMIT (EVO 6) - 1",
+					"EXCEED MIND LIMIT (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "EXCEED MIND LIMIT",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"EXCEED MIND LIMIT (ULT 10) - 1",
+					"EXCEED MIND LIMIT (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "EXCEED MIND LIMIT",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"EXCEED MIND LIMIT (FBD 12) - 1",
+					"EXCEED MIND LIMIT (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Moonsliders": {
+		"title": "Moonsliders",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Moonsliders",
+		"charts": [
+			{
+				"song_title": "Moonsliders",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Moonsliders (MIN 3) - 1",
+					"Moonsliders (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Moonsliders",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Moonsliders (EVO 6) - 1",
+					"Moonsliders (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Moonsliders",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Moonsliders (ULT 10) - 1",
+					"Moonsliders (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Moonsliders",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Moonsliders (FBD 13) - 1",
+					"Moonsliders (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Chronophobia": {
+		"title": "Chronophobia",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "Chronophobia",
+		"charts": [
+			{
+				"song_title": "Chronophobia",
+				"diff": "min",
+				"level": 6,
+				"location_names": [
+					"Chronophobia (MIN 6) - 1",
+					"Chronophobia (MIN 6) - 2"
+				]
+			},
+			{
+				"song_title": "Chronophobia",
+				"diff": "evo",
+				"level": 9,
+				"location_names": [
+					"Chronophobia (EVO 9) - 1",
+					"Chronophobia (EVO 9) - 2"
+				]
+			},
+			{
+				"song_title": "Chronophobia",
+				"diff": "ult",
+				"level": 11,
+				"location_names": [
+					"Chronophobia (ULT 11) - 1",
+					"Chronophobia (ULT 11) - 2"
+				]
+			},
+			{
+				"song_title": "Chronophobia",
+				"diff": "fbd",
+				"level": 14,
+				"location_names": [
+					"Chronophobia (FBD 14) - 1",
+					"Chronophobia (FBD 14) - 2"
+				]
+			}
+		]
+	},
+	"TACTOM": {
+		"title": "TACTOM",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "TACTOM",
+		"charts": [
+			{
+				"song_title": "TACTOM",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"TACTOM (MIN 4) - 1",
+					"TACTOM (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "TACTOM",
+				"diff": "evo",
+				"level": 8,
+				"location_names": [
+					"TACTOM (EVO 8) - 1",
+					"TACTOM (EVO 8) - 2"
+				]
+			},
+			{
+				"song_title": "TACTOM",
+				"diff": "ult",
+				"level": 11,
+				"location_names": [
+					"TACTOM (ULT 11) - 1",
+					"TACTOM (ULT 11) - 2"
+				]
+			},
+			{
+				"song_title": "TACTOM",
+				"diff": "fbd",
+				"level": 14,
+				"location_names": [
+					"TACTOM (FBD 14) - 1",
+					"TACTOM (FBD 14) - 2"
+				]
+			}
+		]
+	},
+	"PhylaXron": {
+		"title": "PhylaXron",
+		"group": "Arc 4: The Hand of Calamity",
+		"item_name": "PhylaXron",
+		"charts": [
+			{
+				"song_title": "PhylaXron",
+				"diff": "min",
+				"level": 6,
+				"location_names": [
+					"PhylaXron (MIN 6) - 1",
+					"PhylaXron (MIN 6) - 2"
+				]
+			},
+			{
+				"song_title": "PhylaXron",
+				"diff": "evo",
+				"level": 9,
+				"location_names": [
+					"PhylaXron (EVO 9) - 1",
+					"PhylaXron (EVO 9) - 2"
+				]
+			},
+			{
+				"song_title": "PhylaXron",
+				"diff": "ult",
+				"level": 12,
+				"location_names": [
+					"PhylaXron (ULT 12) - 1",
+					"PhylaXron (ULT 12) - 2"
+				]
+			},
+			{
+				"song_title": "PhylaXron",
+				"diff": "fbd",
+				"level": 14,
+				"location_names": [
+					"PhylaXron (FBD 14) - 1",
+					"PhylaXron (FBD 14) - 2"
+				]
+			}
+		]
+	},
+	"Apparently there's a cheat code to happiness": {
+		"title": "Apparently there's a cheat code to happiness",
+		"group": "Virtual Singers",
+		"item_name": "Apparently there's a cheat code to happiness",
+		"charts": [
+			{
+				"song_title": "Apparently there's a cheat code to happiness",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Apparently there's a cheat code to happiness (MIN 4) - 1",
+					"Apparently there's a cheat code to happiness (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Apparently there's a cheat code to happiness",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Apparently there's a cheat code to happiness (EVO 7) - 1",
+					"Apparently there's a cheat code to happiness (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Apparently there's a cheat code to happiness",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Apparently there's a cheat code to happiness (ULT 10) - 1",
+					"Apparently there's a cheat code to happiness (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Apparently there's a cheat code to happiness",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Apparently there's a cheat code to happiness (FBD 12) - 1",
+					"Apparently there's a cheat code to happiness (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Lost One's Weeping": {
+		"title": "Lost One's Weeping",
+		"group": "Virtual Singers",
+		"item_name": "Lost One's Weeping",
+		"charts": [
+			{
+				"song_title": "Lost One's Weeping",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Lost One's Weeping (MIN 2) - 1",
+					"Lost One's Weeping (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Lost One's Weeping",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Lost One's Weeping (EVO 5) - 1",
+					"Lost One's Weeping (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Lost One's Weeping",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"Lost One's Weeping (ULT 8) - 1",
+					"Lost One's Weeping (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "Lost One's Weeping",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Lost One's Weeping (FBD 11) - 1",
+					"Lost One's Weeping (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Monitoring": {
+		"title": "Monitoring",
+		"group": "Virtual Singers",
+		"item_name": "Monitoring",
+		"charts": [
+			{
+				"song_title": "Monitoring",
+				"diff": "min",
+				"level": 1,
+				"location_names": [
+					"Monitoring (MIN 1) - 1",
+					"Monitoring (MIN 1) - 2"
+				]
+			},
+			{
+				"song_title": "Monitoring",
+				"diff": "evo",
+				"level": 4,
+				"location_names": [
+					"Monitoring (EVO 4) - 1",
+					"Monitoring (EVO 4) - 2"
+				]
+			},
+			{
+				"song_title": "Monitoring",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"Monitoring (ULT 8) - 1",
+					"Monitoring (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "Monitoring",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Monitoring (FBD 11) - 1",
+					"Monitoring (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Non-breath oblige": {
+		"title": "Non-breath oblige",
+		"group": "Virtual Singers",
+		"item_name": "Non-breath oblige",
+		"charts": [
+			{
+				"song_title": "Non-breath oblige",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Non-breath oblige (MIN 3) - 1",
+					"Non-breath oblige (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Non-breath oblige",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Non-breath oblige (EVO 6) - 1",
+					"Non-breath oblige (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Non-breath oblige",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Non-breath oblige (ULT 9) - 1",
+					"Non-breath oblige (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Non-breath oblige",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Non-breath oblige (FBD 12) - 1",
+					"Non-breath oblige (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Roki": {
+		"title": "Roki",
+		"group": "Virtual Singers",
+		"item_name": "Roki",
+		"charts": [
+			{
+				"song_title": "Roki",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Roki (MIN 4) - 1",
+					"Roki (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Roki",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Roki (EVO 7) - 1",
+					"Roki (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Roki",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Roki (ULT 10) - 1",
+					"Roki (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Roki",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Roki (FBD 13) - 1",
+					"Roki (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Disruptor Array": {
+		"title": "Disruptor Array",
+		"group": "CHUNITHM Collaboration",
+		"item_name": "Disruptor Array",
+		"charts": [
+			{
+				"song_title": "Disruptor Array",
+				"diff": "min",
+				"level": 5,
+				"location_names": [
+					"Disruptor Array (MIN 5) - 1",
+					"Disruptor Array (MIN 5) - 2"
+				]
+			},
+			{
+				"song_title": "Disruptor Array",
+				"diff": "evo",
+				"level": 8,
+				"location_names": [
+					"Disruptor Array (EVO 8) - 1",
+					"Disruptor Array (EVO 8) - 2"
+				]
+			},
+			{
+				"song_title": "Disruptor Array",
+				"diff": "ult",
+				"level": 11,
+				"location_names": [
+					"Disruptor Array (ULT 11) - 1",
+					"Disruptor Array (ULT 11) - 2"
+				]
+			},
+			{
+				"song_title": "Disruptor Array",
+				"diff": "fbd",
+				"level": 14,
+				"location_names": [
+					"Disruptor Array (FBD 14) - 1",
+					"Disruptor Array (FBD 14) - 2"
+				]
+			}
+		]
+	},
+	"Megameteor": {
+		"title": "Megameteor",
+		"group": "CHUNITHM Collaboration",
+		"item_name": "Megameteor",
+		"charts": [
+			{
+				"song_title": "Megameteor",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Megameteor (MIN 4) - 1",
+					"Megameteor (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Megameteor",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Megameteor (EVO 7) - 1",
+					"Megameteor (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Megameteor",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Megameteor (ULT 10) - 1",
+					"Megameteor (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Megameteor",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Megameteor (FBD 13) - 1",
+					"Megameteor (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"TECHNOPOLIS 2085": {
+		"title": "TECHNOPOLIS 2085",
+		"group": "CHUNITHM Collaboration",
+		"item_name": "TECHNOPOLIS 2085",
+		"charts": [
+			{
+				"song_title": "TECHNOPOLIS 2085",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"TECHNOPOLIS 2085 (MIN 2) - 1",
+					"TECHNOPOLIS 2085 (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "TECHNOPOLIS 2085",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"TECHNOPOLIS 2085 (EVO 5) - 1",
+					"TECHNOPOLIS 2085 (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "TECHNOPOLIS 2085",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"TECHNOPOLIS 2085 (ULT 9) - 1",
+					"TECHNOPOLIS 2085 (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "TECHNOPOLIS 2085",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"TECHNOPOLIS 2085 (FBD 13) - 1",
+					"TECHNOPOLIS 2085 (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Yume no hajimari": {
+		"title": "Yume no hajimari",
+		"group": "CHUNITHM Collaboration",
+		"item_name": "Yume no hajimari",
+		"charts": [
+			{
+				"song_title": "Yume no hajimari",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Yume no hajimari (MIN 2) - 1",
+					"Yume no hajimari (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Yume no hajimari",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Yume no hajimari (EVO 5) - 1",
+					"Yume no hajimari (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Yume no hajimari",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"Yume no hajimari (ULT 8) - 1",
+					"Yume no hajimari (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "Yume no hajimari",
+				"diff": "fbd",
+				"level": 10,
+				"location_names": [
+					"Yume no hajimari (FBD 10) - 1",
+					"Yume no hajimari (FBD 10) - 2"
+				]
+			}
+		]
+	},
+	"Space Creation Theory": {
+		"title": "Space Creation Theory",
+		"group": "CHUNITHM Collaboration",
+		"item_name": "Space Creation Theory",
+		"charts": [
+			{
+				"song_title": "Space Creation Theory",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Space Creation Theory (MIN 3) - 1",
+					"Space Creation Theory (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Space Creation Theory",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Space Creation Theory (EVO 6) - 1",
+					"Space Creation Theory (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Space Creation Theory",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Space Creation Theory (ULT 10) - 1",
+					"Space Creation Theory (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Space Creation Theory",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Space Creation Theory (FBD 12) - 1",
+					"Space Creation Theory (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"See the Lights!": {
+		"title": "See the Lights!",
+		"group": "In Falsus",
+		"item_name": "See the Lights!",
+		"charts": [
+			{
+				"song_title": "See the Lights!",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"See the Lights! (MIN 3) - 1",
+					"See the Lights! (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "See the Lights!",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"See the Lights! (EVO 6) - 1",
+					"See the Lights! (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "See the Lights!",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"See the Lights! (ULT 9) - 1",
+					"See the Lights! (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "See the Lights!",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"See the Lights! (FBD 12) - 1",
+					"See the Lights! (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Elysium": {
+		"title": "Elysium",
+		"group": "In Falsus",
+		"item_name": "Elysium",
+		"charts": [
+			{
+				"song_title": "Elysium",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Elysium (MIN 3) - 1",
+					"Elysium (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Elysium",
+				"diff": "evo",
+				"level": 6,
+				"location_names": [
+					"Elysium (EVO 6) - 1",
+					"Elysium (EVO 6) - 2"
+				]
+			},
+			{
+				"song_title": "Elysium",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Elysium (ULT 9) - 1",
+					"Elysium (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Elysium",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Elysium (FBD 12) - 1",
+					"Elysium (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Reverie For The Another Sphere": {
+		"title": "Reverie For The Another Sphere",
+		"group": "In Falsus",
+		"item_name": "Reverie For The Another Sphere",
+		"charts": [
+			{
+				"song_title": "Reverie For The Another Sphere",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Reverie For The Another Sphere (MIN 2) - 1",
+					"Reverie For The Another Sphere (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Reverie For The Another Sphere",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Reverie For The Another Sphere (EVO 5) - 1",
+					"Reverie For The Another Sphere (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Reverie For The Another Sphere",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"Reverie For The Another Sphere (ULT 8) - 1",
+					"Reverie For The Another Sphere (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "Reverie For The Another Sphere",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Reverie For The Another Sphere (FBD 11) - 1",
+					"Reverie For The Another Sphere (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Graces of Heaven": {
+		"title": "Graces of Heaven",
+		"group": "HARDCORE TANO*C Collaboration",
+		"item_name": "Graces of Heaven",
+		"charts": [
+			{
+				"song_title": "Graces of Heaven",
+				"diff": "min",
+				"level": 1,
+				"location_names": [
+					"Graces of Heaven (MIN 1) - 1",
+					"Graces of Heaven (MIN 1) - 2"
+				]
+			},
+			{
+				"song_title": "Graces of Heaven",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Graces of Heaven (EVO 5) - 1",
+					"Graces of Heaven (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Graces of Heaven",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"Graces of Heaven (ULT 8) - 1",
+					"Graces of Heaven (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "Graces of Heaven",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Graces of Heaven (FBD 11) - 1",
+					"Graces of Heaven (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Wind Again": {
+		"title": "Wind Again",
+		"group": "HARDCORE TANO*C Collaboration",
+		"item_name": "Wind Again",
+		"charts": [
+			{
+				"song_title": "Wind Again",
+				"diff": "min",
+				"level": 2,
+				"location_names": [
+					"Wind Again (MIN 2) - 1",
+					"Wind Again (MIN 2) - 2"
+				]
+			},
+			{
+				"song_title": "Wind Again",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Wind Again (EVO 5) - 1",
+					"Wind Again (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Wind Again",
+				"diff": "ult",
+				"level": 8,
+				"location_names": [
+					"Wind Again (ULT 8) - 1",
+					"Wind Again (ULT 8) - 2"
+				]
+			},
+			{
+				"song_title": "Wind Again",
+				"diff": "fbd",
+				"level": 11,
+				"location_names": [
+					"Wind Again (FBD 11) - 1",
+					"Wind Again (FBD 11) - 2"
+				]
+			}
+		]
+	},
+	"Hercules": {
+		"title": "Hercules",
+		"group": "HARDCORE TANO*C Collaboration",
+		"item_name": "Hercules",
+		"charts": [
+			{
+				"song_title": "Hercules",
+				"diff": "min",
+				"level": 3,
+				"location_names": [
+					"Hercules (MIN 3) - 1",
+					"Hercules (MIN 3) - 2"
+				]
+			},
+			{
+				"song_title": "Hercules",
+				"diff": "evo",
+				"level": 5,
+				"location_names": [
+					"Hercules (EVO 5) - 1",
+					"Hercules (EVO 5) - 2"
+				]
+			},
+			{
+				"song_title": "Hercules",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Hercules (ULT 9) - 1",
+					"Hercules (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Hercules",
+				"diff": "fbd",
+				"level": 12,
+				"location_names": [
+					"Hercules (FBD 12) - 1",
+					"Hercules (FBD 12) - 2"
+				]
+			}
+		]
+	},
+	"Hope Rewrites": {
+		"title": "Hope Rewrites",
+		"group": "HARDCORE TANO*C Collaboration",
+		"item_name": "Hope Rewrites",
+		"charts": [
+			{
+				"song_title": "Hope Rewrites",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Hope Rewrites (MIN 4) - 1",
+					"Hope Rewrites (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Hope Rewrites",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Hope Rewrites (EVO 7) - 1",
+					"Hope Rewrites (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Hope Rewrites",
+				"diff": "ult",
+				"level": 10,
+				"location_names": [
+					"Hope Rewrites (ULT 10) - 1",
+					"Hope Rewrites (ULT 10) - 2"
+				]
+			},
+			{
+				"song_title": "Hope Rewrites",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Hope Rewrites (FBD 13) - 1",
+					"Hope Rewrites (FBD 13) - 2"
+				]
+			}
+		]
+	},
+	"Twisted Drop Party": {
+		"title": "Twisted Drop Party",
+		"group": "HARDCORE TANO*C Collaboration",
+		"item_name": "Twisted Drop Party",
+		"charts": [
+			{
+				"song_title": "Twisted Drop Party",
+				"diff": "min",
+				"level": 4,
+				"location_names": [
+					"Twisted Drop Party (MIN 4) - 1",
+					"Twisted Drop Party (MIN 4) - 2"
+				]
+			},
+			{
+				"song_title": "Twisted Drop Party",
+				"diff": "evo",
+				"level": 7,
+				"location_names": [
+					"Twisted Drop Party (EVO 7) - 1",
+					"Twisted Drop Party (EVO 7) - 2"
+				]
+			},
+			{
+				"song_title": "Twisted Drop Party",
+				"diff": "ult",
+				"level": 9,
+				"location_names": [
+					"Twisted Drop Party (ULT 9) - 1",
+					"Twisted Drop Party (ULT 9) - 2"
+				]
+			},
+			{
+				"song_title": "Twisted Drop Party",
+				"diff": "fbd",
+				"level": 13,
+				"location_names": [
+					"Twisted Drop Party (FBD 13) - 1",
+					"Twisted Drop Party (FBD 13) - 2"
+				]
+			}
+		]
+	}
+}

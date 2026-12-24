@@ -1,4 +1,5 @@
-from dataclasses import dataclass
+import dataclasses
+from dataclasses import dataclass, MISSING
 from typing import (
     Literal,
     Mapping,
@@ -12,6 +13,8 @@ from typing import (
 class ArchipelagoJson:
     game: str
     authors: list[str]
+    minimum_ap_version: str
+    maximum_ap_version: str | None = None
     version: int = 7
     compatible_version: int = 7
 
@@ -43,7 +46,10 @@ class StartingItemData(TypedDict):
     yaml_option: NotRequired[list[str]]
 
 
-class ItemData(TypedDict):
+WithSortKey = TypedDict("WithSortKey", {"sort-key": NotRequired[str]})
+
+
+class ItemData(WithSortKey):
     name: str
     category: NotRequired[list[str]]
     progression: NotRequired[bool]
@@ -52,12 +58,12 @@ class ItemData(TypedDict):
     filler: NotRequired[bool]
     count: NotRequired[int]
     value: NotRequired[dict[str, int]]
-    # sort-key: NotRequired[str]
     early: NotRequired[bool | int]
     local_early: NotRequired[bool | int]
+    # sort-key: NotRequired[str]
 
 
-class LocationData(TypedDict):
+class LocationData(WithSortKey):
     name: str
     requires: NotRequired[str]
     category: NotRequired[list[str]]

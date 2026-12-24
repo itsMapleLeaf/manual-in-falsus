@@ -1,23 +1,24 @@
 let root_dir: string = $env.CURRENT_FILE | path dirname --num-levels 2
 
-def main [--gen] {
+def main [--gen, --release, --skip_templates] {
     cd $root_dir
 
     print "Building..."
-    uv run -m scripts.build
+    if $release {
+        RELEASE=1 uv run -m scripts.build
+    }
 
     do {
         cd C:\ProgramData\Archipelago\
 
-        if $gen {
-            job spawn {
-                prefixed_output "[gen] " { ArchipelagoGenerate.exe }
-                job send 0
-            }
+        if not $skip_templates {
+            print "Generating template options..."
+            ArchipelagoLauncher.exe 'Generate Template Options' -- '--skip_open_folder'
         }
 
-        print "Generating template options..."
-        ArchipelagoLauncher.exe 'Generate Template Options' -- '--skip_open_folder'
+        if $gen {
+            ArchipelagoLauncherDebug.exe 'Generate'
+        }
     }
 }
 

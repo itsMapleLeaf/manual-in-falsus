@@ -1,4 +1,5 @@
 # Object classes from AP that represent different types of options that you can create
+import logging
 from Options import (
     Option,
     FreeText,
@@ -12,10 +13,11 @@ from Options import (
     OptionGroup,
     PerGameCommonOptions,
     ItemSet,
+    OptionSet,
 )
 
 # These helper methods allow you to determine if an option has been set, or what its value is, for any player in the multiworld
-from ..Helpers import is_option_enabled, get_option_value
+from ..Helpers import is_option_enabled, get_option_value, load_data_file
 from typing import Type, Any
 
 
@@ -46,17 +48,22 @@ from typing import Type, Any
 #     range_end = 50
 #     default = 50
 
+song_map: dict[str, dict[str, Any]] = load_data_file("song_info.json")
 
-class IncludeSongs(ItemSet):
+
+class IncludeSongs(OptionSet):
     """Forces these songs to be included in the multiworld"""
+    valid_keys = set(song_map.keys())
 
 
-class ExcludeSongs(ItemSet):
+class ExcludeSongs(OptionSet):
     """Forces these songs to be excluded from the multiworld"""
+    valid_keys = set(song_map.keys())
 
 
-class GoalSongs(ItemSet):
+class GoalSongs(OptionSet):
     """Ensures the goal song will be chosen from the provided songs. Otherwise, it'll pick a goal song from the entire pool"""
+    valid_keys = set(song_map.keys())
 
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them
@@ -64,6 +71,7 @@ def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, T
     options["include_songs"] = IncludeSongs
     options["exclude_songs"] = ExcludeSongs
     options["goal_songs"] = GoalSongs
+
     return options
 
 # This is called after any manual options are defined, in case you want to see what options are defined or want to modify the defined options

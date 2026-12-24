@@ -1,5 +1,5 @@
 from lib.types import ArchipelagoJson
-from lib.world import generate_world_data
+from lib.world import create_world_data, load_song_db
 import logging
 import dataclasses
 from pathlib import Path
@@ -9,19 +9,25 @@ from tempfile import TemporaryDirectory
 
 
 def __main():
-    world_data = generate_world_data()
+    world_data = create_world_data()
 
     ap_json = ArchipelagoJson(
         game=f"Manual_{world_data.game['game']}_{world_data.game['creator']}",
         authors=[world_data.game["creator"]],
+        minimum_ap_version="0.6.7",
     )
 
     files_to_write: dict = {
-        "archipelago.json": dataclasses.asdict(ap_json),
+        "archipelago.json": {
+            k: v for k, v in dataclasses.asdict(ap_json).items() if v != None
+        },
         "data/game.json": world_data.game,
         "data/items.json": world_data.items,
         "data/locations.json": world_data.locations,
         "data/options.json": world_data.options,
+        "data/song_info.json": {
+            song.title: dataclasses.asdict(song) for song in load_song_db()
+        },
     }
 
     root = Path(__file__).parent.parent
